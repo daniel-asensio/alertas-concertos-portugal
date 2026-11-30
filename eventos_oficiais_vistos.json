@@ -125,6 +125,13 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
+  "8ef8e48b34e4eff1ad4036e6": {
+    "id": "8ef8e48b34e4eff1ad4036e6",
+    "title": "Conservatorio De Musica Do Porto Concerto De Natal 20261214",
+    "link": "https://casadamusica.com/event/conservatorio-de-musica-do-porto-concerto-de-natal-20261214/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
   "16c6101195d3040d962e973f": {
     "id": "16c6101195d3040d962e973f",
     "title": "Premio Casa Da Musica Conservatorio De Musica Do Porto 20261215",
@@ -213,6 +220,20 @@
     "id": "cd0dcd0e9f2c4f579c07443f",
     "title": "Concerto De Ano Novo 20270103",
     "link": "https://casadamusica.com/event/concerto-de-ano-novo-20270103/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "0ac317ef00230a7590ff42bd": {
+    "id": "0ac317ef00230a7590ff42bd",
+    "title": "Ensaio Aberto 11",
+    "link": "https://casadamusica.com/event/ensaio-aberto-11/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "0148d22166f7863a006b38df": {
+    "id": "0148d22166f7863a006b38df",
+    "title": "Ensaio Aberto 12",
+    "link": "https://casadamusica.com/event/ensaio-aberto-12/",
     "source": "Casa da Música",
     "kind": "Porto"
   },
@@ -867,34 +888,6 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
-  "fdf09cf80c2486ebd5afbe57": {
-    "id": "fdf09cf80c2486ebd5afbe57",
-    "title": "Summertime",
-    "link": "https://casadamusica.com/event/summertime/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "607c4f4b3f03d65e0203508e": {
-    "id": "607c4f4b3f03d65e0203508e",
-    "title": "Joseph Moog",
-    "link": "https://casadamusica.com/event/joseph-moog/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "0ac677efbf90c4ef8e1d4b1d": {
-    "id": "0ac677efbf90c4ef8e1d4b1d",
-    "title": "A Nona De Beethoven20270917",
-    "link": "https://casadamusica.com/event/a-nona-de-beethoven20270917/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "920c02fbea96f53d8195f1bf": {
-    "id": "920c02fbea96f53d8195f1bf",
-    "title": "A Nona De Beethoven 20270918",
-    "link": "https://casadamusica.com/event/a-nona-de-beethoven-20270918/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "e451b0c64165d616a8401a63": {
     "id": "e451b0c64165d616a8401a63",
     "title": "Patrulha Pata ao Vivo – Heróis Unidos",
@@ -1189,17 +1182,10 @@
     "source": "Teatro Nacional São João",
     "kind": "Teatro, dança e ópera — Porto"
   },
-  "f8a7696e12db19cd9b492af7": {
-    "id": "f8a7696e12db19cd9b492af7",
-    "title": "Bashar Murkus & Khulood Basel / Khashabi Theatre السّيرة الهلاليّة [A Epopeia dos Bani Hilal]",
-    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/bashar-murkus-khulood-basel-khashabi-theatre-al-sirah-al-hilaliyyah-a-epopeia-de-ban-hil-l/",
-    "source": "Teatro Municipal do Porto",
-    "kind": "Teatro e dança — Porto"
-  },
-  "d3c543ba01c648cb408b4960": {
-    "id": "d3c543ba01c648cb408b4960",
-    "title": "Compagnie Bakélite L'amour du risque [Amor ao risco]",
-    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/compagnie-bak-lite-l-amour-du-risque-amor-ao-risco/",
+  "bd0c4d3f96b246265841fadd": {
+    "id": "bd0c4d3f96b246265841fadd",
+    "title": "Ali Chahrour When I Saw the Sea",
+    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/ali-charour-when-i-saw-the-sea-962/",
     "source": "Teatro Municipal do Porto",
     "kind": "Teatro e dança — Porto"
   },
@@ -1210,10 +1196,10 @@
     "source": "Teatro Municipal do Porto",
     "kind": "Teatro e dança — Porto"
   },
-  "bd0c4d3f96b246265841fadd": {
-    "id": "bd0c4d3f96b246265841fadd",
-    "title": "Ali Chahrour When I Saw the Sea",
-    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/ali-charour-when-i-saw-the-sea-962/",
+  "d3c543ba01c648cb408b4960": {
+    "id": "d3c543ba01c648cb408b4960",
+    "title": "Compagnie Bakélite L'amour du risque [Amor ao risco]",
+    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/compagnie-bak-lite-l-amour-du-risque-amor-ao-risco/",
     "source": "Teatro Municipal do Porto",
     "kind": "Teatro e dança — Porto"
   },
@@ -1221,6 +1207,20 @@
     "id": "f089446c912d5af412f500f3",
     "title": "Rui Pina Coelho / Teatro Experimental do Porto Icária, Icária, Icária: Uma conferência _ _ _ _ _ _ _ _ _ _ _ _ sobre um desejo chamado utopia e outros superpoderes",
     "link": "https://www.teatromunicipaldoporto.pt/pt/programa/rui-pina-coelho-teatro-experimental-do-porto-ic-ria-ic-ria-ic-ria-uma-confer-ncia-sobre-um-desejo-chamado-utopia-e-outros-superpoderes/",
+    "source": "Teatro Municipal do Porto",
+    "kind": "Teatro e dança — Porto"
+  },
+  "4f356cf774e451e12b65ac6e": {
+    "id": "4f356cf774e451e12b65ac6e",
+    "title": "Coelho Radioactivo",
+    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/coelho-radioactivo/",
+    "source": "Teatro Municipal do Porto",
+    "kind": "Teatro e dança — Porto"
+  },
+  "469e3d88aea41a54f3f66911": {
+    "id": "469e3d88aea41a54f3f66911",
+    "title": "Quintas de Leitura Nas tuas mãos começa o precipício",
+    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/quintas-de-leitura-nas-tuas-m-os-come-a-o-precip-cio/",
     "source": "Teatro Municipal do Porto",
     "kind": "Teatro e dança — Porto"
   },
@@ -2134,13 +2134,6 @@
     "source": "MEO Arena",
     "kind": "Grande sala"
   },
-  "88e305b5ef35a65175885171": {
-    "id": "88e305b5ef35a65175885171",
-    "title": "Murmuration Level 2",
-    "link": "https://coliseulisboa.com/eventos/murmuration-level-2/",
-    "source": "Coliseu dos Recreios",
-    "kind": "Grande sala"
-  },
   "c15629d78db7d49b70f4098c": {
     "id": "c15629d78db7d49b70f4098c",
     "title": "Elida Almeida Spedju",
@@ -2236,6 +2229,13 @@
     "id": "7516efff7ec07337f1eeff34",
     "title": "Coldday Worlds Number One Coldplay Tribute",
     "link": "https://coliseulisboa.com/eventos/coldday-worlds-number-one-coldplay-tribute/",
+    "source": "Coliseu dos Recreios",
+    "kind": "Grande sala"
+  },
+  "a36e688d91a36962274533d8": {
+    "id": "a36e688d91a36962274533d8",
+    "title": "Garry Nos Momento",
+    "link": "https://coliseulisboa.com/eventos/garry-nos-momento/",
     "source": "Coliseu dos Recreios",
     "kind": "Grande sala"
   },
@@ -3128,6 +3128,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "90cb3fcbf369a22cf0328254": {
+    "id": "90cb3fcbf369a22cf0328254",
+    "title": "Batiskaf ᛫ Clube Acaso",
+    "link": "https://agendadopedro.pt/concertos/batiskaf-porto-17652/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "acc4776573b2b9b50b9d7809": {
     "id": "acc4776573b2b9b50b9d7809",
     "title": "Unsafe Space Garden ᛫ Frederica Campos",
@@ -3982,24 +3989,10 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "47d2f55675535f32dcd76d28": {
-    "id": "47d2f55675535f32dcd76d28",
-    "title": "Benjamin Clementine",
-    "link": "https://agendadopedro.pt/concertos/benjamin-clementine-lisboa-17595/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
   "1478e0f8eae4cbf9234a5295": {
     "id": "1478e0f8eae4cbf9234a5295",
     "title": "Clã",
     "link": "https://agendadopedro.pt/concertos/cla-lisboa-17619/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "79840df6952a62961397bebf": {
-    "id": "79840df6952a62961397bebf",
-    "title": "D'zrt ᛫ Orishas",
-    "link": "https://agendadopedro.pt/concertos/d-zrt-oeiras-15557/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
@@ -4017,10 +4010,10 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "79d0ff862ede362b55dc5e95": {
-    "id": "79d0ff862ede362b55dc5e95",
-    "title": "Sérgio Godinho",
-    "link": "https://agendadopedro.pt/concertos/sergio-godinho-lisboa-17594/",
+  "e878d65959dff043aec72f63": {
+    "id": "e878d65959dff043aec72f63",
+    "title": "Slow J",
+    "link": "https://agendadopedro.pt/concertos/slow-j-oeiras-17666/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
@@ -4030,6 +4023,13 @@
     "link": "https://agendadopedro.pt/concertos/within-temptation-lisboa-17622/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
+  },
+  "c5c44fe0a4e84350b72a323e": {
+    "id": "c5c44fe0a4e84350b72a323e",
+    "title": "Todos os concertos marcados para 2026 e 2027 em Portugal",
+    "link": "https://expresso.pt/blitz/agenda/2026-11-30-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea/",
+    "source": "BLITZ Agenda",
+    "kind": "Agenda nacional"
   },
   "0e47e16a8ee03a46167ab86d": {
     "title": "O Quebra-Nozes — Imperial Heritage Ballet",
