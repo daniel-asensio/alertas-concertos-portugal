@@ -1,11 +1,4 @@
 {
-  "fd37ccb3961ca3f1bcc444f9": {
-    "id": "fd37ccb3961ca3f1bcc444f9",
-    "title": "Mammal Hands Anne Paceo",
-    "link": "https://casadamusica.com/event/mammal-hands-anne-paceo/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "88b22d404b5ecc040555dbed": {
     "id": "88b22d404b5ecc040555dbed",
     "title": "Boulez E Zappa",
@@ -885,6 +878,20 @@
     "id": "c610bf5ced5f73e680b0c22a",
     "title": "Sonopolis 3",
     "link": "https://casadamusica.com/event/sonopolis-3/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "fdf09cf80c2486ebd5afbe57": {
+    "id": "fdf09cf80c2486ebd5afbe57",
+    "title": "Summertime",
+    "link": "https://casadamusica.com/event/summertime/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "607c4f4b3f03d65e0203508e": {
+    "id": "607c4f4b3f03d65e0203508e",
+    "title": "Joseph Moog",
+    "link": "https://casadamusica.com/event/joseph-moog/",
     "source": "Casa da Música",
     "kind": "Porto"
   },
@@ -2533,13 +2540,6 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "df6c84fbe57955b8ecb2b780": {
-    "id": "df6c84fbe57955b8ecb2b780",
-    "title": "Visitas Guiadas",
-    "link": "https://www.ccb.pt/evento/visitas-guiadas-a-exposicao-2-museu-mac-ccb/2026-11-30/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
   "c18ae8bb70db04e33f35b00f": {
     "id": "c18ae8bb70db04e33f35b00f",
     "title": "Visitas Guiadas - Centro Cultural de Belém",
@@ -2568,10 +2568,24 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
+  "80f251b9a3cbece84d3d0fae": {
+    "id": "80f251b9a3cbece84d3d0fae",
+    "title": "Programa Vincular - Serviço de Educação e Mediação",
+    "link": "https://www.ccb.pt/evento/programa-de-educacao-e-mediacao-do-mac-ccb/2026-12-01/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
   "bee398bc489ad98f58a51020": {
     "id": "bee398bc489ad98f58a51020",
     "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
     "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-01/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "33c65946a3fb778cd4835e46": {
+    "id": "33c65946a3fb778cd4835e46",
+    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
+    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-01/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -2582,24 +2596,10 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "80f251b9a3cbece84d3d0fae": {
-    "id": "80f251b9a3cbece84d3d0fae",
-    "title": "Programa Vincular - Serviço de Educação e Mediação",
-    "link": "https://www.ccb.pt/evento/programa-de-educacao-e-mediacao-do-mac-ccb/2026-12-01/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
   "0ed328d959c6c1d81c230aff": {
     "id": "0ed328d959c6c1d81c230aff",
     "title": "PARAÍSO, HOJE.",
     "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-01/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "33c65946a3fb778cd4835e46": {
-    "id": "33c65946a3fb778cd4835e46",
-    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
-    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-01/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -2614,6 +2614,13 @@
     "id": "85b6fa78c159b37a747ea0cf",
     "title": "Segundo Ciclo - Centro Cultural de Belém",
     "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-01/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "6cacafa151e87f34e3c3f5e0": {
+    "id": "6cacafa151e87f34e3c3f5e0",
+    "title": "Visitas Guiadas",
+    "link": "https://www.ccb.pt/evento/visitas-guiadas-a-exposicao-2-museu-mac-ccb/2026-12-01/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -2777,20 +2784,6 @@
     "link": "https://www.ccb.pt/evento/exposicao-passagens-filipa-correia-de-sousa/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
-  },
-  "3d3fbce3e3a9ee692bcbda9e": {
-    "id": "3d3fbce3e3a9ee692bcbda9e",
-    "title": "Eliana Glass ᛫ Mammal Hands ᛫ Anne Paceo",
-    "link": "https://agendadopedro.pt/concertos/eliana-glass-porto-13216/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "e45663db7420f62c5f86a1c5": {
-    "id": "e45663db7420f62c5f86a1c5",
-    "title": "Chico Chico",
-    "link": "https://agendadopedro.pt/concertos/chico-chico-porto-12567/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
   },
   "4a823c88a25a68a2fbb4c6ff": {
     "id": "4a823c88a25a68a2fbb4c6ff",
@@ -3989,13 +3982,6 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "1478e0f8eae4cbf9234a5295": {
-    "id": "1478e0f8eae4cbf9234a5295",
-    "title": "Clã",
-    "link": "https://agendadopedro.pt/concertos/cla-lisboa-17619/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
   "bfb274b15ca275b4ed046e56": {
     "id": "bfb274b15ca275b4ed046e56",
     "title": "Mika",
@@ -4007,6 +3993,13 @@
     "id": "bae5c1e302cb3ed8d67c5f3b",
     "title": "Plutonio",
     "link": "https://agendadopedro.pt/concertos/plutonio-lisboa-17646/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "0387070057c979faea8a12f0": {
+    "id": "0387070057c979faea8a12f0",
+    "title": "Puto Português",
+    "link": "https://agendadopedro.pt/concertos/puto-portugues-lisboa-17668/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
