@@ -223,13 +223,6 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
-  "0148d22166f7863a006b38df": {
-    "id": "0148d22166f7863a006b38df",
-    "title": "Ensaio Aberto 12",
-    "link": "https://casadamusica.com/event/ensaio-aberto-12/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "5135092a5c19fe1d6b0e52e8": {
     "id": "5135092a5c19fe1d6b0e52e8",
     "title": "A 5 A De Beethoven E As Paisagens De Glass 20270108",
@@ -895,6 +888,13 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
+  "0ac677efbf90c4ef8e1d4b1d": {
+    "id": "0ac677efbf90c4ef8e1d4b1d",
+    "title": "A Nona De Beethoven20270917",
+    "link": "https://casadamusica.com/event/a-nona-de-beethoven20270917/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
   "e451b0c64165d616a8401a63": {
     "id": "e451b0c64165d616a8401a63",
     "title": "Patrulha Pata ao Vivo – Heróis Unidos",
@@ -1266,13 +1266,6 @@
     "source": "Europarque",
     "kind": "Aveiro"
   },
-  "5c82d0f96cf906631c13d34c": {
-    "id": "5c82d0f96cf906631c13d34c",
-    "title": "Memória de Rapariga Os Filmes das Nossas Terças",
-    "link": "https://www.teatroaveirense.pt/index.php/evento/memoria-de-rapariga/",
-    "source": "Teatro Aveirense",
-    "kind": "Aveiro"
-  },
   "14ca497c27b7157902671f49": {
     "id": "14ca497c27b7157902671f49",
     "title": "Axiom Casino Jonathan Uliel Saldanha",
@@ -1382,6 +1375,13 @@
     "id": "8ed30f3042d847be2aca9eaf",
     "title": "The Loneliest Man in Town Os Filmes das Nossas Terças",
     "link": "https://www.teatroaveirense.pt/index.php/evento/the-loneliest-man-in-town/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "d3add436eb2f6435374ee7eb": {
+    "id": "d3add436eb2f6435374ee7eb",
+    "title": "Concerto de Ano Novo Com Sílvia Sequeira e Pedro Rodrigues / Henrique Constância, Direção Musical",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/concerto-de-ano-novo/",
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
@@ -1851,6 +1851,13 @@
     "id": "2817fedc1ea3a1869a3eede8",
     "title": "The Mission 29 abril — LAV - Lisboa ao Vivo",
     "link": "https://houseoffun.pt/concertos/the-mission-lisboa-2027/",
+    "source": "House of Fun",
+    "kind": "Promotora"
+  },
+  "6a6eae483e77f0d16aa5df30": {
+    "id": "6a6eae483e77f0d16aa5df30",
+    "title": "The Brian Jonestown Massacre 30 maio — LAV - Lisboa ao Vivo",
+    "link": "https://houseoffun.pt/concertos/the-brian-jonestown-massacre-lisboa-2027/",
     "source": "House of Fun",
     "kind": "Promotora"
   },
@@ -2540,87 +2547,73 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "c18ae8bb70db04e33f35b00f": {
-    "id": "c18ae8bb70db04e33f35b00f",
+  "25cb156b5cf90e2e627dbf41": {
+    "id": "25cb156b5cf90e2e627dbf41",
     "title": "Visitas Guiadas - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/visitas-guiadas-2/2026-12-01/",
+    "link": "https://www.ccb.pt/evento/visitas-guiadas-2/2026-12-02/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "36a4d7e8916ae6f0ef90c0fc": {
-    "id": "36a4d7e8916ae6f0ef90c0fc",
+  "dcb89fee3a32eccc6aea3d4e": {
+    "id": "dcb89fee3a32eccc6aea3d4e",
     "title": "Primeira Infância - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-01/",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-02/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "b52911bcf67ddf36cdefaeaf": {
-    "id": "b52911bcf67ddf36cdefaeaf",
+  "97d49833990bde4f14a6d49c": {
+    "id": "97d49833990bde4f14a6d49c",
     "title": "Pré-escolar - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-01/",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-02/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "d337e1d7ab2ebd4da834697e": {
-    "id": "d337e1d7ab2ebd4da834697e",
+  "8707596dec7f421fe39aa91e": {
+    "id": "8707596dec7f421fe39aa91e",
     "title": "Primeiro Ciclo",
-    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-01/",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-02/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "80f251b9a3cbece84d3d0fae": {
-    "id": "80f251b9a3cbece84d3d0fae",
-    "title": "Programa Vincular - Serviço de Educação e Mediação",
-    "link": "https://www.ccb.pt/evento/programa-de-educacao-e-mediacao-do-mac-ccb/2026-12-01/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "bee398bc489ad98f58a51020": {
-    "id": "bee398bc489ad98f58a51020",
+  "3a7d3259aefe979a41683788": {
+    "id": "3a7d3259aefe979a41683788",
     "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-01/",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-02/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "33c65946a3fb778cd4835e46": {
-    "id": "33c65946a3fb778cd4835e46",
+  "0635a56904671e9fcc94378b": {
+    "id": "0635a56904671e9fcc94378b",
     "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
-    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-01/",
+    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-02/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "510812a169c0eeac396491c3": {
-    "id": "510812a169c0eeac396491c3",
+  "1b5f0f98381a52d23b763ac7": {
+    "id": "1b5f0f98381a52d23b763ac7",
     "title": "Ângela Ferreira",
-    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-01/",
+    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-02/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "0ed328d959c6c1d81c230aff": {
-    "id": "0ed328d959c6c1d81c230aff",
+  "ff9ac96d8ceadc67f8bf07a4": {
+    "id": "ff9ac96d8ceadc67f8bf07a4",
     "title": "PARAÍSO, HOJE.",
-    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-01/",
+    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-02/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "fdd6a1f37558c9c56642e0dd": {
-    "id": "fdd6a1f37558c9c56642e0dd",
-    "title": "Festas de aniversário para crianças no Museu CCB, Lisboa",
-    "link": "https://www.ccb.pt/evento/festas-de-aniversario-no-museu-mac-ccb/2026-12-01/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "85b6fa78c159b37a747ea0cf": {
-    "id": "85b6fa78c159b37a747ea0cf",
+  "060276b96d4fbe7423bc73cf": {
+    "id": "060276b96d4fbe7423bc73cf",
     "title": "Segundo Ciclo - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-01/",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-02/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "6cacafa151e87f34e3c3f5e0": {
-    "id": "6cacafa151e87f34e3c3f5e0",
+  "91d6bee2581d1b69c24b0caa": {
+    "id": "91d6bee2581d1b69c24b0caa",
     "title": "Visitas Guiadas",
-    "link": "https://www.ccb.pt/evento/visitas-guiadas-a-exposicao-2-museu-mac-ccb/2026-12-01/",
+    "link": "https://www.ccb.pt/evento/visitas-guiadas-a-exposicao-2-museu-mac-ccb/2026-12-02/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -2652,6 +2645,13 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
+  "85249d24716dfb1175426586": {
+    "id": "85249d24716dfb1175426586",
+    "title": "Festas de aniversário para crianças no Museu CCB, Lisboa",
+    "link": "https://www.ccb.pt/evento/festas-de-aniversario-no-museu-mac-ccb/2026-12-08/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
   "7fd066fca8f8f9056c6ccf21": {
     "id": "7fd066fca8f8f9056c6ccf21",
     "title": "Museu em Partilha - Centro Cultural de Belém",
@@ -2677,6 +2677,13 @@
     "id": "b56445b262860d65caad17ee",
     "title": "Marisol - Quando tudo está apenas a começar",
     "link": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-17/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "bad8649fef92ddff0908ebd9": {
+    "id": "bad8649fef92ddff0908ebd9",
+    "title": "Programa Vincular - Serviço de Educação e Mediação",
+    "link": "https://www.ccb.pt/evento/programa-de-educacao-e-mediacao-do-mac-ccb/2027-01-01/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -2784,20 +2791,6 @@
     "link": "https://www.ccb.pt/evento/exposicao-passagens-filipa-correia-de-sousa/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
-  },
-  "4a823c88a25a68a2fbb4c6ff": {
-    "id": "4a823c88a25a68a2fbb4c6ff",
-    "title": "François J. Bonnet & Stephen O'Malley",
-    "link": "https://agendadopedro.pt/concertos/francois-j-bonnet-stephen-o-malley-porto-16993/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "2438b1545d2c9d4d0ff1258d": {
-    "id": "2438b1545d2c9d4d0ff1258d",
-    "title": "Chico Chico",
-    "link": "https://agendadopedro.pt/concertos/chico-chico-porto-16969/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
   },
   "f1a027bcffe8b2ad4d7e5f7a": {
     "id": "f1a027bcffe8b2ad4d7e5f7a",
@@ -2999,6 +2992,13 @@
     "id": "006aab249782e5e8d51911e9",
     "title": "Manel Cruz & Peixe",
     "link": "https://agendadopedro.pt/concertos/manel-cruz-peixe-porto-17129/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "7ac415a435b6cf59fbcae8d0": {
+    "id": "7ac415a435b6cf59fbcae8d0",
+    "title": "Gäll ᛫ Morfose.",
+    "link": "https://agendadopedro.pt/concertos/gall-porto-17685/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
@@ -3982,10 +3982,10 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "bfb274b15ca275b4ed046e56": {
-    "id": "bfb274b15ca275b4ed046e56",
-    "title": "Mika",
-    "link": "https://agendadopedro.pt/concertos/mika-lisboa-17641/",
+  "e6418caaf2971bb94b47c659": {
+    "id": "e6418caaf2971bb94b47c659",
+    "title": "3 Finer",
+    "link": "https://agendadopedro.pt/concertos/3-finer-lisboa-17679/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
@@ -4010,19 +4010,12 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "aa4c9cc2fd1d80ab7d85055b": {
-    "id": "aa4c9cc2fd1d80ab7d85055b",
-    "title": "Within Temptation",
-    "link": "https://agendadopedro.pt/concertos/within-temptation-lisboa-17622/",
+  "fbbe17fdfc233c305ba33db3": {
+    "id": "fbbe17fdfc233c305ba33db3",
+    "title": "The Brian Jonestown Massacre ᛫ Errorr",
+    "link": "https://agendadopedro.pt/concertos/the-brian-jonestown-massacre-lisboa-17680/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
-  },
-  "c5c44fe0a4e84350b72a323e": {
-    "id": "c5c44fe0a4e84350b72a323e",
-    "title": "Todos os concertos marcados para 2026 e 2027 em Portugal",
-    "link": "https://expresso.pt/blitz/agenda/2026-11-30-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea/",
-    "source": "BLITZ Agenda",
-    "kind": "Agenda nacional"
   },
   "0e47e16a8ee03a46167ab86d": {
     "title": "O Quebra-Nozes — Imperial Heritage Ballet",
