@@ -1,11 +1,4 @@
 {
-  "88b22d404b5ecc040555dbed": {
-    "id": "88b22d404b5ecc040555dbed",
-    "title": "Boulez E Zappa",
-    "link": "https://casadamusica.com/event/boulez-e-zappa/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "08dbcf8cae7007dfbd099bb3": {
     "id": "08dbcf8cae7007dfbd099bb3",
     "title": "Vozes Da Radio 35 Anos",
@@ -251,6 +244,13 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
+  "2b2c0209269609fb010ae5ce": {
+    "id": "2b2c0209269609fb010ae5ce",
+    "title": "Ensaio Aberto",
+    "link": "https://casadamusica.com/event/ensaio-aberto/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
   "512b78643cef5abfb5b1d918": {
     "id": "512b78643cef5abfb5b1d918",
     "title": "Esplendor De Viena",
@@ -283,6 +283,13 @@
     "id": "bc123ad946efcbda71d7ebd5",
     "title": "Diego El Cigala 2",
     "link": "https://casadamusica.com/event/diego-el-cigala-2/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "7e8872df0beba152b02a79f9": {
+    "id": "7e8872df0beba152b02a79f9",
+    "title": "Event",
+    "link": "https://casadamusica.com/event/63669/",
     "source": "Casa da Música",
     "kind": "Porto"
   },
@@ -402,6 +409,13 @@
     "id": "65aed1d093492f4157a25cdf",
     "title": "Concerto De Carnaval 4",
     "link": "https://casadamusica.com/event/concerto-de-carnaval-4/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "b3452221454c241145fce3fe": {
+    "id": "b3452221454c241145fce3fe",
+    "title": "Ensaio Aberto 2",
+    "link": "https://casadamusica.com/event/ensaio-aberto-2/",
     "source": "Casa da Música",
     "kind": "Porto"
   },
@@ -598,6 +612,13 @@
     "id": "0bc64099c6a6b44a16eb543f",
     "title": "Grigory Sokolov 5",
     "link": "https://casadamusica.com/event/grigory-sokolov-5/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "51f6ce55dea5ecb0e17fa26f": {
+    "id": "51f6ce55dea5ecb0e17fa26f",
+    "title": "Ensaio Aberto 3",
+    "link": "https://casadamusica.com/event/ensaio-aberto-3/",
     "source": "Casa da Música",
     "kind": "Porto"
   },
@@ -874,27 +895,6 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
-  "fdf09cf80c2486ebd5afbe57": {
-    "id": "fdf09cf80c2486ebd5afbe57",
-    "title": "Summertime",
-    "link": "https://casadamusica.com/event/summertime/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "607c4f4b3f03d65e0203508e": {
-    "id": "607c4f4b3f03d65e0203508e",
-    "title": "Joseph Moog",
-    "link": "https://casadamusica.com/event/joseph-moog/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "0ac677efbf90c4ef8e1d4b1d": {
-    "id": "0ac677efbf90c4ef8e1d4b1d",
-    "title": "A Nona De Beethoven20270917",
-    "link": "https://casadamusica.com/event/a-nona-de-beethoven20270917/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "e451b0c64165d616a8401a63": {
     "id": "e451b0c64165d616a8401a63",
     "title": "Patrulha Pata ao Vivo – Heróis Unidos",
@@ -1140,13 +1140,6 @@
     "source": "Super Bock Arena",
     "kind": "Porto"
   },
-  "19a99985a40b9405540764e2": {
-    "id": "19a99985a40b9405540764e2",
-    "title": "CITY OF THE SUN",
-    "link": "https://www.hardclubporto.com/PT/evento/city-of-the-sun-2026/",
-    "source": "Hard Club",
-    "kind": "Porto"
-  },
   "ff150c405da1f37ce30ac36c": {
     "id": "ff150c405da1f37ce30ac36c",
     "title": "Smorra",
@@ -1161,6 +1154,13 @@
     "source": "Hard Club",
     "kind": "Porto"
   },
+  "d9455435c5de55da202056c7": {
+    "id": "d9455435c5de55da202056c7",
+    "title": "Noelia Gutierrez+Carol D'souza + Special Guest's At Porto",
+    "link": "https://www.hardclubporto.com/PT/evento/noelia-gutierrez-carol-dsouza-special-guests-at-porto-2026/",
+    "source": "Hard Club",
+    "kind": "Porto"
+  },
   "773054cdb52d745a0f5f6e7a": {
     "id": "773054cdb52d745a0f5f6e7a",
     "title": "Auto da Barca do Inferno",
@@ -1172,6 +1172,20 @@
     "id": "92948ba42785841ebcdbf69c",
     "title": "MUSICAL-MENTE",
     "link": "https://www.tnsj.pt/pt/espetaculos/7252/musical-mente/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "35f5dc45d584354e113ee9bd": {
+    "id": "35f5dc45d584354e113ee9bd",
+    "title": "05 Dez Teatro São João Criar e Produzir V publicação Companhia Mascarenhas-Martins, Centro de Estudos de Teatro da Faculdade de Letras da Universidade de Lisboa apresentação Mar...",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7308/criar-e-produzir-v/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "198110e6c53ad4d84fb68e0c": {
+    "id": "198110e6c53ad4d84fb68e0c",
+    "title": "Schubertíada",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7271/shubertiada/",
     "source": "Teatro Nacional São João",
     "kind": "Teatro, dança e ópera — Porto"
   },
@@ -1230,6 +1244,13 @@
     "link": "https://www.teatromunicipaldoporto.pt/pt/programa/quintas-de-leitura-nas-tuas-m-os-come-a-o-precip-cio/",
     "source": "Teatro Municipal do Porto",
     "kind": "Teatro e dança — Porto"
+  },
+  "e315476861d297b1bd862740": {
+    "id": "e315476861d297b1bd862740",
+    "title": "Jewells Mostra Coreografica Europarque",
+    "link": "https://www.bol.pt/Comprar/Bilhetes/190090-jewells_mostra_coreografica-europarque/",
+    "source": "Europarque",
+    "kind": "Aveiro"
   },
   "5f92825197cef4590e7cf74f": {
     "id": "5f92825197cef4590e7cf74f",
@@ -1396,6 +1417,20 @@
     "id": "0670a2b54499f3bb2d9e4270",
     "title": "Cristina Branco Menina, Branco, Eva",
     "link": "https://www.teatroaveirense.pt/index.php/evento/cristina/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "a8239404f14882d054ec9003": {
+    "id": "a8239404f14882d054ec9003",
+    "title": "Quando menos se espera Miguel Falabella",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/quando-menos-se-espera/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "715c2b9ca7c4eb0de1ba2e18": {
+    "id": "715c2b9ca7c4eb0de1ba2e18",
+    "title": "Wim Mertens Solo Piano Tour",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/wim-mertens/",
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
@@ -1735,6 +1770,13 @@
     "source": "PEV Entertainment",
     "kind": "Promotora Porto"
   },
+  "3a0cfebab63b85cd412011cd": {
+    "id": "3a0cfebab63b85cd412011cd",
+    "title": "Meghan Trainor",
+    "link": "https://peventertainment.pt/meghan-trainor/",
+    "source": "PEV Entertainment",
+    "kind": "Promotora Porto"
+  },
   "33fb72fe8dccf3a5bce4af09": {
     "id": "33fb72fe8dccf3a5bce4af09",
     "title": "Ne Yo",
@@ -1872,13 +1914,6 @@
     "id": "89e21f1bb42d313d94f5c7f0",
     "title": "Within Temptation 26 novembro — MEO Arena",
     "link": "https://houseoffun.pt/concertos/within-temptation-lisboa-2027/",
-    "source": "House of Fun",
-    "kind": "Promotora"
-  },
-  "32d19b076bece0ea7d915f8f": {
-    "id": "32d19b076bece0ea7d915f8f",
-    "title": "à venda 2 dez, 09:00",
-    "link": "https://houseoffun.pt/concertos/within-temptation-lisboa-2027/lembrete.ics/",
     "source": "House of Fun",
     "kind": "Promotora"
   },
@@ -2253,10 +2288,10 @@
     "source": "Coliseu dos Recreios",
     "kind": "Grande sala"
   },
-  "76452d025e1baaa0b7df1109": {
-    "id": "76452d025e1baaa0b7df1109",
-    "title": "Gratuito Teatro Micaelense 28 Nov 2026 21:30 Carmen",
-    "link": "https://www.saocarlos.pt/program/carmen-1776857160664/",
+  "c0e9092100283a3d0a41a903": {
+    "id": "c0e9092100283a3d0a41a903",
+    "title": "Teatro Tivoli BBVA 12 Dez 2026 20:30 Natal com Mozart",
+    "link": "https://www.saocarlos.pt/program/natal-com-mozart/",
     "source": "Teatro Nacional de São Carlos",
     "kind": "Ópera — grandes espetáculos"
   },
@@ -2264,13 +2299,6 @@
     "id": "3a1cd305471419090ba7a13e",
     "title": "Teatro Camões 27 Dez 2026 16:00 A bela adormecida",
     "link": "https://www.saocarlos.pt/program/a-bela-adormecida-1776856390312/",
-    "source": "Teatro Nacional de São Carlos",
-    "kind": "Ópera — grandes espetáculos"
-  },
-  "c0e9092100283a3d0a41a903": {
-    "id": "c0e9092100283a3d0a41a903",
-    "title": "Teatro Tivoli BBVA 12 Dez 2026 20:30 Natal com Mozart",
-    "link": "https://www.saocarlos.pt/program/natal-com-mozart/",
     "source": "Teatro Nacional de São Carlos",
     "kind": "Ópera — grandes espetáculos"
   },
@@ -2311,7 +2339,7 @@
   },
   "f687c71cc1ced13066817c0d": {
     "id": "f687c71cc1ced13066817c0d",
-    "title": "Teatro Municipal de Vila Real 22 Jan 2027 21:00 Mátria",
+    "title": "Teatro Municipal de Vila Real 23 Jan 2027 17:30 Mátria",
     "link": "https://www.saocarlos.pt/program/matria-1776856565404/",
     "source": "Teatro Nacional de São Carlos",
     "kind": "Ópera — grandes espetáculos"
@@ -2465,7 +2493,7 @@
   },
   "46e377b8a06832ace2995759": {
     "id": "46e377b8a06832ace2995759",
-    "title": "Programas Públicos",
+    "title": "Programa Publico Mac Ccb",
     "link": "https://www.ccb.pt/evento/programa-publico-mac-ccb/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
@@ -2505,115 +2533,31 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "2be7712232c5e6af1ddacd69": {
-    "id": "2be7712232c5e6af1ddacd69",
-    "title": "Instalacao Zip Zap Circus School",
-    "link": "https://www.ccb.pt/evento/instalacao-zip-zap-circus-school/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "d5e0965bec8f22343f563abf": {
-    "id": "d5e0965bec8f22343f563abf",
-    "title": "Exposicao May I Help You Posso Ajudar",
-    "link": "https://www.ccb.pt/evento/exposicao-may-i-help-you-posso-ajudar/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "79f308df2843e20f5a726b49": {
-    "id": "79f308df2843e20f5a726b49",
-    "title": "Visitas Guiadas Ao Edificio Centro Cultural De Belem",
-    "link": "https://www.ccb.pt/evento/visitas-guiadas-ao-edificio-centro-cultural-de-belem/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "5fa814d556e5d1f6d2c1b386": {
-    "id": "5fa814d556e5d1f6d2c1b386",
-    "title": "Instalacao James Webb",
-    "link": "https://www.ccb.pt/evento/instalacao-james-webb/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "f16e52904656b9928206a898": {
-    "id": "f16e52904656b9928206a898",
-    "title": "Visitas Orientadas E Tematicas Oficinas",
-    "link": "https://www.ccb.pt/evento/visitas-orientadas-e-tematicas-oficinas/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "a00d1bd5dbcf0a19fa394bff": {
-    "id": "a00d1bd5dbcf0a19fa394bff",
-    "title": "Mostra Espanha 2026 Obras Convidadas",
-    "link": "https://www.ccb.pt/evento/mostra-espanha-2026-obras-convidadas/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "25cb156b5cf90e2e627dbf41": {
-    "id": "25cb156b5cf90e2e627dbf41",
+  "29a75b533a33e9d1a49bd6e0": {
+    "id": "29a75b533a33e9d1a49bd6e0",
     "title": "Visitas Guiadas - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/visitas-guiadas-2/2026-12-02/",
+    "link": "https://www.ccb.pt/evento/visitas-guiadas-2/2026-12-03/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "dcb89fee3a32eccc6aea3d4e": {
-    "id": "dcb89fee3a32eccc6aea3d4e",
+  "7e006b12db4414e322977741": {
+    "id": "7e006b12db4414e322977741",
     "title": "Primeira Infância - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-02/",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-03/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "97d49833990bde4f14a6d49c": {
-    "id": "97d49833990bde4f14a6d49c",
+  "686bc69c81ec8bc115933bc0": {
+    "id": "686bc69c81ec8bc115933bc0",
     "title": "Pré-escolar - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-02/",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-03/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "8707596dec7f421fe39aa91e": {
-    "id": "8707596dec7f421fe39aa91e",
-    "title": "Primeiro Ciclo",
-    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-02/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "3a7d3259aefe979a41683788": {
-    "id": "3a7d3259aefe979a41683788",
+  "5f05d5212885db50a20b7804": {
+    "id": "5f05d5212885db50a20b7804",
     "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-02/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "0635a56904671e9fcc94378b": {
-    "id": "0635a56904671e9fcc94378b",
-    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
-    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-02/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "1b5f0f98381a52d23b763ac7": {
-    "id": "1b5f0f98381a52d23b763ac7",
-    "title": "Ângela Ferreira",
-    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-02/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "ff9ac96d8ceadc67f8bf07a4": {
-    "id": "ff9ac96d8ceadc67f8bf07a4",
-    "title": "PARAÍSO, HOJE.",
-    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-02/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "060276b96d4fbe7423bc73cf": {
-    "id": "060276b96d4fbe7423bc73cf",
-    "title": "Segundo Ciclo - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-02/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "91d6bee2581d1b69c24b0caa": {
-    "id": "91d6bee2581d1b69c24b0caa",
-    "title": "Visitas Guiadas",
-    "link": "https://www.ccb.pt/evento/visitas-guiadas-a-exposicao-2-museu-mac-ccb/2026-12-02/",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-03/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -2624,6 +2568,20 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
+  "babaf05f17c85e607ed318ca": {
+    "id": "babaf05f17c85e607ed318ca",
+    "title": "Primeiro Ciclo",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-03/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "d61682994ddf43c7a3bec604": {
+    "id": "d61682994ddf43c7a3bec604",
+    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
+    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-03/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
   "8fb7a045a418f278c7c065d2": {
     "id": "8fb7a045a418f278c7c065d2",
     "title": "Francisca Carvalho - Kouroi al cora",
@@ -2631,10 +2589,38 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
+  "638b76e2645333321582002e": {
+    "id": "638b76e2645333321582002e",
+    "title": "Ângela Ferreira",
+    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-03/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "fb9d215b05b4de1f5119b203": {
+    "id": "fb9d215b05b4de1f5119b203",
+    "title": "PARAÍSO, HOJE.",
+    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-03/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
   "055e25a146d77f02476ff179": {
     "id": "055e25a146d77f02476ff179",
     "title": "May I Help You?",
     "link": "https://www.ccb.pt/evento/exhibition-may-i-help-you-posso-ajudar/2026-12-03/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "1aa2beea7925d8f5bfd2d44e": {
+    "id": "1aa2beea7925d8f5bfd2d44e",
+    "title": "Segundo Ciclo - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-03/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "b968965092bc9347ca8242d9": {
+    "id": "b968965092bc9347ca8242d9",
+    "title": "Visitas Guiadas",
+    "link": "https://www.ccb.pt/evento/visitas-guiadas-a-exposicao-2-museu-mac-ccb/2026-12-03/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -2677,6 +2663,41 @@
     "id": "b56445b262860d65caad17ee",
     "title": "Marisol - Quando tudo está apenas a começar",
     "link": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-17/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "d5e0965bec8f22343f563abf": {
+    "id": "d5e0965bec8f22343f563abf",
+    "title": "Exposicao May I Help You Posso Ajudar",
+    "link": "https://www.ccb.pt/evento/exposicao-may-i-help-you-posso-ajudar/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "5fa814d556e5d1f6d2c1b386": {
+    "id": "5fa814d556e5d1f6d2c1b386",
+    "title": "Instalacao James Webb",
+    "link": "https://www.ccb.pt/evento/instalacao-james-webb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "79f308df2843e20f5a726b49": {
+    "id": "79f308df2843e20f5a726b49",
+    "title": "Visitas Guiadas Ao Edificio Centro Cultural De Belem",
+    "link": "https://www.ccb.pt/evento/visitas-guiadas-ao-edificio-centro-cultural-de-belem/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "f16e52904656b9928206a898": {
+    "id": "f16e52904656b9928206a898",
+    "title": "Visitas Orientadas E Tematicas Oficinas",
+    "link": "https://www.ccb.pt/evento/visitas-orientadas-e-tematicas-oficinas/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "2be7712232c5e6af1ddacd69": {
+    "id": "2be7712232c5e6af1ddacd69",
+    "title": "Instalacao Zip Zap Circus School",
+    "link": "https://www.ccb.pt/evento/instalacao-zip-zap-circus-school/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -2791,27 +2812,6 @@
     "link": "https://www.ccb.pt/evento/exposicao-passagens-filipa-correia-de-sousa/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
-  },
-  "f1a027bcffe8b2ad4d7e5f7a": {
-    "id": "f1a027bcffe8b2ad4d7e5f7a",
-    "title": "Fragile",
-    "link": "https://agendadopedro.pt/concertos/fragile-porto-17637/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "54057db37884e1371aaecf0a": {
-    "id": "54057db37884e1371aaecf0a",
-    "title": "City of the Sun",
-    "link": "https://agendadopedro.pt/concertos/city-of-the-sun-porto-14788/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "06e5c5f83117b63ae76b0832": {
-    "id": "06e5c5f83117b63ae76b0832",
-    "title": "João Paulo Rodrigues",
-    "link": "https://agendadopedro.pt/concertos/joao-paulo-rodrigues-porto-14307/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
   },
   "df264c5d8c9c5236bf5eb361": {
     "id": "df264c5d8c9c5236bf5eb361",
@@ -3604,6 +3604,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "75db78e57d0b45dc2863ef17": {
+    "id": "75db78e57d0b45dc2863ef17",
+    "title": "Ak'chamel",
+    "link": "https://agendadopedro.pt/concertos/ak-chamel-porto-17707/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "c1fa7369e5412f8603f22e91": {
     "id": "c1fa7369e5412f8603f22e91",
     "title": "Zé Amaro",
@@ -3636,6 +3643,13 @@
     "id": "5a5febc4facf8f6630d52e57",
     "title": "Simple Minds ᛫ Level 42",
     "link": "https://agendadopedro.pt/concertos/simple-minds-porto-16107/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "d79095a927faef9f47ae0f54": {
+    "id": "d79095a927faef9f47ae0f54",
+    "title": "Pedro Abrunhosa",
+    "link": "https://agendadopedro.pt/concertos/pedro-abrunhosa-porto-17694/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
@@ -3982,6 +3996,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "5549b32520cb224d01a1a9df": {
+    "id": "5549b32520cb224d01a1a9df",
+    "title": "Tony Carreira & Mickael Carreira & David Carreira",
+    "link": "https://agendadopedro.pt/concertos/tony-carreira-lisboa-16634/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "e6418caaf2971bb94b47c659": {
     "id": "e6418caaf2971bb94b47c659",
     "title": "3 Finer",
@@ -3989,10 +4010,17 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "bae5c1e302cb3ed8d67c5f3b": {
-    "id": "bae5c1e302cb3ed8d67c5f3b",
-    "title": "Plutonio",
-    "link": "https://agendadopedro.pt/concertos/plutonio-lisboa-17646/",
+  "c3789ba62d7cdf3fb01a30e4": {
+    "id": "c3789ba62d7cdf3fb01a30e4",
+    "title": "Dream Theater",
+    "link": "https://agendadopedro.pt/concertos/dream-theater-lisboa-17695/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "ab5d534c1db6a0e2414dac79": {
+    "id": "ab5d534c1db6a0e2414dac79",
+    "title": "Pedro Abrunhosa",
+    "link": "https://agendadopedro.pt/concertos/pedro-abrunhosa-lisboa-17691/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
@@ -4014,6 +4042,13 @@
     "id": "fbbe17fdfc233c305ba33db3",
     "title": "The Brian Jonestown Massacre ᛫ Errorr",
     "link": "https://agendadopedro.pt/concertos/the-brian-jonestown-massacre-lisboa-17680/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "47bf1edca2a37f3c9c75d5ed": {
+    "id": "47bf1edca2a37f3c9c75d5ed",
+    "title": "Tony Ann",
+    "link": "https://agendadopedro.pt/concertos/tony-ann-lisboa-17690/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
