@@ -1,11 +1,4 @@
 {
-  "08dbcf8cae7007dfbd099bb3": {
-    "id": "08dbcf8cae7007dfbd099bb3",
-    "title": "Vozes Da Radio 35 Anos",
-    "link": "https://casadamusica.com/event/vozes-da-radio-35-anos/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "cf58eca9b8bcc8637c065eaf": {
     "id": "cf58eca9b8bcc8637c065eaf",
     "title": "Concerto Das Orquestras Do Ensino Basico Amcc",
@@ -1182,24 +1175,24 @@
     "source": "Super Bock Arena",
     "kind": "Porto"
   },
-  "ff150c405da1f37ce30ac36c": {
-    "id": "ff150c405da1f37ce30ac36c",
-    "title": "Smorra",
-    "link": "https://www.hardclubporto.com/PT/evento/smorra-sold-out-2026/",
-    "source": "Hard Club",
-    "kind": "Porto"
-  },
-  "a79e14a1f5ae8333f684c2e6": {
-    "id": "a79e14a1f5ae8333f684c2e6",
-    "title": "Teletech - Porto",
-    "link": "https://www.hardclubporto.com/PT/evento/teletech-porto-2026/",
-    "source": "Hard Club",
-    "kind": "Porto"
-  },
   "d9455435c5de55da202056c7": {
     "id": "d9455435c5de55da202056c7",
     "title": "Noelia Gutierrez+Carol D'souza + Special Guest's At Porto",
     "link": "https://www.hardclubporto.com/PT/evento/noelia-gutierrez-carol-dsouza-special-guests-at-porto-2026/",
+    "source": "Hard Club",
+    "kind": "Porto"
+  },
+  "a7ee11261271882c475e7fae": {
+    "id": "a7ee11261271882c475e7fae",
+    "title": "NUKI",
+    "link": "https://www.hardclubporto.com/PT/evento/nuki-2026/",
+    "source": "Hard Club",
+    "kind": "Porto"
+  },
+  "21a5326df07331878866fb9c": {
+    "id": "21a5326df07331878866fb9c",
+    "title": "Back To The 90s X 00s",
+    "link": "https://www.hardclubporto.com/PT/evento/back-to-the-90s-x-00s-2026/",
     "source": "Hard Club",
     "kind": "Porto"
   },
@@ -1214,13 +1207,6 @@
     "id": "92948ba42785841ebcdbf69c",
     "title": "MUSICAL-MENTE",
     "link": "https://www.tnsj.pt/pt/espetaculos/7252/musical-mente/",
-    "source": "Teatro Nacional São João",
-    "kind": "Teatro, dança e ópera — Porto"
-  },
-  "35f5dc45d584354e113ee9bd": {
-    "id": "35f5dc45d584354e113ee9bd",
-    "title": "05 Dez Teatro São João Criar e Produzir V publicação Companhia Mascarenhas-Martins, Centro de Estudos de Teatro da Faculdade de Letras da Universidade de Lisboa apresentação Mar...",
-    "link": "https://www.tnsj.pt/pt/espetaculos/7308/criar-e-produzir-v/",
     "source": "Teatro Nacional São João",
     "kind": "Teatro, dança e ópera — Porto"
   },
@@ -1762,125 +1748,6 @@
     "link": "https://everythingisnew.pt/termos-e-condicoes/",
     "source": "Everything Is New",
     "kind": "Promotora"
-  },
-  "1211b9d15d4c884c4efbaf98": {
-    "id": "1211b9d15d4c884c4efbaf98",
-    "title": "Notícias",
-    "link": "https://peventertainment.pt/noticias/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "ffed7b623fc99abed7c0f452": {
-    "id": "ffed7b623fc99abed7c0f452",
-    "title": "Eventos - PEV Entertainment",
-    "link": "https://peventertainment.pt/eventos/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "44b0f036b39b632dab7e83e0": {
-    "id": "44b0f036b39b632dab7e83e0",
-    "title": "Festivais",
-    "link": "https://peventertainment.pt/festivais/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "fe7a48dbfc0e8cc767c0725d": {
-    "id": "fe7a48dbfc0e8cc767c0725d",
-    "title": "Meo Mares",
-    "link": "https://peventertainment.pt/meo-mares/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "50fbbc6e0c65e8a5677083ca": {
-    "id": "50fbbc6e0c65e8a5677083ca",
-    "title": "Meo Sons do Mar",
-    "link": "https://peventertainment.pt/meo-sons-do-mar/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "173f30c97a614a52d248bf6e": {
-    "id": "173f30c97a614a52d248bf6e",
-    "title": "Arquivo - PEV Entertainment",
-    "link": "https://peventertainment.pt/arquivo/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "3a0cfebab63b85cd412011cd": {
-    "id": "3a0cfebab63b85cd412011cd",
-    "title": "Meghan Trainor",
-    "link": "https://peventertainment.pt/meghan-trainor/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "33fb72fe8dccf3a5bce4af09": {
-    "id": "33fb72fe8dccf3a5bce4af09",
-    "title": "Ne Yo",
-    "link": "https://peventertainment.pt/ne-yo/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "2aa5663dc566450f14191de3": {
-    "id": "2aa5663dc566450f14191de3",
-    "title": "Mika",
-    "link": "https://peventertainment.pt/mika/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "48eaeb7ada8e51217ec18028": {
-    "id": "48eaeb7ada8e51217ec18028",
-    "title": "Joao Gomes",
-    "link": "https://peventertainment.pt/joao-gomes/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "d696dd7159ee31c662c71954": {
-    "id": "d696dd7159ee31c662c71954",
-    "title": "Dino Dsantiago",
-    "link": "https://peventertainment.pt/dino-dsantiago/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "ffd9a7c3a47923533f520d4f": {
-    "id": "ffd9a7c3a47923533f520d4f",
-    "title": "Luis Trigacheiro",
-    "link": "https://peventertainment.pt/luis-trigacheiro/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "0d6c99243e5277535801a2eb": {
-    "id": "0d6c99243e5277535801a2eb",
-    "title": "Buraka Som Sistema",
-    "link": "https://peventertainment.pt/buraka-som-sistema/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "7be2d59348a3a477ba9bb063": {
-    "id": "7be2d59348a3a477ba9bb063",
-    "title": "Fernando Daniel",
-    "link": "https://peventertainment.pt/fernando-daniel/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "6c08fa337794d9c4a1b80462": {
-    "id": "6c08fa337794d9c4a1b80462",
-    "title": "Rod Stewart",
-    "link": "https://peventertainment.pt/rod-stewart/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "60d15e3b33d0b761cfe7e422": {
-    "id": "60d15e3b33d0b761cfe7e422",
-    "title": "Sara Correia",
-    "link": "https://peventertainment.pt/sara-correia/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
-  },
-  "3ed895365281700aa7276b84": {
-    "id": "3ed895365281700aa7276b84",
-    "title": "Política de Privacidade | RGPD | Cookies",
-    "link": "https://peventertainment.pt/politica-de-privacidade/",
-    "source": "PEV Entertainment",
-    "kind": "Promotora Porto"
   },
   "829a09beb03f752049d9276d": {
     "id": "829a09beb03f752049d9276d",
@@ -2575,73 +2442,24 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "e2a391f55d34eb2b3f01e00f": {
-    "id": "e2a391f55d34eb2b3f01e00f",
+  "f1aefd13230e1c4b87a65c62": {
+    "id": "f1aefd13230e1c4b87a65c62",
     "title": "Primeira Infância - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-04/",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-05/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "719c63b6264088390e7f6f01": {
-    "id": "719c63b6264088390e7f6f01",
+  "47cf0e29359938bd4e076cdf": {
+    "id": "47cf0e29359938bd4e076cdf",
     "title": "Pré-escolar - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-04/",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-05/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "9e962f6cd5365eda05c62f49": {
-    "id": "9e962f6cd5365eda05c62f49",
+  "e4ba8a83ef2736357bb13016": {
+    "id": "e4ba8a83ef2736357bb13016",
     "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-04/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "6e5ebe76caeb3dbf6a814ea9": {
-    "id": "6e5ebe76caeb3dbf6a814ea9",
-    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
-    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-04/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "31caf281d54d4fd00d73f2a7": {
-    "id": "31caf281d54d4fd00d73f2a7",
-    "title": "Primeiro Ciclo",
-    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-04/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "21af6c4d392d7263adf6a10c": {
-    "id": "21af6c4d392d7263adf6a10c",
-    "title": "Neïl Beloufa - Algospeak",
-    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-04/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "b02a050aff32c797352f2e3f": {
-    "id": "b02a050aff32c797352f2e3f",
-    "title": "Francisca Carvalho - Kouroi al cora",
-    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-04/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "a228bb6a93c5f7cf446f9261": {
-    "id": "a228bb6a93c5f7cf446f9261",
-    "title": "Ângela Ferreira",
-    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-04/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "1993c5bb2bdcc58a4fc04f4d": {
-    "id": "1993c5bb2bdcc58a4fc04f4d",
-    "title": "PARAÍSO, HOJE.",
-    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-04/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "35bf4e6a28ccc2775104419f": {
-    "id": "35bf4e6a28ccc2775104419f",
-    "title": "Segundo Ciclo - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-04/",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-05/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -2649,6 +2467,55 @@
     "id": "1cde25d35108ce5288d69c15",
     "title": "Aprender a brincar para a brincar aprender- Projeto Lúdico MAC/CCB",
     "link": "https://www.ccb.pt/evento/aprender-a-brincar-para-a-brincar-aprender-projeto-ludico-mac-ccb/2026-12-05/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "a33f8f87df2f6e60a5dc6b7e": {
+    "id": "a33f8f87df2f6e60a5dc6b7e",
+    "title": "Neïl Beloufa - Algospeak",
+    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-05/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "3d2b67b7ee2f3e45559e23d4": {
+    "id": "3d2b67b7ee2f3e45559e23d4",
+    "title": "Primeiro Ciclo",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-05/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "66afba60385b6457fccac578": {
+    "id": "66afba60385b6457fccac578",
+    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
+    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-05/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "7bd69e00925aa6f294d47fea": {
+    "id": "7bd69e00925aa6f294d47fea",
+    "title": "Francisca Carvalho - Kouroi al cora",
+    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-05/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "7e5044581783dab3da6bea83": {
+    "id": "7e5044581783dab3da6bea83",
+    "title": "Ângela Ferreira",
+    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-05/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "37f236f030589c1138480a04": {
+    "id": "37f236f030589c1138480a04",
+    "title": "PARAÍSO, HOJE.",
+    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-05/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "876506881fffbadb016c8ce3": {
+    "id": "876506881fffbadb016c8ce3",
+    "title": "Segundo Ciclo - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-05/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -2750,6 +2617,13 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
+  "f3745c0989045c27d841adc4": {
+    "id": "f3745c0989045c27d841adc4",
+    "title": "Mist Um Filme De Damien Jalet",
+    "link": "https://www.ccb.pt/evento/mist-um-filme-de-damien-jalet/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
   "64fde51d76387ce5b801cc4d": {
     "id": "64fde51d76387ce5b801cc4d",
     "title": "Filamentos Da Voz Musica No Museu",
@@ -2847,41 +2721,6 @@
     "link": "https://www.ccb.pt/evento/exposicao-passagens-filipa-correia-de-sousa/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
-  },
-  "9ac2135895a545b9e1882bf8": {
-    "id": "9ac2135895a545b9e1882bf8",
-    "title": "Vozes da Rádio",
-    "link": "https://agendadopedro.pt/concertos/vozes-da-radio-porto-16261/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "49345143a2019d71a84ef4e7": {
-    "id": "49345143a2019d71a84ef4e7",
-    "title": "Turno",
-    "link": "https://agendadopedro.pt/concertos/turno-porto-17439/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "97a5f906587aa74e3dd8e104": {
-    "id": "97a5f906587aa74e3dd8e104",
-    "title": "Smorra",
-    "link": "https://agendadopedro.pt/concertos/smorra-porto-16311/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "8f5389166a8fa1567ee66009": {
-    "id": "8f5389166a8fa1567ee66009",
-    "title": "Fogo Fogo",
-    "link": "https://agendadopedro.pt/concertos/fogo-fogo-porto-17644/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "4d312cf30c41caf3a18d2f23": {
-    "id": "4d312cf30c41caf3a18d2f23",
-    "title": "Will Samson",
-    "link": "https://agendadopedro.pt/concertos/will-samson-porto-17305/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
   },
   "467ece576064abe00776ac34": {
     "id": "467ece576064abe00776ac34",
@@ -4010,24 +3849,10 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "16d8840418d967ce499f7dc6": {
-    "id": "16d8840418d967ce499f7dc6",
-    "title": "Deixem o Pimba em Paz",
-    "link": "https://agendadopedro.pt/concertos/deixem-o-pimba-em-paz-povoa-de-varzim-15845/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
   "5aadc3a06177c6dea4b72dab": {
     "id": "5aadc3a06177c6dea4b72dab",
     "title": "Efterklang",
     "link": "https://agendadopedro.pt/concertos/efterklang-lisboa-13303/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "bea7b9694e7d0fee7158ef10": {
-    "id": "bea7b9694e7d0fee7158ef10",
-    "title": "GNR \"In Vivo\"",
-    "link": "https://agendadopedro.pt/concertos/gnr-lisboa-17177/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
