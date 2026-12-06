@@ -1,25 +1,4 @@
 {
-  "cf58eca9b8bcc8637c065eaf": {
-    "id": "cf58eca9b8bcc8637c065eaf",
-    "title": "Concerto Das Orquestras Do Ensino Basico Amcc",
-    "link": "https://casadamusica.com/event/concerto-das-orquestras-do-ensino-basico-amcc/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "40a6bae7a032d735702ae539": {
-    "id": "40a6bae7a032d735702ae539",
-    "title": "Pijamas De Natal 4",
-    "link": "https://casadamusica.com/event/pijamas-de-natal-4/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "f390bef9672b2c1ee171f581": {
-    "id": "f390bef9672b2c1ee171f581",
-    "title": "A Nona De Mahler",
-    "link": "https://casadamusica.com/event/a-nona-de-mahler/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "bd4f23d31edbc6ae6478b7cb": {
     "id": "bd4f23d31edbc6ae6478b7cb",
     "title": "Concerto Escolar %C2%B7 O Natal Do Cvs",
@@ -930,6 +909,13 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
+  "ef7ccaf00e71e2e64dfaac2a": {
+    "id": "ef7ccaf00e71e2e64dfaac2a",
+    "title": "Premio Suggia 2",
+    "link": "https://casadamusica.com/event/premio-suggia-2/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
   "61ba780540a9ad1c65aac6bf": {
     "id": "61ba780540a9ad1c65aac6bf",
     "title": "Sara Correia",
@@ -1168,13 +1154,6 @@
     "source": "Super Bock Arena",
     "kind": "Porto"
   },
-  "d9455435c5de55da202056c7": {
-    "id": "d9455435c5de55da202056c7",
-    "title": "Noelia Gutierrez+Carol D'souza + Special Guest's At Porto",
-    "link": "https://www.hardclubporto.com/PT/evento/noelia-gutierrez-carol-dsouza-special-guests-at-porto-2026/",
-    "source": "Hard Club",
-    "kind": "Porto"
-  },
   "a7ee11261271882c475e7fae": {
     "id": "a7ee11261271882c475e7fae",
     "title": "NUKI",
@@ -1186,6 +1165,13 @@
     "id": "21a5326df07331878866fb9c",
     "title": "Back To The 90s X 00s",
     "link": "https://www.hardclubporto.com/PT/evento/back-to-the-90s-x-00s-2026/",
+    "source": "Hard Club",
+    "kind": "Porto"
+  },
+  "1e354cce942d0ff3197743f2": {
+    "id": "1e354cce942d0ff3197743f2",
+    "title": "Remember 90vs00 - Porto Edition - 11 Dez",
+    "link": "https://www.hardclubporto.com/PT/evento/remember-90vs00-porto-edition-11-dez-2026/",
     "source": "Hard Club",
     "kind": "Porto"
   },
@@ -1452,13 +1438,6 @@
     "id": "cb516374e36edd2d213ff54d",
     "title": "Imprensa - Everything Is New",
     "link": "https://everythingisnew.pt/imprensa/",
-    "source": "Everything Is New",
-    "kind": "Promotora"
-  },
-  "c71438596298e325191418fa": {
-    "id": "c71438596298e325191418fa",
-    "title": "THE BEATLES SYMPHONIC FANTASY",
-    "link": "https://everythingisnew.pt/the-beatles-symphonic-fantasy/",
     "source": "Everything Is New",
     "kind": "Promotora"
   },
@@ -2393,33 +2372,432 @@
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
-  "467ece576064abe00776ac34": {
-    "id": "467ece576064abe00776ac34",
-    "title": "Napa",
-    "link": "https://agendadopedro.pt/concertos/napa-porto-17491/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
+  "cc0bdf1bf8713dc671a5b343": {
+    "id": "cc0bdf1bf8713dc671a5b343",
+    "title": "Exposições Atuais",
+    "link": "https://www.ccb.pt/evento/exposicoes-atuais-museu-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
   },
-  "2f4c69379df59c837bd1ed4d": {
-    "id": "2f4c69379df59c837bd1ed4d",
-    "title": "Smorra",
-    "link": "https://agendadopedro.pt/concertos/smorra-porto-16400/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
+  "28fb45ac45e105be3a784352": {
+    "id": "28fb45ac45e105be3a784352",
+    "title": "Exposições Futuras",
+    "link": "https://www.ccb.pt/evento/exposicoes-futuras-museu-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
   },
-  "b37e345dee0b41a2b81b0241": {
-    "id": "b37e345dee0b41a2b81b0241",
-    "title": "This Will Destroy You",
-    "link": "https://agendadopedro.pt/concertos/this-will-destroy-you-porto-16023/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
+  "ebc7cb3983583d09d676ac62": {
+    "id": "ebc7cb3983583d09d676ac62",
+    "title": "Exposições Passadas",
+    "link": "https://www.ccb.pt/evento/exposicoes-passadas-museu-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
   },
-  "6ed73d0919ec4b5cbb51b987": {
-    "id": "6ed73d0919ec4b5cbb51b987",
-    "title": "Bruno de Seda",
-    "link": "https://agendadopedro.pt/concertos/bruno-de-seda-porto-17304/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
+  "dbb741d992a214ac9a9462cb": {
+    "id": "dbb741d992a214ac9a9462cb",
+    "title": "Programa Educativo",
+    "link": "https://www.ccb.pt/evento/programa-de-educacao-e-mediacao-do-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "17d2643a29170a774cb44424": {
+    "id": "17d2643a29170a774cb44424",
+    "title": "Programa Ludico Servico Educativo Museu Macccb",
+    "link": "https://www.ccb.pt/evento/programa-ludico-servico-educativo-museu-macccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "62b4ec219b2b812b7642fe2d": {
+    "id": "62b4ec219b2b812b7642fe2d",
+    "title": "Primeira Infância",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "c26c03b3cff948cc5d231b07": {
+    "id": "c26c03b3cff948cc5d231b07",
+    "title": "Pré-escolar",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "220de9bd324c6a74292d85b9": {
+    "id": "220de9bd324c6a74292d85b9",
+    "title": "Primeiro Ciclo",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "b7c890886dff3260cfea7580": {
+    "id": "b7c890886dff3260cfea7580",
+    "title": "Segundo Ciclo",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "06f6df80231248e145d888fd": {
+    "id": "06f6df80231248e145d888fd",
+    "title": "Terceiro Ciclo e Secundário",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "31e79d76701feeeb216743c9": {
+    "id": "31e79d76701feeeb216743c9",
+    "title": "Universitário",
+    "link": "https://www.ccb.pt/evento/universitario/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "413567f1d8b493809ae75e7b": {
+    "id": "413567f1d8b493809ae75e7b",
+    "title": "Educação Inclusiva",
+    "link": "https://www.ccb.pt/evento/educacao-inclusiva-escolas-museu-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "c33a03dc45acfe9d22ea29cf": {
+    "id": "c33a03dc45acfe9d22ea29cf",
+    "title": "Atividades Para Familias Museu Mac Ccb",
+    "link": "https://www.ccb.pt/evento/atividades-para-familias-museu-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "cf2372f24d06e0a9a2ad3b7c": {
+    "id": "cf2372f24d06e0a9a2ad3b7c",
+    "title": "Oficinas de Férias no MAC/CCB",
+    "link": "https://www.ccb.pt/evento/oficinas-de-ferias-no-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "23ac50dcdbbf947b8242ab17": {
+    "id": "23ac50dcdbbf947b8242ab17",
+    "title": "Aniversários",
+    "link": "https://www.ccb.pt/evento/festas-de-aniversario-no-museu-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "46e377b8a06832ace2995759": {
+    "id": "46e377b8a06832ace2995759",
+    "title": "Programa Publico Mac Ccb",
+    "link": "https://www.ccb.pt/evento/programa-publico-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "5258f913ff426266cfc992e6": {
+    "id": "5258f913ff426266cfc992e6",
+    "title": "Curso",
+    "link": "https://www.ccb.pt/evento/curso-uma-viagem-atlantica-atraves-da-arte-moderna/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "6593f8ceac90b61fa130b55b": {
+    "id": "6593f8ceac90b61fa130b55b",
+    "title": "Museu em Partilha",
+    "link": "https://www.ccb.pt/evento/museu-em-partilha/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "4b7eb5c106eb588023ce31b9": {
+    "id": "4b7eb5c106eb588023ce31b9",
+    "title": "Visitas Guiadas",
+    "link": "https://www.ccb.pt/evento/visitas-guiadas-2/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "cf1b714368da3f0c8ec44f89": {
+    "id": "cf1b714368da3f0c8ec44f89",
+    "title": "A Abertura",
+    "link": "https://www.ccb.pt/evento/abertura-do-museu-de-arte-contemporanea-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "08024d93362f874fd6d62d79": {
+    "id": "08024d93362f874fd6d62d79",
+    "title": "Mercado CCB",
+    "link": "https://www.ccb.pt/evento/mercado-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "66afba60385b6457fccac578": {
+    "id": "66afba60385b6457fccac578",
+    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
+    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-05/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "a33f8f87df2f6e60a5dc6b7e": {
+    "id": "a33f8f87df2f6e60a5dc6b7e",
+    "title": "Neïl Beloufa - Algospeak",
+    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-05/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "7bd69e00925aa6f294d47fea": {
+    "id": "7bd69e00925aa6f294d47fea",
+    "title": "Francisca Carvalho - Kouroi al cora",
+    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-05/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "7e5044581783dab3da6bea83": {
+    "id": "7e5044581783dab3da6bea83",
+    "title": "Ângela Ferreira",
+    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-05/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "37f236f030589c1138480a04": {
+    "id": "37f236f030589c1138480a04",
+    "title": "PARAÍSO, HOJE.",
+    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-05/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "905f87b97104b2534ec8bb8b": {
+    "id": "905f87b97104b2534ec8bb8b",
+    "title": "Primeira Infância - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-06/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "abc0b56cbac8b69d9c783d01": {
+    "id": "abc0b56cbac8b69d9c783d01",
+    "title": "Pré-escolar - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-06/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "b86aa29b492c7e7f449fed61": {
+    "id": "b86aa29b492c7e7f449fed61",
+    "title": "Primeiro Ciclo",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-06/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "baf0e20f4b75607fbe426203": {
+    "id": "baf0e20f4b75607fbe426203",
+    "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-06/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "be4fcf6397c1101e4f59071c": {
+    "id": "be4fcf6397c1101e4f59071c",
+    "title": "Aprender a brincar para a brincar aprender- Projeto Lúdico MAC/CCB",
+    "link": "https://www.ccb.pt/evento/aprender-a-brincar-para-a-brincar-aprender-projeto-ludico-mac-ccb/2026-12-06/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "eb1738500b9c0c450a77e88e": {
+    "id": "eb1738500b9c0c450a77e88e",
+    "title": "Segundo Ciclo - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-06/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "b06f527cb5e665d1ca89c5f4": {
+    "id": "b06f527cb5e665d1ca89c5f4",
+    "title": "Visitas Guiadas",
+    "link": "https://www.ccb.pt/evento/visitas-guiadas-a-exposicao-2-museu-mac-ccb/2026-12-06/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "85249d24716dfb1175426586": {
+    "id": "85249d24716dfb1175426586",
+    "title": "Festas de aniversário para crianças no Museu CCB, Lisboa",
+    "link": "https://www.ccb.pt/evento/festas-de-aniversario-no-museu-mac-ccb/2026-12-08/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "7fd066fca8f8f9056c6ccf21": {
+    "id": "7fd066fca8f8f9056c6ccf21",
+    "title": "Museu em Partilha - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/museu-em-partilha/2026-12-12/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "b8ef57a832ed267af805d07e": {
+    "id": "b8ef57a832ed267af805d07e",
+    "title": "Performance Mutantes Entre O Teatro E O Museu",
+    "link": "https://www.ccb.pt/evento/performance-mutantes-entre-o-teatro-e-o-museu/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "1ffcb34b2f3058fefd485366": {
+    "id": "1ffcb34b2f3058fefd485366",
+    "title": "Ferias De Natal Museu Mac Ccb",
+    "link": "https://www.ccb.pt/evento/ferias-de-natal-museu-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "b56445b262860d65caad17ee": {
+    "id": "b56445b262860d65caad17ee",
+    "title": "Marisol - Quando tudo está apenas a começar",
+    "link": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-17/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "d5e0965bec8f22343f563abf": {
+    "id": "d5e0965bec8f22343f563abf",
+    "title": "Exposicao May I Help You Posso Ajudar",
+    "link": "https://www.ccb.pt/evento/exposicao-may-i-help-you-posso-ajudar/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "0cfcf48e9bd739dd7a5465f2": {
+    "id": "0cfcf48e9bd739dd7a5465f2",
+    "title": "Visitas Guiadas - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/visitas-guiadas-2/2026-12-30/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "5fa814d556e5d1f6d2c1b386": {
+    "id": "5fa814d556e5d1f6d2c1b386",
+    "title": "Instalacao James Webb",
+    "link": "https://www.ccb.pt/evento/instalacao-james-webb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "79f308df2843e20f5a726b49": {
+    "id": "79f308df2843e20f5a726b49",
+    "title": "Visitas Guiadas Ao Edificio Centro Cultural De Belem",
+    "link": "https://www.ccb.pt/evento/visitas-guiadas-ao-edificio-centro-cultural-de-belem/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "f16e52904656b9928206a898": {
+    "id": "f16e52904656b9928206a898",
+    "title": "Visitas Orientadas E Tematicas Oficinas",
+    "link": "https://www.ccb.pt/evento/visitas-orientadas-e-tematicas-oficinas/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "2be7712232c5e6af1ddacd69": {
+    "id": "2be7712232c5e6af1ddacd69",
+    "title": "Instalacao Zip Zap Circus School",
+    "link": "https://www.ccb.pt/evento/instalacao-zip-zap-circus-school/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "bad8649fef92ddff0908ebd9": {
+    "id": "bad8649fef92ddff0908ebd9",
+    "title": "Programa Vincular - Serviço de Educação e Mediação",
+    "link": "https://www.ccb.pt/evento/programa-de-educacao-e-mediacao-do-mac-ccb/2027-01-01/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "11641b78d0ed25289f41a421": {
+    "id": "11641b78d0ed25289f41a421",
+    "title": "Musicas Da Revolucao Musica No Museu",
+    "link": "https://www.ccb.pt/evento/musicas-da-revolucao-musica-no-museu/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "f3745c0989045c27d841adc4": {
+    "id": "f3745c0989045c27d841adc4",
+    "title": "Mist Um Filme De Damien Jalet",
+    "link": "https://www.ccb.pt/evento/mist-um-filme-de-damien-jalet/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "64fde51d76387ce5b801cc4d": {
+    "id": "64fde51d76387ce5b801cc4d",
+    "title": "Filamentos Da Voz Musica No Museu",
+    "link": "https://www.ccb.pt/evento/filamentos-da-voz-musica-no-museu/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "71f832e90dd284ada670a057": {
+    "id": "71f832e90dd284ada670a057",
+    "title": "Exposicao Zurich Mon Amour",
+    "link": "https://www.ccb.pt/evento/exposicao-zurich-mon-amour/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "74cd6eea1af3550eaf298fa2": {
+    "id": "74cd6eea1af3550eaf298fa2",
+    "title": "Arquiteturas Do Som",
+    "link": "https://www.ccb.pt/evento/arquiteturas-do-som/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "71de7fe418450df073acfbbb": {
+    "id": "71de7fe418450df073acfbbb",
+    "title": "Ciclo de Conferências - A partir da exposição Zürich, Mon Amour",
+    "link": "https://www.ccb.pt/evento/ciclo-de-conferencias/2027-03-17/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "4e6e0a5fa593254da463d38e": {
+    "id": "4e6e0a5fa593254da463d38e",
+    "title": "Exposicao Ser Pos Moderno Em Portugal",
+    "link": "https://www.ccb.pt/evento/exposicao-ser-pos-moderno-em-portugal/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "446d6dec50622c7453617806": {
+    "id": "446d6dec50622c7453617806",
+    "title": "Linhas De Escuta",
+    "link": "https://www.ccb.pt/evento/linhas-de-escuta/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "b498c7f0d25cfd1a251beb60": {
+    "id": "b498c7f0d25cfd1a251beb60",
+    "title": "Tramas Sonoras Musica No Museu",
+    "link": "https://www.ccb.pt/evento/tramas-sonoras-musica-no-museu/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "ee3c1f86a945229fa2057d7c": {
+    "id": "ee3c1f86a945229fa2057d7c",
+    "title": "Exposicao Marion Scemama David Wojnarowicz",
+    "link": "https://www.ccb.pt/evento/exposicao-marion-scemama-david-wojnarowicz/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "275154fda602b0b2c66897d2": {
+    "id": "275154fda602b0b2c66897d2",
+    "title": "Exposicao Passagens Diogo Pinto",
+    "link": "https://www.ccb.pt/evento/exposicao-passagens-diogo-pinto/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "a70bde009a07644d899d93a1": {
+    "id": "a70bde009a07644d899d93a1",
+    "title": "Exposicao Enokura",
+    "link": "https://www.ccb.pt/evento/exposicao-enokura/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "ead692df05faa3419fb88064": {
+    "id": "ead692df05faa3419fb88064",
+    "title": "Exposicao Doce Da Casa",
+    "link": "https://www.ccb.pt/evento/exposicao-doce-da-casa/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "1348873fe2d0a7a32392ae46": {
+    "id": "1348873fe2d0a7a32392ae46",
+    "title": "Exposicao Tunga Lucido Nigredo",
+    "link": "https://www.ccb.pt/evento/exposicao-tunga-lucido-nigredo/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "bfc04c1587585ed5cc542275": {
+    "id": "bfc04c1587585ed5cc542275",
+    "title": "Exposicao Hanging Out De Cindy Sherman A Wolfgang Tillmans",
+    "link": "https://www.ccb.pt/evento/exposicao-hanging-out-de-cindy-sherman-a-wolfgang-tillmans/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "0f946fc9c2b3d3548fd1c007": {
+    "id": "0f946fc9c2b3d3548fd1c007",
+    "title": "Exposicao Passagens Filipa Correia De Sousa",
+    "link": "https://www.ccb.pt/evento/exposicao-passagens-filipa-correia-de-sousa/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
   },
   "f87a2301d1f600b8e307009c": {
     "id": "f87a2301d1f600b8e307009c",
@@ -3524,13 +3902,6 @@
     "id": "5aadc3a06177c6dea4b72dab",
     "title": "Efterklang",
     "link": "https://agendadopedro.pt/concertos/efterklang-lisboa-13303/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "487858db5c7d1fe8349a9516": {
-    "id": "487858db5c7d1fe8349a9516",
-    "title": "The Beatles Symphonic Fantasy",
-    "link": "https://agendadopedro.pt/concertos/the-beatles-symphonic-fantasy-lisboa-12513/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
