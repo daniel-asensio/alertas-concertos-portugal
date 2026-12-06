@@ -1280,13 +1280,6 @@
     "source": "Europarque",
     "kind": "Aveiro"
   },
-  "9c2cb3f9437d98df1d8b093f": {
-    "id": "9c2cb3f9437d98df1d8b093f",
-    "title": "en.tre.nar.ra.ti.vas [ESTREIA] Red Cloud Teatro de Marionetas",
-    "link": "https://www.teatroaveirense.pt/index.php/evento/en-tre-nar-ra-ti-vas-estreia/",
-    "source": "Teatro Aveirense",
-    "kind": "Aveiro"
-  },
   "ee9ad36d5194b8b9619f06d8": {
     "id": "ee9ad36d5194b8b9619f06d8",
     "title": "As mais belas coisas do mundo Joana Providência",
@@ -2337,24 +2330,10 @@
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
-  "0f1cec674e3a94aaffd9db8c": {
-    "id": "0f1cec674e3a94aaffd9db8c",
-    "title": "Atelier 06 Dez 2026 15:00 Quem me acordar, cem anos irá dançar!",
-    "link": "https://www.cnb.pt/program/atelier-a-bela-adormecida/",
-    "source": "Companhia Nacional de Bailado",
-    "kind": "Ballet e dança — grandes espetáculos"
-  },
   "4637cac639c7c56db0f342cf": {
     "id": "4637cac639c7c56db0f342cf",
     "title": "Gratuito Conversa pré-espetáculo 19 Dez 2026 17:00 Vamos Falar de Dança",
     "link": "https://www.cnb.pt/program/vamos-falar-de-danca-2627/",
-    "source": "Companhia Nacional de Bailado",
-    "kind": "Ballet e dança — grandes espetáculos"
-  },
-  "ab25e07a54bf7be5d456a83b": {
-    "id": "ab25e07a54bf7be5d456a83b",
-    "title": "Carmina Burana 2026",
-    "link": "https://www.cnb.pt/program/carmina-burana-2026/",
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
@@ -2365,10 +2344,38 @@
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
+  "ab25e07a54bf7be5d456a83b": {
+    "id": "ab25e07a54bf7be5d456a83b",
+    "title": "Carmina Burana 2026",
+    "link": "https://www.cnb.pt/program/carmina-burana-2026/",
+    "source": "Companhia Nacional de Bailado",
+    "kind": "Ballet e dança — grandes espetáculos"
+  },
+  "0f1cec674e3a94aaffd9db8c": {
+    "id": "0f1cec674e3a94aaffd9db8c",
+    "title": "Atelier 06 Dez 2026 15:00 Quem me acordar, cem anos irá dançar!",
+    "link": "https://www.cnb.pt/program/atelier-a-bela-adormecida/",
+    "source": "Companhia Nacional de Bailado",
+    "kind": "Ballet e dança — grandes espetáculos"
+  },
   "16c5b772f5f61d8dc50ae498": {
     "id": "16c5b772f5f61d8dc50ae498",
     "title": "18 Jan 2027 19:00 Clube de Leituras Dançadas",
     "link": "https://www.cnb.pt/program/clube-de-leituras-dancadas-2627/",
+    "source": "Companhia Nacional de Bailado",
+    "kind": "Ballet e dança — grandes espetáculos"
+  },
+  "8801cbeb349f4213457964ad": {
+    "id": "8801cbeb349f4213457964ad",
+    "title": "30 Jan 2027 21:30 Only Duos",
+    "link": "https://www.cnb.pt/program/only-duos-26-27/",
+    "source": "Companhia Nacional de Bailado",
+    "kind": "Ballet e dança — grandes espetáculos"
+  },
+  "bc6e45d6a31b6695100bd95e": {
+    "id": "bc6e45d6a31b6695100bd95e",
+    "title": "Atelier 13 Fev 2027 10:30 Na roda a rodar, põe os pés no ar!",
+    "link": "https://www.cnb.pt/program/atelier-carmina-burana/",
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
@@ -3394,6 +3401,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "ef347e2b04a18a2729669f57": {
+    "id": "ef347e2b04a18a2729669f57",
+    "title": "Yerai Cortés",
+    "link": "https://agendadopedro.pt/concertos/yerai-cortes-porto-17804/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "6ab92fbc29093da54b55dd25": {
     "id": "6ab92fbc29093da54b55dd25",
     "title": "Dominguinho",
@@ -3723,6 +3737,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "843bf9a22e966dfaeebb972f": {
+    "id": "843bf9a22e966dfaeebb972f",
+    "title": "Damien Jurado & Alela Diane",
+    "link": "https://agendadopedro.pt/concertos/damien-jurado-alela-diane-porto-17784/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "524ab104f11bd656c218f418": {
     "id": "524ab104f11bd656c218f418",
     "title": "Elba Ramalho",
@@ -3954,17 +3975,10 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "1857e2b7180c653fcaeebeaa": {
-    "id": "1857e2b7180c653fcaeebeaa",
-    "title": "Agnes Obel",
-    "link": "https://agendadopedro.pt/concertos/agnes-obel-braga-17739/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "3ecf636fe5a68bb0fa3f6d55": {
-    "id": "3ecf636fe5a68bb0fa3f6d55",
-    "title": "God Save the Queen",
-    "link": "https://agendadopedro.pt/concertos/god-save-the-queen-gondomar-17734/",
+  "23ac1e0e33a9c48a45b6640d": {
+    "id": "23ac1e0e33a9c48a45b6640d",
+    "title": "Lisbon International Symphonic Orchestra & Choral Phydellius \"Vangelis\"",
+    "link": "https://agendadopedro.pt/concertos/lisbon-international-symphonic-orchestra-lisboa-17805/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
