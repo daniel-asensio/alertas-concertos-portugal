@@ -2162,13 +2162,6 @@
     "source": "MEO Arena",
     "kind": "Grande sala"
   },
-  "c15629d78db7d49b70f4098c": {
-    "id": "c15629d78db7d49b70f4098c",
-    "title": "Elida Almeida Spedju",
-    "link": "https://coliseulisboa.com/eventos/elida-almeida-spedju/",
-    "source": "Coliseu dos Recreios",
-    "kind": "Grande sala"
-  },
   "d454e622f99a0b0ace5a06c9": {
     "id": "d454e622f99a0b0ace5a06c9",
     "title": "Circo De Natal Do Coliseu Dos Recreios 2026",
@@ -2264,6 +2257,13 @@
     "id": "6afdf881f1798be7bf02c3ab",
     "title": "Party Life By Cabrita 2",
     "link": "https://coliseulisboa.com/eventos/party-life-by-cabrita-2/",
+    "source": "Coliseu dos Recreios",
+    "kind": "Grande sala"
+  },
+  "a36e688d91a36962274533d8": {
+    "id": "a36e688d91a36962274533d8",
+    "title": "Garry Nos Momento",
+    "link": "https://coliseulisboa.com/eventos/garry-nos-momento/",
     "source": "Coliseu dos Recreios",
     "kind": "Grande sala"
   },
@@ -2519,41 +2519,6 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "66afba60385b6457fccac578": {
-    "id": "66afba60385b6457fccac578",
-    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
-    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-05/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "a33f8f87df2f6e60a5dc6b7e": {
-    "id": "a33f8f87df2f6e60a5dc6b7e",
-    "title": "Neïl Beloufa - Algospeak",
-    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-05/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "7bd69e00925aa6f294d47fea": {
-    "id": "7bd69e00925aa6f294d47fea",
-    "title": "Francisca Carvalho - Kouroi al cora",
-    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-05/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "7e5044581783dab3da6bea83": {
-    "id": "7e5044581783dab3da6bea83",
-    "title": "Ângela Ferreira",
-    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-05/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "37f236f030589c1138480a04": {
-    "id": "37f236f030589c1138480a04",
-    "title": "PARAÍSO, HOJE.",
-    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-05/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
   "905f87b97104b2534ec8bb8b": {
     "id": "905f87b97104b2534ec8bb8b",
     "title": "Primeira Infância - Centro Cultural de Belém",
@@ -2568,13 +2533,6 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "b86aa29b492c7e7f449fed61": {
-    "id": "b86aa29b492c7e7f449fed61",
-    "title": "Primeiro Ciclo",
-    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-06/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
   "baf0e20f4b75607fbe426203": {
     "id": "baf0e20f4b75607fbe426203",
     "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
@@ -2586,6 +2544,48 @@
     "id": "be4fcf6397c1101e4f59071c",
     "title": "Aprender a brincar para a brincar aprender- Projeto Lúdico MAC/CCB",
     "link": "https://www.ccb.pt/evento/aprender-a-brincar-para-a-brincar-aprender-projeto-ludico-mac-ccb/2026-12-06/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "f7ce545419a2514b290c03b8": {
+    "id": "f7ce545419a2514b290c03b8",
+    "title": "Neïl Beloufa - Algospeak",
+    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-06/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "b86aa29b492c7e7f449fed61": {
+    "id": "b86aa29b492c7e7f449fed61",
+    "title": "Primeiro Ciclo",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-06/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "5e6a4036d218e07846e6c974": {
+    "id": "5e6a4036d218e07846e6c974",
+    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
+    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-06/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "d45f0c83585dd5e210dfb6a9": {
+    "id": "d45f0c83585dd5e210dfb6a9",
+    "title": "Francisca Carvalho - Kouroi al cora",
+    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-06/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "1585221525e0bfd723a3a7b1": {
+    "id": "1585221525e0bfd723a3a7b1",
+    "title": "Ângela Ferreira",
+    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-06/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "77fff8e12019361121d8a074": {
+    "id": "77fff8e12019361121d8a074",
+    "title": "PARAÍSO, HOJE.",
+    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-06/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
