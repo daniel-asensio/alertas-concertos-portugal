@@ -2141,13 +2141,6 @@
     "source": "Coliseu dos Recreios",
     "kind": "Grande sala"
   },
-  "3a004f6570428dd7a2ca9dd6": {
-    "id": "3a004f6570428dd7a2ca9dd6",
-    "title": "Iolanda",
-    "link": "https://coliseulisboa.com/eventos/iolanda/",
-    "source": "Coliseu dos Recreios",
-    "kind": "Grande sala"
-  },
   "c40d2d775a78a5a829eaf1c6": {
     "id": "c40d2d775a78a5a829eaf1c6",
     "title": "Joao So E Tiago Nogueira",
@@ -2236,6 +2229,13 @@
     "id": "a36e688d91a36962274533d8",
     "title": "Garry Nos Momento",
     "link": "https://coliseulisboa.com/eventos/garry-nos-momento/",
+    "source": "Coliseu dos Recreios",
+    "kind": "Grande sala"
+  },
+  "b2eb8c0d2c06f78431541384": {
+    "id": "b2eb8c0d2c06f78431541384",
+    "title": "Ricardo Ribeiro",
+    "link": "https://coliseulisboa.com/eventos/ricardo-ribeiro/",
     "source": "Coliseu dos Recreios",
     "kind": "Grande sala"
   },
