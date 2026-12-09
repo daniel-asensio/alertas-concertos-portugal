@@ -1,11 +1,4 @@
 {
-  "7c10e0d62c459b3beac646ad": {
-    "id": "7c10e0d62c459b3beac646ad",
-    "title": "Esmae Big Band 6",
-    "link": "https://casadamusica.com/event/esmae-big-band-6/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "ae421fa368c0cf5285eb8239": {
     "id": "ae421fa368c0cf5285eb8239",
     "title": "Sakamoto 1996",
@@ -892,6 +885,13 @@
     "id": "ef7ccaf00e71e2e64dfaac2a",
     "title": "Premio Suggia 2",
     "link": "https://casadamusica.com/event/premio-suggia-2/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "c610bf5ced5f73e680b0c22a": {
+    "id": "c610bf5ced5f73e680b0c22a",
+    "title": "Sonopolis 3",
+    "link": "https://casadamusica.com/event/sonopolis-3/",
     "source": "Casa da Música",
     "kind": "Porto"
   },
@@ -2470,80 +2470,73 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "1712092f533c9ca2370c04e1": {
-    "id": "1712092f533c9ca2370c04e1",
+  "ce3069018ed90a280793328d": {
+    "id": "ce3069018ed90a280793328d",
     "title": "Primeira Infância - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-08/",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-09/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "c739dab2ba0f2deed3ba4078": {
-    "id": "c739dab2ba0f2deed3ba4078",
+  "9516fbb653f68912a18a60ec": {
+    "id": "9516fbb653f68912a18a60ec",
     "title": "Pré-escolar - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-08/",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-09/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "b0b121be6dc781472f57580d": {
-    "id": "b0b121be6dc781472f57580d",
+  "ca214c46aab0634c115a7216": {
+    "id": "ca214c46aab0634c115a7216",
     "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-08/",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-09/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "6aff122b1809999f5093bf5b": {
-    "id": "6aff122b1809999f5093bf5b",
+  "9f17317dd5828db63b740b3a": {
+    "id": "9f17317dd5828db63b740b3a",
     "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
-    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-08/",
+    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-09/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "e4505ea57217f0e88ac7b50d": {
-    "id": "e4505ea57217f0e88ac7b50d",
+  "d74995427b96ecd0aa2c8cfa": {
+    "id": "d74995427b96ecd0aa2c8cfa",
     "title": "Primeiro Ciclo",
-    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-08/",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-09/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "4ffb802b37020b16d82aa6b7": {
-    "id": "4ffb802b37020b16d82aa6b7",
+  "64b37afac1a297f21bd957bb": {
+    "id": "64b37afac1a297f21bd957bb",
     "title": "Neïl Beloufa - Algospeak",
-    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-08/",
+    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-09/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "e9e6032378c96521982047c2": {
-    "id": "e9e6032378c96521982047c2",
+  "343502bbf273903a09586dbf": {
+    "id": "343502bbf273903a09586dbf",
     "title": "Francisca Carvalho - Kouroi al cora",
-    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-08/",
+    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-09/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "ca3cf4d391417f8622bc5a2c": {
-    "id": "ca3cf4d391417f8622bc5a2c",
+  "e54bc453b179d43a742328c0": {
+    "id": "e54bc453b179d43a742328c0",
     "title": "Ângela Ferreira",
-    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-08/",
+    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-09/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "32d6ade95fb418fd87910f23": {
-    "id": "32d6ade95fb418fd87910f23",
+  "bfbd66f19d6e08c9c74b87fb": {
+    "id": "bfbd66f19d6e08c9c74b87fb",
     "title": "PARAÍSO, HOJE.",
-    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-08/",
+    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-09/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "85249d24716dfb1175426586": {
-    "id": "85249d24716dfb1175426586",
-    "title": "Festas de aniversário para crianças no Museu CCB, Lisboa",
-    "link": "https://www.ccb.pt/evento/festas-de-aniversario-no-museu-mac-ccb/2026-12-08/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "327ee7ae5ef4e8f969dc772f": {
-    "id": "327ee7ae5ef4e8f969dc772f",
+  "c5c04f53600bf53e5385d5d9": {
+    "id": "c5c04f53600bf53e5385d5d9",
     "title": "Segundo Ciclo - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-08/",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-09/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -2572,6 +2565,13 @@
     "id": "b8ef57a832ed267af805d07e",
     "title": "Performance Mutantes Entre O Teatro E O Museu",
     "link": "https://www.ccb.pt/evento/performance-mutantes-entre-o-teatro-e-o-museu/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "17b93041bdf822ebecf2a434": {
+    "id": "17b93041bdf822ebecf2a434",
+    "title": "Festas de aniversário para crianças no Museu CCB, Lisboa",
+    "link": "https://www.ccb.pt/evento/festas-de-aniversario-no-museu-mac-ccb/2026-12-15/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -2749,27 +2749,6 @@
     "link": "https://www.ccb.pt/evento/exposicao-passagens-filipa-correia-de-sousa/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
-  },
-  "8d0ec886c3eeecf72c13e8b6": {
-    "id": "8d0ec886c3eeecf72c13e8b6",
-    "title": "Anabela",
-    "link": "https://agendadopedro.pt/concertos/anabela-porto-17493/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "47b8e26ace871dca44115549": {
-    "id": "47b8e26ace871dca44115549",
-    "title": "ESMAE Big Band",
-    "link": "https://agendadopedro.pt/concertos/esmae-big-band-porto-16457/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "33eb973fe05731ac99c7f571": {
-    "id": "33eb973fe05731ac99c7f571",
-    "title": "Sara Correia",
-    "link": "https://agendadopedro.pt/concertos/sara-correia-porto-13523/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
   },
   "34b8c087d71acd6df99694f5": {
     "id": "34b8c087d71acd6df99694f5",
