@@ -286,10 +286,10 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
-  "aaaaccb4c72818f5af836704": {
-    "id": "aaaaccb4c72818f5af836704",
-    "title": "Despedida De Beethoven 20260124",
-    "link": "https://casadamusica.com/event/despedida-de-beethoven-20260124/",
+  "15035223b309a32231a34368": {
+    "id": "15035223b309a32231a34368",
+    "title": "Despedida De Beethoven 20270124",
+    "link": "https://casadamusica.com/event/despedida-de-beethoven-20270124/",
     "source": "Casa da Música",
     "kind": "Porto"
   },
@@ -1091,6 +1091,13 @@
     "source": "Super Bock Arena",
     "kind": "Porto"
   },
+  "6751108aa9d38218ef2279cf": {
+    "id": "6751108aa9d38218ef2279cf",
+    "title": "Morad",
+    "link": "https://www.superbockarena.pt/evento/morad/",
+    "source": "Super Bock Arena",
+    "kind": "Porto"
+  },
   "831535b468a5dfaaebdb211b": {
     "id": "831535b468a5dfaaebdb211b",
     "title": "Il Volo",
@@ -1158,6 +1165,27 @@
     "id": "198110e6c53ad4d84fb68e0c",
     "title": "Schubertíada",
     "link": "https://www.tnsj.pt/pt/espetaculos/7271/shubertiada/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "4f55b611427111db1dbe4985": {
+    "id": "4f55b611427111db1dbe4985",
+    "title": "Os Antípodas",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7310/os-antipodas/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "1b78805b08fee5b31d1a99b9": {
+    "id": "1b78805b08fee5b31d1a99b9",
+    "title": "a mind in the heart",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7311/a-mind-in-the-heart/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "dd6fd2a925aabf8ea4c70b70": {
+    "id": "dd6fd2a925aabf8ea4c70b70",
+    "title": "Pessoas, Lugares e Coisas",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7315/pessoas-lugares-e-coisas/",
     "source": "Teatro Nacional São João",
     "kind": "Teatro, dança e ópera — Porto"
   },
@@ -1238,13 +1266,6 @@
     "source": "Europarque",
     "kind": "Aveiro"
   },
-  "0dee3639823b208ca7e0d7dd": {
-    "id": "0dee3639823b208ca7e0d7dd",
-    "title": "As mais belas coisas do mundo Joana Providência",
-    "link": "https://www.teatroaveirense.pt/index.php/evento/as-mais-belas/",
-    "source": "Teatro Aveirense",
-    "kind": "Aveiro"
-  },
   "dec60779d09839dc52bba6cc": {
     "id": "dec60779d09839dc52bba6cc",
     "title": "Espaço público: uma casa para todos Ciclo O Problema da Habitação",
@@ -1315,10 +1336,129 @@
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
+  "dcc83a0183d6dd4487ef49d9": {
+    "id": "dcc83a0183d6dd4487ef49d9",
+    "title": "Quebra-Cabeças Cláudia Nóvoa",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/quebra-cabecas-v/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "e1cd69ee36d04ad641389cc8": {
+    "id": "e1cd69ee36d04ad641389cc8",
+    "title": "Quebra-Cabeças Cláudia Nóvoa",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/quebra-cabecas/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "a52751eff6451c90ea1e4578": {
+    "id": "a52751eff6451c90ea1e4578",
+    "title": "Andy Sheppard Trio Quartas em Contratempo",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/andy-sheppard-trio/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "9f42698def40c3dae0035f8a": {
+    "id": "9f42698def40c3dae0035f8a",
+    "title": "Bokor Novas Quintas",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/bokor/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "301f9e2469b36e74d9cd1f6e": {
+    "id": "301f9e2469b36e74d9cd1f6e",
+    "title": "Nilton a solo Quintas Cheias de Graça",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/nilton-a-solo/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "0c28bfc1068d2ffa4f5aad50": {
+    "id": "0c28bfc1068d2ffa4f5aad50",
+    "title": "A Re(invenção) dos GNR Composição Luis Figueiredo com Oniros Ensemble e Patricia Relvas",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/a-reinvencao-dos-gnr/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "f409dd81bcf3a2a46cf8b19d": {
+    "id": "f409dd81bcf3a2a46cf8b19d",
+    "title": "O Calor do Lar Inês Filipe",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/o-calor-do-lar-v/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "af1e1ac9365ce840f6a8da6d": {
+    "id": "af1e1ac9365ce840f6a8da6d",
+    "title": "O Calor do Lar Inês Filipe",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/o-calor-do-lar/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "05aea502108e1f35f48c08a9": {
+    "id": "05aea502108e1f35f48c08a9",
+    "title": "Songs of Seeking e Fragmentos de Viagens Sofia & Tom",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/songs-of-seeking-e-fragmentos-de-viagens/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "a2d0bae5f8ef8dcb0a898181": {
+    "id": "a2d0bae5f8ef8dcb0a898181",
+    "title": "Música na Escola 2027 Pedro e o Lobo Orquestra das Beiras",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/musica-na-escola-2027/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "7ff85226a02c8c5eb01b3bcb": {
+    "id": "7ff85226a02c8c5eb01b3bcb",
+    "title": "Picas Novas Quintas",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/picas/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "e7e9803ebed841bf51836bc9": {
+    "id": "e7e9803ebed841bf51836bc9",
+    "title": "Lan Trio Quartas em Contratempo",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/lan-trio/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "6be5072a3e569416313847c3": {
+    "id": "6be5072a3e569416313847c3",
+    "title": "A Dança que nos move Henrique Amoedo",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/a-danca-que-nos-move-henrique-amoedo/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "3cd2aad27cbfac1418db8ae3": {
+    "id": "3cd2aad27cbfac1418db8ae3",
+    "title": "Ensemble S201 Tubo de Ensaio #15",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/ensemble-s201/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "b73c4520e4451a075248d6b0": {
+    "id": "b73c4520e4451a075248d6b0",
+    "title": "Bichos Coreografia Rui Lopes Graça Grupo Dançando com a Diferença/ Ciclo temático A Dança que nos move",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/bichos/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "38af6ff750d82d7f36574a62": {
+    "id": "38af6ff750d82d7f36574a62",
+    "title": "FDS Fora de Série Quintas Cheias de Graça",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/fds-fora-de-serie/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
   "63b2581cf4722ae4443fa6f6": {
     "id": "63b2581cf4722ae4443fa6f6",
     "title": "António Zambujo Oração ao Tempo",
     "link": "https://www.teatroaveirense.pt/index.php/evento/antonio-zambujo/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "6b798cc2e8f41b073c76ab96": {
+    "id": "6b798cc2e8f41b073c76ab96",
+    "title": "Corpos em Comum Uma criação participativa em dança/ Ciclo temático A Dança que nos Move",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/corpos-em-comum/",
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
@@ -1329,10 +1469,59 @@
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
+  "ae3c9cb146d2b67a9f6688e5": {
+    "id": "ae3c9cb146d2b67a9f6688e5",
+    "title": "Exílio Miguel Moreira e Romeu Runa/ Ciclo temático A Dança que nos move",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/exilio/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "fb22d93045398e3d10f659c7": {
+    "id": "fb22d93045398e3d10f659c7",
+    "title": "Mães Solteiras Novas Quintas",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/maes-solteiras/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "5b5d2af66aea9cacfe02988b": {
+    "id": "5b5d2af66aea9cacfe02988b",
+    "title": "João Barreto Trio Quartas em Contratempo",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/joao-barreto-trio/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "e5154f437a155d97af09d5b7": {
+    "id": "e5154f437a155d97af09d5b7",
+    "title": "Mulheres com H Grande Quintas Cheias de Graça",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/mulheres-com-h-grande/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "8160dbe7c97ebf0124d73016": {
+    "id": "8160dbe7c97ebf0124d73016",
+    "title": "Dêem-me um Príncipe! Beatriz Brás e Martim Sousa Tavares",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/deem-me-um-principe-v/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "14c04168fffb9a87b556add7": {
+    "id": "14c04168fffb9a87b556add7",
+    "title": "Dêem-me um Príncipe! Beatriz Brás e Martim Sousa Tavares",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/deem-me-um-principe/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
   "a8239404f14882d054ec9003": {
     "id": "a8239404f14882d054ec9003",
     "title": "Quando menos se espera Miguel Falabella",
     "link": "https://www.teatroaveirense.pt/index.php/evento/quando-menos-se-espera/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "a8a133fb57cc2fca82e8d510": {
+    "id": "a8a133fb57cc2fca82e8d510",
+    "title": "Férias no Teatro Um tempo para criar, imaginar e explorar",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/ferias-no-teatro/",
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
@@ -1343,10 +1532,94 @@
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
+  "c0b4a021a98e220300655c49": {
+    "id": "c0b4a021a98e220300655c49",
+    "title": "Maria Carvalho Quinteto Quartas em Contratempo",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/maria-carvalho-quinteto/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "b499212c282aed1ef96a5c52": {
+    "id": "b499212c282aed1ef96a5c52",
+    "title": "Entre outras coisas, a pereira e o real Miguel Pereira e Sílvia Real Ciclo temático A Dança que nos move",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/entre-outras-coisas-a-pereira-e-o-real/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "9cf603bb2e3fc9527916feb3": {
+    "id": "9cf603bb2e3fc9527916feb3",
+    "title": "Festival Termómetro",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/festival-termometro-bla/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "27d2244691cd37054e01972c": {
+    "id": "27d2244691cd37054e01972c",
+    "title": "A Dança que nos move Olga Roriz e Daniel Tércio",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/a-danca-que-nos-move-x/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "c422e77a9826e6b4c9bdf703": {
+    "id": "c422e77a9826e6b4c9bdf703",
+    "title": "O mundo inteiro à espera Companhia Olga Roriz/ Ciclo temático A Dança que nos move",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/o-mundo-inteiro-a-espera/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "cc6c7450dba6d8a938634fae": {
+    "id": "cc6c7450dba6d8a938634fae",
+    "title": "Precópio Red Cloud Teatro de Marionetas",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/precopio-x-red-cloud-teatro-de-marionetas/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "ee096ddd7c001bfb9ee69723": {
+    "id": "ee096ddd7c001bfb9ee69723",
+    "title": "Precópio Red Cloud Teatro de Marionetas",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/precopio/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "41ba72bd5fdf89732fcb81aa": {
+    "id": "41ba72bd5fdf89732fcb81aa",
+    "title": "Seja um ditador em 10 passos Quintas Cheias de Graça",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/seja-um-ditador-em-10-passos/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "453383d66f3695c8a9978f23": {
+    "id": "453383d66f3695c8a9978f23",
+    "title": "Constituição Sonora Três Andamentos para um País Banda Amizade - Banda Sinfónica de Aveiro",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/constituicao-sonora/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
   "94cba173e7284cd4a228b016": {
     "id": "94cba173e7284cd4a228b016",
     "title": "Benjamin Clementine Back to Basis",
     "link": "https://www.teatroaveirense.pt/index.php/evento/benjamin-clementine/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "1901c790745f1c7b2909180c": {
+    "id": "1901c790745f1c7b2909180c",
+    "title": "6ª Bienal Reencontros de Música Contemporânea Arte no Tempo",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/6-bienal-reencontros-de-musica-contemporanea/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "3541439aa3f9f3af44b2bd8a": {
+    "id": "3541439aa3f9f3af44b2bd8a",
+    "title": "Pas de Deux João Garcia Neto/ Ciclo temático A Dança que nos move",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/pas-de-deux/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "a0300ea23b1599f0a750d8a7": {
+    "id": "a0300ea23b1599f0a750d8a7",
+    "title": "Repetir o suficiente até não me esquecer Ricardo Machado/ Ciclo temático A Dança que nos move",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/repetir-o-suficiente-ate-nao-me-esquecer/",
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
@@ -1606,6 +1879,20 @@
     "id": "97377ec1584ace9e192e84ca",
     "title": "UK and Europe 2027",
     "link": "https://everythingisnew.pt/nick-cave-with-colin-greenwood-2027-2/",
+    "source": "Everything Is New",
+    "kind": "Promotora"
+  },
+  "f5294ce6d1fb60e7635b4553": {
+    "id": "f5294ce6d1fb60e7635b4553",
+    "title": "EU/UK TOUR 2027",
+    "link": "https://everythingisnew.pt/morad-lisboa-2027/",
+    "source": "Everything Is New",
+    "kind": "Promotora"
+  },
+  "620fc7d7616c12e6bcb80c42": {
+    "id": "620fc7d7616c12e6bcb80c42",
+    "title": "EU/UK TOUR 2027",
+    "link": "https://everythingisnew.pt/morad-porto-2027/",
     "source": "Everything Is New",
     "kind": "Promotora"
   },
@@ -3918,6 +4205,13 @@
     "link": "https://agendadopedro.pt/concertos/nick-cave-colin-greenwood-lisboa-17757/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
+  },
+  "06c6a99d9239c51b724c9a71": {
+    "id": "06c6a99d9239c51b724c9a71",
+    "title": "Todos os concertos marcados para 2026 e 2027 em Portugal",
+    "link": "https://expresso.pt/blitz/agenda/2026-12-09-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea/",
+    "source": "BLITZ Agenda",
+    "kind": "Agenda nacional"
   },
   "0e47e16a8ee03a46167ab86d": {
     "title": "O Quebra-Nozes — Imperial Heritage Ballet",
