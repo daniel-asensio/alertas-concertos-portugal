@@ -1,11 +1,4 @@
 {
-  "ae421fa368c0cf5285eb8239": {
-    "id": "ae421fa368c0cf5285eb8239",
-    "title": "Sakamoto 1996",
-    "link": "https://casadamusica.com/event/sakamoto-1996/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "222dab4e69a3a8c8c6c09de7": {
     "id": "222dab4e69a3a8c8c6c09de7",
     "title": "Entre Baladas",
@@ -895,6 +888,13 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
+  "fdf09cf80c2486ebd5afbe57": {
+    "id": "fdf09cf80c2486ebd5afbe57",
+    "title": "Summertime",
+    "link": "https://casadamusica.com/event/summertime/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
   "72d95c82157d7e575159b68b": {
     "id": "72d95c82157d7e575159b68b",
     "title": "Pocahontas – Auditório Super Bock Arena",
@@ -1623,26 +1623,12 @@
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
-  "4cbb5b9413c27ea0993247e7": {
-    "id": "4cbb5b9413c27ea0993247e7",
-    "title": "Delfins",
-    "link": "https://cineteatro.cm-feira.pt/",
-    "source": "Cineteatro António Lamoso",
-    "kind": "Música, teatro, dança e ópera — Aveiro"
-  },
-  "9723b2f357efb3ccab1c4eb2": {
-    "id": "9723b2f357efb3ccab1c4eb2",
-    "title": "Miguel Ângelo Trio | Distopia",
-    "link": "https://cineteatro.cm-feira.pt/",
-    "source": "Cineteatro António Lamoso",
-    "kind": "Música, teatro, dança e ópera — Aveiro"
-  },
-  "b32d4cc9c44d5db8df53404d": {
-    "id": "b32d4cc9c44d5db8df53404d",
-    "title": "GLÜLT | Rui Paixão",
-    "link": "https://cineteatro.cm-feira.pt/",
-    "source": "Cineteatro António Lamoso",
-    "kind": "Música, teatro, dança e ópera — Aveiro"
+  "2e0f37c77d57200a5e608663": {
+    "id": "2e0f37c77d57200a5e608663",
+    "title": "David Fonseca Viagem sem Mapa",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/david-fonseca/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
   },
   "f3a142d732d32aceb612b289": {
     "id": "f3a142d732d32aceb612b289",
@@ -2757,73 +2743,73 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "ce3069018ed90a280793328d": {
-    "id": "ce3069018ed90a280793328d",
+  "c10f6f49f1aa02542d039bf2": {
+    "id": "c10f6f49f1aa02542d039bf2",
     "title": "Primeira Infância - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-09/",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-10/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "9516fbb653f68912a18a60ec": {
-    "id": "9516fbb653f68912a18a60ec",
+  "62c4e94426af6636e777d5c3": {
+    "id": "62c4e94426af6636e777d5c3",
     "title": "Pré-escolar - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-09/",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-10/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "ca214c46aab0634c115a7216": {
-    "id": "ca214c46aab0634c115a7216",
+  "c1c900fdcdf204ecc65a7d7d": {
+    "id": "c1c900fdcdf204ecc65a7d7d",
     "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-09/",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-10/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "9f17317dd5828db63b740b3a": {
-    "id": "9f17317dd5828db63b740b3a",
+  "4fb268032d3a4e81ada37ac7": {
+    "id": "4fb268032d3a4e81ada37ac7",
     "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
-    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-09/",
+    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-10/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "d74995427b96ecd0aa2c8cfa": {
-    "id": "d74995427b96ecd0aa2c8cfa",
+  "e585ff16af91c1e9b8f32e6e": {
+    "id": "e585ff16af91c1e9b8f32e6e",
     "title": "Primeiro Ciclo",
-    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-09/",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-10/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "64b37afac1a297f21bd957bb": {
-    "id": "64b37afac1a297f21bd957bb",
+  "d03cfb622d28319a6fb58250": {
+    "id": "d03cfb622d28319a6fb58250",
     "title": "Neïl Beloufa - Algospeak",
-    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-09/",
+    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-10/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "343502bbf273903a09586dbf": {
-    "id": "343502bbf273903a09586dbf",
+  "e5443d6666a231f5b6def02e": {
+    "id": "e5443d6666a231f5b6def02e",
     "title": "Francisca Carvalho - Kouroi al cora",
-    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-09/",
+    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-10/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "e54bc453b179d43a742328c0": {
-    "id": "e54bc453b179d43a742328c0",
+  "013a4b2f65881a6522283ffb": {
+    "id": "013a4b2f65881a6522283ffb",
     "title": "Ângela Ferreira",
-    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-09/",
+    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-10/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "bfbd66f19d6e08c9c74b87fb": {
-    "id": "bfbd66f19d6e08c9c74b87fb",
+  "34020f91fcc3de4429f13063": {
+    "id": "34020f91fcc3de4429f13063",
     "title": "PARAÍSO, HOJE.",
-    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-09/",
+    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-10/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "c5c04f53600bf53e5385d5d9": {
-    "id": "c5c04f53600bf53e5385d5d9",
+  "3be9f28619d9dfd38c26ea1b": {
+    "id": "3be9f28619d9dfd38c26ea1b",
     "title": "Segundo Ciclo - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-09/",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-10/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -3036,13 +3022,6 @@
     "link": "https://www.ccb.pt/evento/exposicao-passagens-filipa-correia-de-sousa/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
-  },
-  "34b8c087d71acd6df99694f5": {
-    "id": "34b8c087d71acd6df99694f5",
-    "title": "João Vasco & Pedro Lopes & Fernando Costa \"Sakamoto 1996\"",
-    "link": "https://agendadopedro.pt/concertos/joao-vasco-pedro-lopes-fernando-costa-porto-10734/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
   },
   "0dd75eba6eb3c69773d8a06c": {
     "id": "0dd75eba6eb3c69773d8a06c",
@@ -4206,10 +4185,10 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "06c6a99d9239c51b724c9a71": {
-    "id": "06c6a99d9239c51b724c9a71",
+  "2e87997de661452566ece2b3": {
+    "id": "2e87997de661452566ece2b3",
     "title": "Todos os concertos marcados para 2026 e 2027 em Portugal",
-    "link": "https://expresso.pt/blitz/agenda/2026-12-09-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea/",
+    "link": "https://expresso.pt/blitz/agenda/2026-12-10-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea/",
     "source": "BLITZ Agenda",
     "kind": "Agenda nacional"
   },
