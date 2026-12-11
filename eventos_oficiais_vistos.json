@@ -34,6 +34,13 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
+  "99e81bf8110b63e9e848b002": {
+    "id": "99e81bf8110b63e9e848b002",
+    "title": "Dia Mundial Da Musica Coral",
+    "link": "https://casadamusica.com/event/dia-mundial-da-musica-coral/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
   "5bb66d7b147dd83044bdf7d7": {
     "id": "5bb66d7b147dd83044bdf7d7",
     "title": "Glenn Miller Orchestra",
@@ -160,6 +167,20 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
+  "5a76a0ddb37b18407b0ce89b": {
+    "id": "5a76a0ddb37b18407b0ce89b",
+    "title": "Karingana",
+    "link": "https://casadamusica.com/event/karingana/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "0a353b2c0478114ece72df8d": {
+    "id": "0a353b2c0478114ece72df8d",
+    "title": "Fidju Kitxora Convida To Trips E Scuru Fitchadu 20270108",
+    "link": "https://casadamusica.com/event/fidju-kitxora-convida-to-trips-e-scuru-fitchadu-20270108/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
   "e1e6e0775fd4aee6edbee571": {
     "id": "e1e6e0775fd4aee6edbee571",
     "title": "A 5 A De Beethoven E As Paisagens De Glass 20270109",
@@ -178,6 +199,13 @@
     "id": "15663b0b846e68598986e190",
     "title": "Vanessa Wagner",
     "link": "https://casadamusica.com/event/vanessa-wagner/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "5cbb7ed12ee06f9edfaec7c3": {
+    "id": "5cbb7ed12ee06f9edfaec7c3",
+    "title": "Mbye Ebrima 20270114",
+    "link": "https://casadamusica.com/event/mbye-ebrima-20270114/",
     "source": "Casa da Música",
     "kind": "Porto"
   },
@@ -223,6 +251,13 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
+  "2d0011bdddea1f06d77f575c": {
+    "id": "2d0011bdddea1f06d77f575c",
+    "title": "Afrojams Lx Ensemble",
+    "link": "https://casadamusica.com/event/afrojams-lx-ensemble/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
   "7e8872df0beba152b02a79f9": {
     "id": "7e8872df0beba152b02a79f9",
     "title": "Event",
@@ -262,6 +297,13 @@
     "id": "6e744937bf3092bb1b3202f3",
     "title": "Sean Riley The Slowriders",
     "link": "https://casadamusica.com/event/sean-riley-the-slowriders/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "88de193e38ef29707ff7cad2": {
+    "id": "88de193e38ef29707ff7cad2",
+    "title": "Djeek Cafe Com Nata 20270124",
+    "link": "https://casadamusica.com/event/djeek-cafe-com-nata-20270124/",
     "source": "Casa da Música",
     "kind": "Porto"
   },
@@ -692,6 +734,13 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
+  "1df9e913d26a4c6875e2468e": {
+    "id": "1df9e913d26a4c6875e2468e",
+    "title": "Valter Lobo 20270424",
+    "link": "https://casadamusica.com/event/valter-lobo-20270424/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
   "b9e96937c92ce0a7afe08834": {
     "id": "b9e96937c92ce0a7afe08834",
     "title": "Carlao 2027 04 29",
@@ -871,27 +920,6 @@
     "id": "97a726b8dffdfcdfae652017",
     "title": "Chaplin Tempos Modernos 20270619",
     "link": "https://casadamusica.com/event/chaplin-tempos-modernos-20270619/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "ef7ccaf00e71e2e64dfaac2a": {
-    "id": "ef7ccaf00e71e2e64dfaac2a",
-    "title": "Premio Suggia 2",
-    "link": "https://casadamusica.com/event/premio-suggia-2/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "c610bf5ced5f73e680b0c22a": {
-    "id": "c610bf5ced5f73e680b0c22a",
-    "title": "Sonopolis 3",
-    "link": "https://casadamusica.com/event/sonopolis-3/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "fdf09cf80c2486ebd5afbe57": {
-    "id": "fdf09cf80c2486ebd5afbe57",
-    "title": "Summertime",
-    "link": "https://casadamusica.com/event/summertime/",
     "source": "Casa da Música",
     "kind": "Porto"
   },
@@ -1126,13 +1154,6 @@
     "source": "Super Bock Arena",
     "kind": "Porto"
   },
-  "1e354cce942d0ff3197743f2": {
-    "id": "1e354cce942d0ff3197743f2",
-    "title": "Remember 90vs00 - Porto Edition - 11 Dez",
-    "link": "https://www.hardclubporto.com/PT/evento/remember-90vs00-porto-edition-11-dez-2026/",
-    "source": "Hard Club",
-    "kind": "Porto"
-  },
   "9b34f3eafa7ceefda16eebe7": {
     "id": "9b34f3eafa7ceefda16eebe7",
     "title": "Akapellah en Oporto",
@@ -1144,6 +1165,13 @@
     "id": "ec3ac05d0d3d5b0d95f67acb",
     "title": "Khaos - New Year's Eve 2026",
     "link": "https://www.hardclubporto.com/PT/evento/khaos-new-years-eve-2026-2027/",
+    "source": "Hard Club",
+    "kind": "Porto"
+  },
+  "b715c89d1937650f0396e37e": {
+    "id": "b715c89d1937650f0396e37e",
+    "title": "U.D.O. PORTO. HARD CLUB.",
+    "link": "https://www.hardclubporto.com/PT/evento/u-d-o-porto-hard-club-2027/",
     "source": "Hard Club",
     "kind": "Porto"
   },
@@ -1266,13 +1294,6 @@
     "source": "Europarque",
     "kind": "Aveiro"
   },
-  "b111b2e8aaea1504078f791c": {
-    "id": "b111b2e8aaea1504078f791c",
-    "title": "Flamingo Remy Tiburg",
-    "link": "https://www.teatroaveirense.pt/index.php/evento/flamingo/",
-    "source": "Teatro Aveirense",
-    "kind": "Aveiro"
-  },
   "1e1e07527150bfb6c6ba9d0b": {
     "id": "1e1e07527150bfb6c6ba9d0b",
     "title": "Concerto Coral - Cantar o Natal Conservatório de Música de Aveiro Calouste Gulbenkian",
@@ -1322,6 +1343,20 @@
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
+  "fa1221383cb1f690eddb6ac8": {
+    "id": "fa1221383cb1f690eddb6ac8",
+    "title": "Um Corpo que Dança Os Filmes das Nossas Terças/ Ciclo temático A Dança que nos Move",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/o-corpo-que-danca/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "1379c59b27f7d3fb21a14dfc": {
+    "id": "1379c59b27f7d3fb21a14dfc",
+    "title": "Além do Horizonte - A Travessia Os Filmes das Nossas Terças",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/alem-do-horizonte-a-travessia/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
   "dcc83a0183d6dd4487ef49d9": {
     "id": "dcc83a0183d6dd4487ef49d9",
     "title": "Quebra-Cabeças Cláudia Nóvoa",
@@ -1336,6 +1371,13 @@
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
+  "48891a97b679be0ad59dd214": {
+    "id": "48891a97b679be0ad59dd214",
+    "title": "Noite e Dia Os Filmes das Nossas Terças",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/noite-e-dia/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
   "a52751eff6451c90ea1e4578": {
     "id": "a52751eff6451c90ea1e4578",
     "title": "Andy Sheppard Trio Quartas em Contratempo",
@@ -1347,6 +1389,13 @@
     "id": "9f42698def40c3dae0035f8a",
     "title": "Bokor Novas Quintas",
     "link": "https://www.teatroaveirense.pt/index.php/evento/bokor/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "f5571ee6bbbca0deed05c9a6": {
+    "id": "f5571ee6bbbca0deed05c9a6",
+    "title": "Minotauro Os Filmes das Nossas Terças",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/minotauro/",
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
@@ -1424,6 +1473,13 @@
     "id": "b73c4520e4451a075248d6b0",
     "title": "Bichos Coreografia Rui Lopes Graça Grupo Dançando com a Diferença/ Ciclo temático A Dança que nos move",
     "link": "https://www.teatroaveirense.pt/index.php/evento/bichos/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "47e9b97087998af54e024c3e": {
+    "id": "47e9b97087998af54e024c3e",
+    "title": "O Palácio do Cidadãos Rui Pires",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/o-palacio-do-cidadaos/",
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
@@ -1615,6 +1671,27 @@
     "link": "https://www.teatroaveirense.pt/index.php/evento/david-fonseca/",
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
+  },
+  "4cbb5b9413c27ea0993247e7": {
+    "id": "4cbb5b9413c27ea0993247e7",
+    "title": "Delfins",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "9723b2f357efb3ccab1c4eb2": {
+    "id": "9723b2f357efb3ccab1c4eb2",
+    "title": "Miguel Ângelo Trio | Distopia",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "b32d4cc9c44d5db8df53404d": {
+    "id": "b32d4cc9c44d5db8df53404d",
+    "title": "GLÜLT | Rui Paixão",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
   },
   "f3a142d732d32aceb612b289": {
     "id": "f3a142d732d32aceb612b289",
@@ -3394,6 +3471,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "8249f6f6068999498bcdf518": {
+    "id": "8249f6f6068999498bcdf518",
+    "title": "Gabriel Ferrandini",
+    "link": "https://agendadopedro.pt/concertos/gabriel-ferrandini-porto-17892/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "46ca9133d1afa98149ad1786": {
     "id": "46ca9133d1afa98149ad1786",
     "title": "Tiago Nacarato",
@@ -3905,6 +3989,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "45297246b0cd09d08b4f7f98": {
+    "id": "45297246b0cd09d08b4f7f98",
+    "title": "Xana Toc Toc",
+    "link": "https://agendadopedro.pt/concertos/xana-toc-toc-porto-17860/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "eed8eaede2f573bd394fc803": {
     "id": "eed8eaede2f573bd394fc803",
     "title": "Ry X",
@@ -3958,6 +4049,13 @@
     "id": "21feda8e0dbcfc11439c20de",
     "title": "Traitrs",
     "link": "https://agendadopedro.pt/concertos/traitrs-porto-17290/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "d8990913c1ebf6c414ea9411": {
+    "id": "d8990913c1ebf6c414ea9411",
+    "title": "Morad",
+    "link": "https://agendadopedro.pt/concertos/morad-porto-17858/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
@@ -4143,40 +4241,54 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "2cc55540ccd7dbc914b24596": {
-    "id": "2cc55540ccd7dbc914b24596",
-    "title": "A Garota Não",
-    "link": "https://agendadopedro.pt/concertos/a-garota-nao-lisboa-17770/",
+  "ff8bd25a1cf285e31ba9f0a6": {
+    "id": "ff8bd25a1cf285e31ba9f0a6",
+    "title": "Adam Cohen \"Everybody Knows Leonard Cohen\"",
+    "link": "https://agendadopedro.pt/concertos/adam-cohen-lisboa-17856/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "b28c7b8ce667a683910c3845": {
-    "id": "b28c7b8ce667a683910c3845",
-    "title": "Bruno Mars ᛫ DJ Pee .Wee ᛫ Janelle Monáe",
-    "link": "https://agendadopedro.pt/concertos/bruno-mars-lisboa-17854/",
+  "5f5e56e911f90fb7983e3f8d": {
+    "id": "5f5e56e911f90fb7983e3f8d",
+    "title": "Elisa & João Só & Tiago Nogueira",
+    "link": "https://agendadopedro.pt/concertos/elisa-joao-so-tiago-nogueira-lisboa-17877/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "d5900671d45fb3d6e9f96744": {
-    "id": "d5900671d45fb3d6e9f96744",
-    "title": "Gregory Porter",
-    "link": "https://agendadopedro.pt/concertos/gregory-porter-cascais-17821/",
+  "abdb059b3a03c06228cd7294": {
+    "id": "abdb059b3a03c06228cd7294",
+    "title": "Morad",
+    "link": "https://agendadopedro.pt/concertos/morad-lisboa-17859/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "69edbf39227716171adfa73f": {
-    "id": "69edbf39227716171adfa73f",
-    "title": "John Legend",
-    "link": "https://agendadopedro.pt/concertos/john-legend-cascais-17853/",
+  "48c0c82c13b29446bc3338e7": {
+    "id": "48c0c82c13b29446bc3338e7",
+    "title": "Nick Cave & Colin Greenwood",
+    "link": "https://agendadopedro.pt/concertos/nick-cave-colin-greenwood-lisboa-17855/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "23ac1e0e33a9c48a45b6640d": {
-    "id": "23ac1e0e33a9c48a45b6640d",
-    "title": "Lisbon International Symphonic Orchestra & Choral Phydellius \"Vangelis\"",
-    "link": "https://agendadopedro.pt/concertos/lisbon-international-symphonic-orchestra-lisboa-17805/",
+  "18b528ad3b16c2e74b0b154e": {
+    "id": "18b528ad3b16c2e74b0b154e",
+    "title": "Omar Souleyman",
+    "link": "https://agendadopedro.pt/concertos/omar-souleyman-lisboa-17866/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
+  },
+  "029b4a025ac91e023180e518": {
+    "id": "029b4a025ac91e023180e518",
+    "title": "Valter Lobo",
+    "link": "https://agendadopedro.pt/concertos/valter-lobo-lisboa-17880/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "019352774a161ba8e4a6a313": {
+    "id": "019352774a161ba8e4a6a313",
+    "title": "Todos os concertos marcados para 2026 e 2027 em Portugal",
+    "link": "https://expresso.pt/blitz/agenda/2026-12-11-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea/",
+    "source": "BLITZ Agenda",
+    "kind": "Agenda nacional"
   },
   "0e47e16a8ee03a46167ab86d": {
     "title": "O Quebra-Nozes — Imperial Heritage Ballet",
