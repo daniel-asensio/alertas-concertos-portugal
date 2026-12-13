@@ -1168,13 +1168,6 @@
     "source": "Teatro Nacional São João",
     "kind": "Teatro, dança e ópera — Porto"
   },
-  "773054cdb52d745a0f5f6e7a": {
-    "id": "773054cdb52d745a0f5f6e7a",
-    "title": "Auto da Barca do Inferno",
-    "link": "https://www.tnsj.pt/pt/espetaculos/7266/auto-da-barca-do-inferno/",
-    "source": "Teatro Nacional São João",
-    "kind": "Teatro, dança e ópera — Porto"
-  },
   "198110e6c53ad4d84fb68e0c": {
     "id": "198110e6c53ad4d84fb68e0c",
     "title": "Schubertíada",
@@ -1278,13 +1271,6 @@
     "title": "Amanha Nao Esta Certo Europarque",
     "link": "https://www.bol.pt/Comprar/Bilhetes/182992-amanha_nao_esta_certo-europarque/",
     "source": "Europarque",
-    "kind": "Aveiro"
-  },
-  "1e1e07527150bfb6c6ba9d0b": {
-    "id": "1e1e07527150bfb6c6ba9d0b",
-    "title": "Concerto Coral - Cantar o Natal Conservatório de Música de Aveiro Calouste Gulbenkian",
-    "link": "https://www.teatroaveirense.pt/index.php/evento/concerto-coral-cantar-o-natal/",
-    "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
   "39d2f3223de4ad1b123b52b9": {
@@ -2477,13 +2463,6 @@
     "source": "Coliseu dos Recreios",
     "kind": "Grande sala"
   },
-  "f2e92d85cf1747a521ad4271": {
-    "id": "f2e92d85cf1747a521ad4271",
-    "title": "Os Fabulosos Irmaos Catita The Very Sentimental Show Catita Club",
-    "link": "https://coliseulisboa.com/eventos/os-fabulosos-irmaos-catita-the-very-sentimental-show-catita-club/",
-    "source": "Coliseu dos Recreios",
-    "kind": "Grande sala"
-  },
   "bec9688bb825bf61bd793a50": {
     "id": "bec9688bb825bf61bd793a50",
     "title": "Silvestre Fonseca E Amigos Natal Em Nos",
@@ -2572,6 +2551,13 @@
     "id": "d995a38136f27096b880d750",
     "title": "Gala Tchaikovsky Tchaikovsky National Ballet",
     "link": "https://coliseulisboa.com/eventos/gala-tchaikovsky-tchaikovsky-national-ballet/",
+    "source": "Coliseu dos Recreios",
+    "kind": "Grande sala"
+  },
+  "279e38d8ed3957969d3976c4": {
+    "id": "279e38d8ed3957969d3976c4",
+    "title": "Profjam No Coliseu",
+    "link": "https://coliseulisboa.com/eventos/profjam-no-coliseu/",
     "source": "Coliseu dos Recreios",
     "kind": "Grande sala"
   },
@@ -2675,7 +2661,7 @@
   },
   "bc6e45d6a31b6695100bd95e": {
     "id": "bc6e45d6a31b6695100bd95e",
-    "title": "Atelier 20 Fev 2027 10:30 Na roda a rodar, põe os pés no ar!",
+    "title": "Atelier 20 Fev 2027 15:00 Na roda a rodar, põe os pés no ar!",
     "link": "https://www.cnb.pt/program/atelier-carmina-burana/",
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
@@ -4205,13 +4191,6 @@
     "link": "https://agendadopedro.pt/concertos/valter-lobo-lisboa-17880/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
-  },
-  "019352774a161ba8e4a6a313": {
-    "id": "019352774a161ba8e4a6a313",
-    "title": "Todos os concertos marcados para 2026 e 2027 em Portugal",
-    "link": "https://expresso.pt/blitz/agenda/2026-12-11-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea/",
-    "source": "BLITZ Agenda",
-    "kind": "Agenda nacional"
   },
   "0e47e16a8ee03a46167ab86d": {
     "title": "O Quebra-Nozes — Imperial Heritage Ballet",
