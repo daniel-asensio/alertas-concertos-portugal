@@ -1,32 +1,4 @@
 {
-  "e8dc2f7dbd56beb214e41991": {
-    "id": "e8dc2f7dbd56beb214e41991",
-    "title": "Som De Ca E De La",
-    "link": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "4f579f796d88f44467e8bc77": {
-    "id": "4f579f796d88f44467e8bc77",
-    "title": "Banda Sinfonica Portuguesa 20261213",
-    "link": "https://casadamusica.com/event/banda-sinfonica-portuguesa-20261213/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "99e81bf8110b63e9e848b002": {
-    "id": "99e81bf8110b63e9e848b002",
-    "title": "Dia Mundial Da Musica Coral",
-    "link": "https://casadamusica.com/event/dia-mundial-da-musica-coral/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "5bb66d7b147dd83044bdf7d7": {
-    "id": "5bb66d7b147dd83044bdf7d7",
-    "title": "Glenn Miller Orchestra",
-    "link": "https://casadamusica.com/event/glenn-miller-orchestra/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "8ef8e48b34e4eff1ad4036e6": {
     "id": "8ef8e48b34e4eff1ad4036e6",
     "title": "Conservatorio De Musica Do Porto Concerto De Natal 20261214",
@@ -73,6 +45,13 @@
     "id": "84c82e543a28698e1707f2df",
     "title": "Ão - concerto da banda Belga - 19 dezembro 2026 🎹",
     "link": "https://casadamusica.com/event/ao/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "e8dc2f7dbd56beb214e41991": {
+    "id": "e8dc2f7dbd56beb214e41991",
+    "title": "Som De Ca E De La",
+    "link": "https://casadamusica.com/event/som-de-ca-e-de-la/",
     "source": "Casa da Música",
     "kind": "Porto"
   },
@@ -909,6 +888,34 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
+  "c610bf5ced5f73e680b0c22a": {
+    "id": "c610bf5ced5f73e680b0c22a",
+    "title": "Sonopolis 3",
+    "link": "https://casadamusica.com/event/sonopolis-3/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "fdf09cf80c2486ebd5afbe57": {
+    "id": "fdf09cf80c2486ebd5afbe57",
+    "title": "Summertime",
+    "link": "https://casadamusica.com/event/summertime/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "607c4f4b3f03d65e0203508e": {
+    "id": "607c4f4b3f03d65e0203508e",
+    "title": "Joseph Moog",
+    "link": "https://casadamusica.com/event/joseph-moog/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "0ac677efbf90c4ef8e1d4b1d": {
+    "id": "0ac677efbf90c4ef8e1d4b1d",
+    "title": "A Nona De Beethoven20270917",
+    "link": "https://casadamusica.com/event/a-nona-de-beethoven20270917/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
   "8903830a5c7856902278c023": {
     "id": "8903830a5c7856902278c023",
     "title": "PORTÁTIL com Bumba na Fofinha",
@@ -1140,13 +1147,6 @@
     "source": "Super Bock Arena",
     "kind": "Porto"
   },
-  "9b34f3eafa7ceefda16eebe7": {
-    "id": "9b34f3eafa7ceefda16eebe7",
-    "title": "Akapellah en Oporto",
-    "link": "https://www.hardclubporto.com/PT/evento/akapellah-en-oporto-2026/",
-    "source": "Hard Club",
-    "kind": "Porto"
-  },
   "ec3ac05d0d3d5b0d95f67acb": {
     "id": "ec3ac05d0d3d5b0d95f67acb",
     "title": "Khaos - New Year's Eve 2026",
@@ -1158,6 +1158,13 @@
     "id": "b715c89d1937650f0396e37e",
     "title": "U.D.O. PORTO. HARD CLUB.",
     "link": "https://www.hardclubporto.com/PT/evento/u-d-o-porto-hard-club-2027/",
+    "source": "Hard Club",
+    "kind": "Porto"
+  },
+  "7c044f6d063cbe26e89e07b8": {
+    "id": "7c044f6d063cbe26e89e07b8",
+    "title": "FRESNO EUROTOUR 2027",
+    "link": "https://www.hardclubporto.com/PT/evento/fresno-eurotour-2027-carta-de-adeus-2027/",
     "source": "Hard Club",
     "kind": "Porto"
   },
@@ -2813,87 +2820,66 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "09e93553b8f1b54e599594ba": {
-    "id": "09e93553b8f1b54e599594ba",
+  "82f3f54b42e71186e7b9b2f1": {
+    "id": "82f3f54b42e71186e7b9b2f1",
     "title": "Primeira Infância - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-13/",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-15/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "d914c6240755204d0ba40b0f": {
-    "id": "d914c6240755204d0ba40b0f",
+  "2700eaee83053b2548486f3d": {
+    "id": "2700eaee83053b2548486f3d",
     "title": "Pré-escolar - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-13/",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-15/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "36d27773bb60bff4b1f97a46": {
-    "id": "36d27773bb60bff4b1f97a46",
+  "2a322d4f3e09cc2f95a59503": {
+    "id": "2a322d4f3e09cc2f95a59503",
     "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-13/",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-15/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "caacd329e0cb9ff7b0f441ce": {
-    "id": "caacd329e0cb9ff7b0f441ce",
-    "title": "Aprender a brincar para a brincar aprender- Projeto Lúdico MAC/CCB",
-    "link": "https://www.ccb.pt/evento/aprender-a-brincar-para-a-brincar-aprender-projeto-ludico-mac-ccb/2026-12-13/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "f702f844e6905ed0a5c232b8": {
-    "id": "f702f844e6905ed0a5c232b8",
-    "title": "Neïl Beloufa - Algospeak",
-    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-13/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "8310c80e08351913e2da6dc9": {
-    "id": "8310c80e08351913e2da6dc9",
-    "title": "Primeiro Ciclo",
-    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-13/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "f888d82f187029b92e2e5cce": {
-    "id": "f888d82f187029b92e2e5cce",
+  "a455c8f8dd59618b52a105a2": {
+    "id": "a455c8f8dd59618b52a105a2",
     "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
-    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-13/",
+    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-15/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "578bcd5a3df3ce040abe84e8": {
-    "id": "578bcd5a3df3ce040abe84e8",
+  "7d60114452ef310b93bd0760": {
+    "id": "7d60114452ef310b93bd0760",
+    "title": "Primeiro Ciclo",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-15/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "c0f8a05cd8300b635193165b": {
+    "id": "c0f8a05cd8300b635193165b",
+    "title": "Neïl Beloufa - Algospeak",
+    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-15/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "a2b18a2dc64ef620ae7fc4c7": {
+    "id": "a2b18a2dc64ef620ae7fc4c7",
     "title": "Francisca Carvalho - Kouroi al cora",
-    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-13/",
+    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-15/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "d5ec6ec31db16f9ab8a6dd94": {
-    "id": "d5ec6ec31db16f9ab8a6dd94",
+  "885d4f0752a14942b13e7f2c": {
+    "id": "885d4f0752a14942b13e7f2c",
     "title": "Ângela Ferreira",
-    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-13/",
+    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-15/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "2cb80cbd67a7637f23a448c4": {
-    "id": "2cb80cbd67a7637f23a448c4",
+  "717daec58d0de180f5482817": {
+    "id": "717daec58d0de180f5482817",
     "title": "PARAÍSO, HOJE.",
-    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-13/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "b8ef57a832ed267af805d07e": {
-    "id": "b8ef57a832ed267af805d07e",
-    "title": "Performance Mutantes Entre O Teatro E O Museu",
-    "link": "https://www.ccb.pt/evento/performance-mutantes-entre-o-teatro-e-o-museu/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "14f007eb51106b014a6d721a": {
-    "id": "14f007eb51106b014a6d721a",
-    "title": "Segundo Ciclo - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-13/",
+    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-15/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -2901,6 +2887,13 @@
     "id": "17b93041bdf822ebecf2a434",
     "title": "Festas de aniversário para crianças no Museu CCB, Lisboa",
     "link": "https://www.ccb.pt/evento/festas-de-aniversario-no-museu-mac-ccb/2026-12-15/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "ec2bb31dc0902b0a329a5a18": {
+    "id": "ec2bb31dc0902b0a329a5a18",
+    "title": "Segundo Ciclo - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-15/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -2915,6 +2908,13 @@
     "id": "b56445b262860d65caad17ee",
     "title": "Marisol - Quando tudo está apenas a começar",
     "link": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-17/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "246d41ed2b53932878648b41": {
+    "id": "246d41ed2b53932878648b41",
+    "title": "Aprender a brincar para a brincar aprender- Projeto Lúdico MAC/CCB",
+    "link": "https://www.ccb.pt/evento/aprender-a-brincar-para-a-brincar-aprender-projeto-ludico-mac-ccb/2026-12-19/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -3085,55 +3085,6 @@
     "link": "https://www.ccb.pt/evento/exposicao-passagens-filipa-correia-de-sousa/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
-  },
-  "eaec8097b9e6b2141616aefb": {
-    "id": "eaec8097b9e6b2141616aefb",
-    "title": "Sétima Legião",
-    "link": "https://agendadopedro.pt/concertos/setima-legiao-porto-17495/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "c39651691caccf3f2640fc0c": {
-    "id": "c39651691caccf3f2640fc0c",
-    "title": "José El Marqués",
-    "link": "https://agendadopedro.pt/concertos/jose-el-marques-porto-16864/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "74c89d780603c31b8e31de9a": {
-    "id": "74c89d780603c31b8e31de9a",
-    "title": "The Glenn Miller Orchestra",
-    "link": "https://agendadopedro.pt/concertos/the-glenn-miller-orchestra-porto-12293/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "663f4086653f71741cb6e87d": {
-    "id": "663f4086653f71741cb6e87d",
-    "title": "Akapellah",
-    "link": "https://agendadopedro.pt/concertos/akapellah-porto-17462/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "886d2a2da2c8b146afbd60a5": {
-    "id": "886d2a2da2c8b146afbd60a5",
-    "title": "Pz Porto 16996",
-    "link": "https://agendadopedro.pt/concertos/pz-porto-16996/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "2e44d3b6e50d11532424c3af": {
-    "id": "2e44d3b6e50d11532424c3af",
-    "title": "Gwenifer Raymond",
-    "link": "https://agendadopedro.pt/concertos/gwenifer-raymond-porto-16686/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "1764da96e88567a9929c4050": {
-    "id": "1764da96e88567a9929c4050",
-    "title": "Day Trippers",
-    "link": "https://agendadopedro.pt/concertos/day-trippers-porto-16221/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
   },
   "ae62630dbaf62ced4071864c": {
     "id": "ae62630dbaf62ced4071864c",
@@ -4147,6 +4098,34 @@
     "id": "19bd96fcc1399348273d1f9f",
     "title": "Sara Correia",
     "link": "https://agendadopedro.pt/concertos/sara-correia-lisboa-17169/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "ecb9efd7bdf351171cd3db28": {
+    "id": "ecb9efd7bdf351171cd3db28",
+    "title": "Bezegol & Rude Bwoy Banda ᛫ Mundo Segundo & Sam the Kid ᛫ Regula ᛫ ...",
+    "link": "https://agendadopedro.pt/concertos/bezegol-rude-bwoy-banda-guimaraes-17124/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "44c9febf1e10ccfdc5c09654": {
+    "id": "44c9febf1e10ccfdc5c09654",
+    "title": "GNR \"In Vivo\"",
+    "link": "https://agendadopedro.pt/concertos/gnr-viseu-17108/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "f8e7c29f8d2b730227b12ef1": {
+    "id": "f8e7c29f8d2b730227b12ef1",
+    "title": "The Legendary Tigerman ᛫ Ray",
+    "link": "https://agendadopedro.pt/concertos/the-legendary-tigerman-lisboa-17496/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "eea3381421c6b94db419113c": {
+    "id": "eea3381421c6b94db419113c",
+    "title": "The Legendary Tigerman ᛫ Ray",
+    "link": "https://agendadopedro.pt/concertos/the-legendary-tigerman-lisboa-17678/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
