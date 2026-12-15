@@ -1,11 +1,4 @@
 {
-  "8ef8e48b34e4eff1ad4036e6": {
-    "id": "8ef8e48b34e4eff1ad4036e6",
-    "title": "Conservatorio De Musica Do Porto Concerto De Natal 20261214",
-    "link": "https://casadamusica.com/event/conservatorio-de-musica-do-porto-concerto-de-natal-20261214/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "16c6101195d3040d962e973f": {
     "id": "16c6101195d3040d962e973f",
     "title": "Premio Casa Da Musica Conservatorio De Musica Do Porto 20261215",
@@ -157,6 +150,13 @@
     "id": "15663b0b846e68598986e190",
     "title": "Vanessa Wagner",
     "link": "https://casadamusica.com/event/vanessa-wagner/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "9d5f35ffbf77c08ebba2316e": {
+    "id": "9d5f35ffbf77c08ebba2316e",
+    "title": "Paul Lay Trio 20270113",
+    "link": "https://casadamusica.com/event/paul-lay-trio-20270113/",
     "source": "Casa da Música",
     "kind": "Porto"
   },
@@ -1210,31 +1210,24 @@
     "source": "Teatro Nacional São João",
     "kind": "Teatro, dança e ópera — Porto"
   },
-  "f089446c912d5af412f500f3": {
-    "id": "f089446c912d5af412f500f3",
-    "title": "Rui Pina Coelho / Teatro Experimental do Porto Icária, Icária, Icária: Uma conferência _ _ _ _ _ _ _ _ _ _ _ _ sobre um desejo chamado utopia e outros superpoderes",
-    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/rui-pina-coelho-teatro-experimental-do-porto-ic-ria-ic-ria-ic-ria-uma-confer-ncia-sobre-um-desejo-chamado-utopia-e-outros-superpoderes/",
-    "source": "Teatro Municipal do Porto",
-    "kind": "Teatro e dança — Porto"
-  },
-  "8a3e20e162ade9779464499d": {
-    "id": "8a3e20e162ade9779464499d",
-    "title": "Futura — Plataforma de Dança Contemporânea Instável - Centro Coreográfico",
-    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/futura-plataforma-de-danca-contemporanea-instavel-centro-coreografico/",
-    "source": "Teatro Municipal do Porto",
-    "kind": "Teatro e dança — Porto"
-  },
-  "4f356cf774e451e12b65ac6e": {
-    "id": "4f356cf774e451e12b65ac6e",
-    "title": "Coelho Radioactivo",
-    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/coelho-radioactivo/",
-    "source": "Teatro Municipal do Porto",
-    "kind": "Teatro e dança — Porto"
-  },
   "469e3d88aea41a54f3f66911": {
     "id": "469e3d88aea41a54f3f66911",
     "title": "Quintas de Leitura Nas tuas mãos começa o precipício",
     "link": "https://www.teatromunicipaldoporto.pt/pt/programa/quintas-de-leitura-nas-tuas-m-os-come-a-o-precip-cio/",
+    "source": "Teatro Municipal do Porto",
+    "kind": "Teatro e dança — Porto"
+  },
+  "bf1edf2739845140818bd6ed": {
+    "id": "bf1edf2739845140818bd6ed",
+    "title": "Ana Madureira & Vahan Kerovpyan Quero um Piano",
+    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/ana-madureira-vahan-kerovpyan-quero-um-piano/",
+    "source": "Teatro Municipal do Porto",
+    "kind": "Teatro e dança — Porto"
+  },
+  "915590197ab4c542428eae00": {
+    "id": "915590197ab4c542428eae00",
+    "title": "mala voadora Polo Norte",
+    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/mala-voadora-polo-norte-237/",
     "source": "Teatro Municipal do Porto",
     "kind": "Teatro e dança — Porto"
   },
@@ -1651,9 +1644,51 @@
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
+  "c4fb2e491b977da994e3f4e4": {
+    "id": "c4fb2e491b977da994e3f4e4",
+    "title": "Orquestra Filarmónica Portuguesa | Concerto de Ano Novo",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
   "4cbb5b9413c27ea0993247e7": {
     "id": "4cbb5b9413c27ea0993247e7",
     "title": "Delfins",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "6d57703f04d8f8cac549a5e8": {
+    "id": "6d57703f04d8f8cac549a5e8",
+    "title": "Ganso",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "5d5bd99a21ee961693917918": {
+    "id": "5d5bd99a21ee961693917918",
+    "title": "O que Tivemos | Centro de Cultura e Recreio do Orfeão da Feira",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "81095b56454b542160c5f1a5": {
+    "id": "81095b56454b542160c5f1a5",
+    "title": "Club Makumba",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "b8c19ba556e765b44802f1b4": {
+    "id": "b8c19ba556e765b44802f1b4",
+    "title": "Orquestra Filarmónica Portuguesa | Ópera Madame Butterfly – Giacomo Puccini",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "983070ff452e89297428a5cd": {
+    "id": "983070ff452e89297428a5cd",
+    "title": "Noiserv | 7305 – Tour 20 anos",
     "link": "https://cineteatro.cm-feira.pt/",
     "source": "Cineteatro António Lamoso",
     "kind": "Música, teatro, dança e ópera — Aveiro"
@@ -1665,9 +1700,170 @@
     "source": "Cineteatro António Lamoso",
     "kind": "Música, teatro, dança e ópera — Aveiro"
   },
+  "3ad9672279bbe35fe23ce267": {
+    "id": "3ad9672279bbe35fe23ce267",
+    "title": "Sinfoniónicos | Caprichos e Música de Espanha | Orquestra SINFONIÓNICA",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "7c140f2b8b5e5e88366bfb9b": {
+    "id": "7c140f2b8b5e5e88366bfb9b",
+    "title": "Elsa Caillat | CARNÉ(T)",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "626ea824eee1972f679e69bd": {
+    "id": "626ea824eee1972f679e69bd",
+    "title": "Moonspell",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "1c3dde6c631b95a51a7a9534": {
+    "id": "1c3dde6c631b95a51a7a9534",
+    "title": "Nome Próprio | Dançar até Cantar o Fim do Mundo",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "9c4d8435ea25e4b57240641b": {
+    "id": "9c4d8435ea25e4b57240641b",
+    "title": "Resistência",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
   "b32d4cc9c44d5db8df53404d": {
     "id": "b32d4cc9c44d5db8df53404d",
     "title": "GLÜLT | Rui Paixão",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "2c62768ed3268569766162b9": {
+    "id": "2c62768ed3268569766162b9",
+    "title": "Blister – Tramhaus | Curadoria Basqueiro Associação Cultural",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "64401036eabd96dc2c7be6ea": {
+    "id": "64401036eabd96dc2c7be6ea",
+    "title": "Luísa Sobral | Coisas Pequeninas",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "a4ab84c12e2934b90c6660d7": {
+    "id": "a4ab84c12e2934b90c6660d7",
+    "title": "Gisela João | Inquieta",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "9e477f7b71f1483f8905c7bc": {
+    "id": "9e477f7b71f1483f8905c7bc",
+    "title": "Cuir | Heart Core | Arno Ferrera – Gilles Polet",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "229b844b4f6346bf76939921": {
+    "id": "229b844b4f6346bf76939921",
+    "title": "Sinfoniónicos | O Livro Mágico do Maestro | Orquestra SINFONIÓNICA",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "de095e50af157130f1c0d41a": {
+    "id": "de095e50af157130f1c0d41a",
+    "title": "Conhecer com os Ouvidos | Projecto Cardo",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "a1f1b1e2f11ab01fd9e532fa": {
+    "id": "a1f1b1e2f11ab01fd9e532fa",
+    "title": "Martim Sousa Tavares | Ponto de Fuga",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "1584f93d2526c8b14e5de192": {
+    "id": "1584f93d2526c8b14e5de192",
+    "title": "Sete Lágrimas | Diáspora – Sons do Velho e do Novo Mundo",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "2aa780af71fe2e714c8e272c": {
+    "id": "2aa780af71fe2e714c8e272c",
+    "title": "Cara de Espelho",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "efc6e87fe3a2322fd17c6e35": {
+    "id": "efc6e87fe3a2322fd17c6e35",
+    "title": "Caminho de Mundo | BCN – Ballet Contemporâneo do Norte e Grupo de Dança Contemporânea da Guiné-Bissau | Criação de Ernesto Nambera",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "410101918cdf48cc1b789979": {
+    "id": "410101918cdf48cc1b789979",
+    "title": "Miguel Araújo | Passemos aos Salões",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "ba8802468e87fe8cefb8fd8c": {
+    "id": "ba8802468e87fe8cefb8fd8c",
+    "title": "Mães Solteiras | Puxa-Vida",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "ff8c13890b2f29ccb77d2435": {
+    "id": "ff8c13890b2f29ccb77d2435",
+    "title": "Orquestra Filarmónica Portuguesa | 9.ª Sinfonia de L. Beethoven",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "a966f89b7604abc6094db8e1": {
+    "id": "a966f89b7604abc6094db8e1",
+    "title": "Mamadou Diabate & Percussion Mania",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "998b7e9017540e984d505326": {
+    "id": "998b7e9017540e984d505326",
+    "title": "Djangoland | OuTonalidades – Circuito Português de Música ao Vivo",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "594ea6c736e95bd6b612712d": {
+    "id": "594ea6c736e95bd6b612712d",
+    "title": "Conchas | OuTonalidades – Circuito Português de Música ao Vivo",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "d4218c6d80105e259158c0da": {
+    "id": "d4218c6d80105e259158c0da",
+    "title": "Expresso Transatlântico",
+    "link": "https://cineteatro.cm-feira.pt/",
+    "source": "Cineteatro António Lamoso",
+    "kind": "Música, teatro, dança e ópera — Aveiro"
+  },
+  "518fe695eb7e870c3a24c709": {
+    "id": "518fe695eb7e870c3a24c709",
+    "title": "Ensemble Caravanas | Francisco Lucena Pais",
     "link": "https://cineteatro.cm-feira.pt/",
     "source": "Cineteatro António Lamoso",
     "kind": "Música, teatro, dança e ópera — Aveiro"
@@ -1837,6 +2033,13 @@
     "id": "dacf5cec2a308c170d19afad",
     "title": "A New Dimension",
     "link": "https://everythingisnew.pt/the-world-of-hans-zimmer/",
+    "source": "Everything Is New",
+    "kind": "Promotora"
+  },
+  "63815e2c869eab782ee58a14": {
+    "id": "63815e2c869eab782ee58a14",
+    "title": "The 1976 Tour - A Fluffy Celebration",
+    "link": "https://everythingisnew.pt/gabriel-iglesias-2027/",
     "source": "Everything Is New",
     "kind": "Promotora"
   },
@@ -2547,6 +2750,20 @@
     "source": "Coliseu dos Recreios",
     "kind": "Grande sala"
   },
+  "830ab47609779fcaf09399dd": {
+    "id": "830ab47609779fcaf09399dd",
+    "title": "Garry Passada Upgrade",
+    "link": "https://coliseulisboa.com/eventos/garry-passada-upgrade/",
+    "source": "Coliseu dos Recreios",
+    "kind": "Grande sala"
+  },
+  "65d6584df0cfa55b1d7fd48a": {
+    "id": "65d6584df0cfa55b1d7fd48a",
+    "title": "Garry Sunha Ku Bo Bilhete Meet Greet",
+    "link": "https://coliseulisboa.com/eventos/garry-sunha-ku-bo-bilhete-meet-greet/",
+    "source": "Coliseu dos Recreios",
+    "kind": "Grande sala"
+  },
   "b2eb8c0d2c06f78431541384": {
     "id": "b2eb8c0d2c06f78431541384",
     "title": "Ricardo Ribeiro",
@@ -2554,24 +2771,17 @@
     "source": "Coliseu dos Recreios",
     "kind": "Grande sala"
   },
-  "d995a38136f27096b880d750": {
-    "id": "d995a38136f27096b880d750",
-    "title": "Gala Tchaikovsky Tchaikovsky National Ballet",
-    "link": "https://coliseulisboa.com/eventos/gala-tchaikovsky-tchaikovsky-national-ballet/",
-    "source": "Coliseu dos Recreios",
-    "kind": "Grande sala"
+  "804e9f6585c670e419fa6457": {
+    "id": "804e9f6585c670e419fa6457",
+    "title": "Centro Cultural Olga Cadaval 03 Jan 2027 17:00 Concerto de Ano Novo",
+    "link": "https://www.saocarlos.pt/program/2627-concerto-de-ano-novo/",
+    "source": "Teatro Nacional de São Carlos",
+    "kind": "Ópera — grandes espetáculos"
   },
-  "279e38d8ed3957969d3976c4": {
-    "id": "279e38d8ed3957969d3976c4",
-    "title": "Profjam No Coliseu",
-    "link": "https://coliseulisboa.com/eventos/profjam-no-coliseu/",
-    "source": "Coliseu dos Recreios",
-    "kind": "Grande sala"
-  },
-  "c0e9092100283a3d0a41a903": {
-    "id": "c0e9092100283a3d0a41a903",
-    "title": "Teatro Tivoli BBVA 12 Dez 2026 20:30 Natal com Mozart",
-    "link": "https://www.saocarlos.pt/program/natal-com-mozart/",
+  "2596a57f6caa6a1b6722ec18": {
+    "id": "2596a57f6caa6a1b6722ec18",
+    "title": "Centro Cultural de Belém 10 Jan 2027 17:00 Sinfonia doméstica de Strauss",
+    "link": "https://www.saocarlos.pt/program/sinfonia-domestica-de-strauss/",
     "source": "Teatro Nacional de São Carlos",
     "kind": "Ópera — grandes espetáculos"
   },
@@ -2586,20 +2796,6 @@
     "id": "4188e61bb254a44abd1cb73f",
     "title": "Centro Cultural de Belém 20 Dez 2026 17:00 Concerto de Natal - Missa em si menor de Bach",
     "link": "https://www.saocarlos.pt/program/concerto-de-natal-missa-em-si-menor-de-bach/",
-    "source": "Teatro Nacional de São Carlos",
-    "kind": "Ópera — grandes espetáculos"
-  },
-  "804e9f6585c670e419fa6457": {
-    "id": "804e9f6585c670e419fa6457",
-    "title": "Centro Cultural Olga Cadaval 03 Jan 2027 17:00 Concerto de Ano Novo",
-    "link": "https://www.saocarlos.pt/program/2627-concerto-de-ano-novo/",
-    "source": "Teatro Nacional de São Carlos",
-    "kind": "Ópera — grandes espetáculos"
-  },
-  "2596a57f6caa6a1b6722ec18": {
-    "id": "2596a57f6caa6a1b6722ec18",
-    "title": "Centro Cultural de Belém 10 Jan 2027 17:00 Sinfonia doméstica de Strauss",
-    "link": "https://www.saocarlos.pt/program/sinfonia-domestica-de-strauss/",
     "source": "Teatro Nacional de São Carlos",
     "kind": "Ópera — grandes espetáculos"
   },
@@ -2619,8 +2815,22 @@
   },
   "f687c71cc1ced13066817c0d": {
     "id": "f687c71cc1ced13066817c0d",
-    "title": "Teatro Municipal de Vila Real 23 Jan 2027 17:30 Mátria",
+    "title": "Theatro Circo 29 Jan 2027 21:00 Mátria",
     "link": "https://www.saocarlos.pt/program/matria-1776856565404/",
+    "source": "Teatro Nacional de São Carlos",
+    "kind": "Ópera — grandes espetáculos"
+  },
+  "b80e87e134be704393905d4c": {
+    "id": "b80e87e134be704393905d4c",
+    "title": "Teatro Municipal Joaquim Benite Fidelio | Ensaio aberto 08 Fev 2027 15:00 Encontro com a ópera",
+    "link": "https://www.saocarlos.pt/program/encontro-com-a-opera-1788348519711/",
+    "source": "Teatro Nacional de São Carlos",
+    "kind": "Ópera — grandes espetáculos"
+  },
+  "5d9d8e41984d5c1f60583086": {
+    "id": "5d9d8e41984d5c1f60583086",
+    "title": "Teatro Municipal Joaquim Benite 12 Fev 2027 21:00 Fidelio",
+    "link": "https://www.saocarlos.pt/program/fidelio/",
     "source": "Teatro Nacional de São Carlos",
     "kind": "Ópera — grandes espetáculos"
   },
@@ -2964,6 +3174,13 @@
     "id": "bad8649fef92ddff0908ebd9",
     "title": "Programa Vincular - Serviço de Educação e Mediação",
     "link": "https://www.ccb.pt/evento/programa-de-educacao-e-mediacao-do-mac-ccb/2027-01-01/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "1aaa9f01dd87c4f64e305934": {
+    "id": "1aaa9f01dd87c4f64e305934",
+    "title": "Visitas Guiadas",
+    "link": "https://www.ccb.pt/evento/visitas-guiadas-a-exposicao-2-museu-mac-ccb/2027-01-10/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -4129,6 +4346,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "0d5b448cbd92b5612cc9bde7": {
+    "id": "0d5b448cbd92b5612cc9bde7",
+    "title": "Dos Rosa",
+    "link": "https://agendadopedro.pt/concertos/dos-rosa-lisboa-17945/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "5f5e56e911f90fb7983e3f8d": {
     "id": "5f5e56e911f90fb7983e3f8d",
     "title": "Elisa & João Só & Tiago Nogueira",
@@ -4150,26 +4374,26 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "abdb059b3a03c06228cd7294": {
-    "id": "abdb059b3a03c06228cd7294",
-    "title": "Morad",
-    "link": "https://agendadopedro.pt/concertos/morad-lisboa-17859/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "18b528ad3b16c2e74b0b154e": {
-    "id": "18b528ad3b16c2e74b0b154e",
-    "title": "Omar Souleyman",
-    "link": "https://agendadopedro.pt/concertos/omar-souleyman-lisboa-17866/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
   "029b4a025ac91e023180e518": {
     "id": "029b4a025ac91e023180e518",
     "title": "Valter Lobo",
     "link": "https://agendadopedro.pt/concertos/valter-lobo-lisboa-17880/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
+  },
+  "904f653eaa65a65f205efd6e": {
+    "id": "904f653eaa65a65f205efd6e",
+    "title": "Sobem para 24 os concertos de Benjamin Clementine em Portugal em 2027: saiba onde pode vê-lo",
+    "link": "https://expresso.pt/blitz/agenda/2026-12-14-sobem-para-24-os-concertos-de-benjamin-clementine-em-portugal-em-2027-saiba-onde-pode-ve-lo-599d6a2d/",
+    "source": "BLITZ Agenda",
+    "kind": "Agenda nacional"
+  },
+  "9c71e81eb851ac22ddfdc3fd": {
+    "id": "9c71e81eb851ac22ddfdc3fd",
+    "title": "Todos os concertos marcados para 2026 e 2027 em Portugal",
+    "link": "https://expresso.pt/blitz/agenda/2026-12-14-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea/",
+    "source": "BLITZ Agenda",
+    "kind": "Agenda nacional"
   },
   "0e47e16a8ee03a46167ab86d": {
     "title": "O Quebra-Nozes — Imperial Heritage Ballet",
