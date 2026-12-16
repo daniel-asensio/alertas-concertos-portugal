@@ -1,11 +1,4 @@
 {
-  "16c6101195d3040d962e973f": {
-    "id": "16c6101195d3040d962e973f",
-    "title": "Premio Casa Da Musica Conservatorio De Musica Do Porto 20261215",
-    "link": "https://casadamusica.com/event/premio-casa-da-musica-conservatorio-de-musica-do-porto-20261215/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "0def33133b66832d60ccb78a": {
     "id": "0def33133b66832d60ccb78a",
     "title": "Gnr Ao Vivo",
@@ -132,10 +125,24 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
+  "93b7369c3a884248a451a68f": {
+    "id": "93b7369c3a884248a451a68f",
+    "title": "Concerto De Reis Da Academia De Musica De Costa Cabral 20270109",
+    "link": "https://casadamusica.com/event/concerto-de-reis-da-academia-de-musica-de-costa-cabral-20270109/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
   "e1e6e0775fd4aee6edbee571": {
     "id": "e1e6e0775fd4aee6edbee571",
     "title": "A 5 A De Beethoven E As Paisagens De Glass 20270109",
     "link": "https://casadamusica.com/event/a-5-a-de-beethoven-e-as-paisagens-de-glass-20270109/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "43e8771f5c35f68a6020429a": {
+    "id": "43e8771f5c35f68a6020429a",
+    "title": "Yuri Da Cunha 20270109",
+    "link": "https://casadamusica.com/event/yuri-da-cunha-20270109/",
     "source": "Casa da Música",
     "kind": "Porto"
   },
@@ -1168,6 +1175,13 @@
     "source": "Hard Club",
     "kind": "Porto"
   },
+  "35f5dc45d584354e113ee9bd": {
+    "id": "35f5dc45d584354e113ee9bd",
+    "title": "05 Dez Teatro São João Criar e Produzir V publicação Companhia Mascarenhas-Martins, Centro de Estudos de Teatro da Faculdade de Letras da Universidade de Lisboa apresentação Mar...",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7308/criar-e-produzir-v/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
   "92948ba42785841ebcdbf69c": {
     "id": "92948ba42785841ebcdbf69c",
     "title": "MUSICAL-MENTE",
@@ -1200,6 +1214,20 @@
     "id": "dd6fd2a925aabf8ea4c70b70",
     "title": "Pessoas, Lugares e Coisas",
     "link": "https://www.tnsj.pt/pt/espetaculos/7315/pessoas-lugares-e-coisas/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "6e245ddcfb8ebe9f3ef34ffe": {
+    "id": "6e245ddcfb8ebe9f3ef34ffe",
+    "title": "Montanha e Utopia",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7285/montanha-e-utopia/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "dec995086d01ff130ddd6461": {
+    "id": "dec995086d01ff130ddd6461",
+    "title": "Oficina Natal no Teatro",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7291/oficina-natal-no-teatro/",
     "source": "Teatro Nacional São João",
     "kind": "Teatro, dança e ópera — Porto"
   },
@@ -1271,20 +1299,6 @@
     "title": "Amanha Nao Esta Certo Europarque",
     "link": "https://www.bol.pt/Comprar/Bilhetes/182992-amanha_nao_esta_certo-europarque/",
     "source": "Europarque",
-    "kind": "Aveiro"
-  },
-  "39d2f3223de4ad1b123b52b9": {
-    "id": "39d2f3223de4ad1b123b52b9",
-    "title": "Arquitetas da Liberdade Ciclo O Problema da Habitação",
-    "link": "https://www.teatroaveirense.pt/index.php/evento/arquitetas-da-liberdade/",
-    "source": "Teatro Aveirense",
-    "kind": "Aveiro"
-  },
-  "0b976b316057d18d7473f1f1": {
-    "id": "0b976b316057d18d7473f1f1",
-    "title": "Os Indesejáveis Os Filmes das Nossas Terças / Ciclo O Problema da Habitação",
-    "link": "https://www.teatroaveirense.pt/index.php/evento/os-indesejaveis/",
-    "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
   "5ec21eacfacab5c6d8745257": {
@@ -1364,6 +1378,13 @@
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
+  "12c0e386771c14a70fb44a90": {
+    "id": "12c0e386771c14a70fb44a90",
+    "title": "Clareira Pedro Lamares",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/clareira/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
   "f5571ee6bbbca0deed05c9a6": {
     "id": "f5571ee6bbbca0deed05c9a6",
     "title": "Minotauro Os Filmes das Nossas Terças",
@@ -1417,6 +1438,13 @@
     "id": "7ff85226a02c8c5eb01b3bcb",
     "title": "Picas Novas Quintas",
     "link": "https://www.teatroaveirense.pt/index.php/evento/picas/",
+    "source": "Teatro Aveirense",
+    "kind": "Aveiro"
+  },
+  "441afa39ca96eb7c259952d7": {
+    "id": "441afa39ca96eb7c259952d7",
+    "title": "Cucu! Ricardo Falcão",
+    "link": "https://www.teatroaveirense.pt/index.php/evento/cucu/",
     "source": "Teatro Aveirense",
     "kind": "Aveiro"
   },
@@ -2148,6 +2176,13 @@
     "source": "Everything Is New",
     "kind": "Promotora"
   },
+  "b6d1280ef308dbc81de358ca": {
+    "id": "b6d1280ef308dbc81de358ca",
+    "title": "50 Anos de Carreira",
+    "link": "https://everythingisnew.pt/paulo-gonzo-2027/",
+    "source": "Everything Is New",
+    "kind": "Promotora"
+  },
   "db5f938f7af0c06886ae8128": {
     "id": "db5f938f7af0c06886ae8128",
     "title": "Pink Floyd tribute by the Harry Waters Band",
@@ -2358,10 +2393,52 @@
     "source": "House of Fun",
     "kind": "Promotora"
   },
+  "3f06b6b041b47899b476a777": {
+    "id": "3f06b6b041b47899b476a777",
+    "title": "Die Antwoord 30 junho — Sagres Campo Pequeno",
+    "link": "https://houseoffun.pt/concertos/die-antwoord-lisboa-2027/",
+    "source": "House of Fun",
+    "kind": "Promotora"
+  },
+  "ce8a25e3fd6ef565a89f143f": {
+    "id": "ce8a25e3fd6ef565a89f143f",
+    "title": "à venda 17 dez, 10:00",
+    "link": "https://houseoffun.pt/concertos/die-antwoord-lisboa-2027/lembrete.ics/",
+    "source": "House of Fun",
+    "kind": "Promotora"
+  },
   "9ae568de8fdee12329cb603b": {
     "id": "9ae568de8fdee12329cb603b",
     "title": "James Blunt 1 julho — Sagres Campo Pequeno",
     "link": "https://houseoffun.pt/concertos/james-blunt-lisboa-2027/",
+    "source": "House of Fun",
+    "kind": "Promotora"
+  },
+  "d95c352da7a672c9c42b29d1": {
+    "id": "d95c352da7a672c9c42b29d1",
+    "title": "Hermanos Gutierrez 3 julho — Coliseu do Porto AGEAS",
+    "link": "https://houseoffun.pt/concertos/hermanos-gutierrez-porto-2027/",
+    "source": "House of Fun",
+    "kind": "Promotora"
+  },
+  "9a79d532f6b1fc645c54cbe6": {
+    "id": "9a79d532f6b1fc645c54cbe6",
+    "title": "à venda 18 dez, 10:00",
+    "link": "https://houseoffun.pt/concertos/hermanos-gutierrez-porto-2027/lembrete.ics/",
+    "source": "House of Fun",
+    "kind": "Promotora"
+  },
+  "0700d4a24f7c684195397b8d": {
+    "id": "0700d4a24f7c684195397b8d",
+    "title": "Hermanos Gutierrez 4 julho — Sagres Campo Pequeno",
+    "link": "https://houseoffun.pt/concertos/hermanos-gutierrez-lisboa-2027/",
+    "source": "House of Fun",
+    "kind": "Promotora"
+  },
+  "ab5f2f85a3025432dc8e2ecd": {
+    "id": "ab5f2f85a3025432dc8e2ecd",
+    "title": "à venda 18 dez, 10:00",
+    "link": "https://houseoffun.pt/concertos/hermanos-gutierrez-lisboa-2027/lembrete.ics/",
     "source": "House of Fun",
     "kind": "Promotora"
   },
@@ -2502,6 +2579,13 @@
     "id": "e38d32b6437d8ef0d30d9cba",
     "title": "Carolina Deslandes",
     "link": "https://arena.meo.pt/agenda/carolina-deslandes_pt/15716/",
+    "source": "MEO Arena",
+    "kind": "Grande sala"
+  },
+  "c28125144edfb4543556968b": {
+    "id": "c28125144edfb4543556968b",
+    "title": "Na Saude E Na Doenca",
+    "link": "https://arena.meo.pt/agenda/na-saude-e-na-doenca_pt/16997/",
     "source": "MEO Arena",
     "kind": "Grande sala"
   },
@@ -3030,27 +3114,6 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "82f3f54b42e71186e7b9b2f1": {
-    "id": "82f3f54b42e71186e7b9b2f1",
-    "title": "Primeira Infância - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-15/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "2700eaee83053b2548486f3d": {
-    "id": "2700eaee83053b2548486f3d",
-    "title": "Pré-escolar - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-15/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "2a322d4f3e09cc2f95a59503": {
-    "id": "2a322d4f3e09cc2f95a59503",
-    "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-15/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
   "a455c8f8dd59618b52a105a2": {
     "id": "a455c8f8dd59618b52a105a2",
     "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
@@ -3058,17 +3121,17 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "7d60114452ef310b93bd0760": {
-    "id": "7d60114452ef310b93bd0760",
-    "title": "Primeiro Ciclo",
-    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-15/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
   "c0f8a05cd8300b635193165b": {
     "id": "c0f8a05cd8300b635193165b",
     "title": "Neïl Beloufa - Algospeak",
     "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-15/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "7d60114452ef310b93bd0760": {
+    "id": "7d60114452ef310b93bd0760",
+    "title": "Primeiro Ciclo",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-15/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -3100,10 +3163,10 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "ec2bb31dc0902b0a329a5a18": {
-    "id": "ec2bb31dc0902b0a329a5a18",
-    "title": "Segundo Ciclo - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-15/",
+  "0fb0b40cd0088fdbdd5578bb": {
+    "id": "0fb0b40cd0088fdbdd5578bb",
+    "title": "Primeira Infância - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-16/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -3111,6 +3174,27 @@
     "id": "1ffcb34b2f3058fefd485366",
     "title": "Ferias De Natal Museu Mac Ccb",
     "link": "https://www.ccb.pt/evento/ferias-de-natal-museu-mac-ccb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "16fd2c868a51ca7107919107": {
+    "id": "16fd2c868a51ca7107919107",
+    "title": "Pré-escolar - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-16/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "9aceab2b3b1d05efe664fd30": {
+    "id": "9aceab2b3b1d05efe664fd30",
+    "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-16/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "67bb5bd2cd657ed2ab7b18bc": {
+    "id": "67bb5bd2cd657ed2ab7b18bc",
+    "title": "Segundo Ciclo - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-16/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -3195,6 +3279,20 @@
     "id": "11641b78d0ed25289f41a421",
     "title": "Musicas Da Revolucao Musica No Museu",
     "link": "https://www.ccb.pt/evento/musicas-da-revolucao-musica-no-museu/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "3e2537e5c65b1099a059de76": {
+    "id": "3e2537e5c65b1099a059de76",
+    "title": "Debate E Apresentacao Do Livro A Linguagem Da Arquitetura Metamoderna De Paulo Martins Barata",
+    "link": "https://www.ccb.pt/evento/debate-e-apresentacao-do-livro-a-linguagem-da-arquitetura-metamoderna-de-paulo-martins-barata/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "513a1700a441623f67cf2ae6": {
+    "id": "513a1700a441623f67cf2ae6",
+    "title": "A Presentacao E Leitura Betao Concreto Uma Viagem Musical As Paginas Da Arquitetura Brasileira",
+    "link": "https://www.ccb.pt/evento/a-presentacao-e-leitura-betao-concreto-uma-viagem-musical-as-paginas-da-arquitetura-brasileira/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -3303,13 +3401,6 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "ae62630dbaf62ced4071864c": {
-    "id": "ae62630dbaf62ced4071864c",
-    "title": "GNR \"In Vivo\"",
-    "link": "https://agendadopedro.pt/concertos/gnr-porto-17037/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
   "fc6c17140693dbbdc528c9e2": {
     "id": "fc6c17140693dbbdc528c9e2",
     "title": "GNR \"In Vivo\"",
@@ -3394,6 +3485,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "c074f9817ffdba0ddfa3bc00": {
+    "id": "c074f9817ffdba0ddfa3bc00",
+    "title": "Traz os Monstros ᛫ Luís Contrário",
+    "link": "https://agendadopedro.pt/concertos/traz-os-monstros-porto-17996/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "6a8d7dcdea66aaf91e93c3f0": {
     "id": "6a8d7dcdea66aaf91e93c3f0",
     "title": "Orquestra Clássica de Espinho & Miguel Araújo",
@@ -3450,10 +3548,10 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "a5363ab3988607ca0ea968aa": {
-    "id": "a5363ab3988607ca0ea968aa",
+  "48f75eb5b2e87555d75adfb4": {
+    "id": "48f75eb5b2e87555d75adfb4",
     "title": "Fidju Kitxora & Tó Trips & Scúru Fitchádu",
-    "link": "https://agendadopedro.pt/concertos/fidju-kitxora-porto-17914/",
+    "link": "https://agendadopedro.pt/concertos/fidju-kitxora-to-trips-scuru-fitchadu-porto-17914/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
@@ -3461,6 +3559,13 @@
     "id": "d2d0b17feeb4b04e9172990c",
     "title": "António Zambujo & Miguel Araújo",
     "link": "https://agendadopedro.pt/concertos/antonio-zambujo-miguel-araujo-porto-14239/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "157fb000c4f38fba03e62512": {
+    "id": "157fb000c4f38fba03e62512",
+    "title": "Yuri da Cunha",
+    "link": "https://agendadopedro.pt/concertos/yuri-da-cunha-porto-17977/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
@@ -3482,6 +3587,13 @@
     "id": "d530fab5f673a82d7e20179f",
     "title": "Generation Abba",
     "link": "https://agendadopedro.pt/concertos/generation-abba-porto-17004/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "6e27d767446ab6db3a477dba": {
+    "id": "6e27d767446ab6db3a477dba",
+    "title": "Paul Lay Trio",
+    "link": "https://agendadopedro.pt/concertos/paul-lay-trio-porto-17956/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
@@ -3744,6 +3856,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "f0c5ce7ce1937e2aa16ae883": {
+    "id": "f0c5ce7ce1937e2aa16ae883",
+    "title": "Mouth Ulcers",
+    "link": "https://agendadopedro.pt/concertos/mouth-ulcers-porto-17957/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "79ac7c3e75ba8fb167ff68d0": {
     "id": "79ac7c3e75ba8fb167ff68d0",
     "title": "Agir & Paulo de Carvalho",
@@ -3916,6 +4035,13 @@
     "id": "6ed21783be9c7a771fe403af",
     "title": "Cara de Espelho",
     "link": "https://agendadopedro.pt/concertos/cara-de-espelho-porto-16406/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "56f9fdda356807c8ac2c54b4": {
+    "id": "56f9fdda356807c8ac2c54b4",
+    "title": "Benjamin Clementine",
+    "link": "https://agendadopedro.pt/concertos/benjamin-clementine-porto-17951/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
@@ -4115,6 +4241,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "1a047dce57cc9aefb515ce2c": {
+    "id": "1a047dce57cc9aefb515ce2c",
+    "title": "Pikika",
+    "link": "https://agendadopedro.pt/concertos/pikika-porto-17992/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "fbbaf57e36078ec8dda948c2": {
     "id": "fbbaf57e36078ec8dda948c2",
     "title": "The Cat Empire ᛫ Little Quirks",
@@ -4136,6 +4269,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "7de224515b3e0b2823280349": {
+    "id": "7de224515b3e0b2823280349",
+    "title": "Hermanos Gutiérrez",
+    "link": "https://agendadopedro.pt/concertos/hermanos-gutierrez-porto-17985/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "28f8bac9ad1bcb03c4b25f3e": {
     "id": "28f8bac9ad1bcb03c4b25f3e",
     "title": "Original Enigma Voices",
@@ -4147,6 +4287,13 @@
     "id": "21feda8e0dbcfc11439c20de",
     "title": "Traitrs",
     "link": "https://agendadopedro.pt/concertos/traitrs-porto-17290/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "bd5ac271d469f8efcfda34b8": {
+    "id": "bd5ac271d469f8efcfda34b8",
+    "title": "Suzi Quatro",
+    "link": "https://agendadopedro.pt/concertos/suzi-quatro-porto-17990/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
@@ -4346,52 +4493,52 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "0d5b448cbd92b5612cc9bde7": {
-    "id": "0d5b448cbd92b5612cc9bde7",
-    "title": "Dos Rosa",
-    "link": "https://agendadopedro.pt/concertos/dos-rosa-lisboa-17945/",
+  "ffc2930e35cda86fb7ae91a0": {
+    "id": "ffc2930e35cda86fb7ae91a0",
+    "title": "Benjamin Clementine",
+    "link": "https://agendadopedro.pt/concertos/benjamin-clementine-lisboa-17952/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "5f5e56e911f90fb7983e3f8d": {
-    "id": "5f5e56e911f90fb7983e3f8d",
-    "title": "Elisa & João Só & Tiago Nogueira",
-    "link": "https://agendadopedro.pt/concertos/elisa-joao-so-tiago-nogueira-lisboa-17877/",
+  "d8a0acf9c73a637c20b10554": {
+    "id": "d8a0acf9c73a637c20b10554",
+    "title": "Die Antwoord",
+    "link": "https://agendadopedro.pt/concertos/die-antwoord-lisboa-17979/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "cbe63f969d7e7d58cd70f645": {
-    "id": "cbe63f969d7e7d58cd70f645",
-    "title": "Ena Pá 2000",
-    "link": "https://agendadopedro.pt/concertos/ena-pa-2000-lisboa-17930/",
+  "fa3b98763a71d222ca655949": {
+    "id": "fa3b98763a71d222ca655949",
+    "title": "Hermanos Gutiérrez",
+    "link": "https://agendadopedro.pt/concertos/hermanos-gutierrez-lisboa-17978/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "748b796665383946b69e8f2a": {
-    "id": "748b796665383946b69e8f2a",
-    "title": "Jennifer Lopez",
-    "link": "https://agendadopedro.pt/concertos/jennifer-lopez-lisboa-17909/",
+  "34a560c9e60ae800e3ae32ef": {
+    "id": "34a560c9e60ae800e3ae32ef",
+    "title": "Paulo Gonzo",
+    "link": "https://agendadopedro.pt/concertos/paulo-gonzo-lisboa-17965/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "029b4a025ac91e023180e518": {
-    "id": "029b4a025ac91e023180e518",
-    "title": "Valter Lobo",
-    "link": "https://agendadopedro.pt/concertos/valter-lobo-lisboa-17880/",
+  "037a89d26926aeb5f75dc4a2": {
+    "id": "037a89d26926aeb5f75dc4a2",
+    "title": "Suzi Quatro",
+    "link": "https://agendadopedro.pt/concertos/suzi-quatro-lisboa-17991/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "904f653eaa65a65f205efd6e": {
-    "id": "904f653eaa65a65f205efd6e",
-    "title": "Sobem para 24 os concertos de Benjamin Clementine em Portugal em 2027: saiba onde pode vê-lo",
-    "link": "https://expresso.pt/blitz/agenda/2026-12-14-sobem-para-24-os-concertos-de-benjamin-clementine-em-portugal-em-2027-saiba-onde-pode-ve-lo-599d6a2d/",
+  "726f21e0a2d059b8e9c87bc4": {
+    "id": "726f21e0a2d059b8e9c87bc4",
+    "title": "Paulo Gonzo celebra 50 anos de carreira com concerto na Meo Arena: “Quero convidar todos os artistas com quem me cruzei nestes anos”",
+    "link": "https://expresso.pt/blitz/agenda/2026-12-15-paulo-gonzo-celebra-50-anos-de-carreira-com-concerto-na-meo-arena-quero-convidar-todos-os-artistas-com-quem-me-cruzei-nestes-anos-f2964009/",
     "source": "BLITZ Agenda",
     "kind": "Agenda nacional"
   },
-  "9c71e81eb851ac22ddfdc3fd": {
-    "id": "9c71e81eb851ac22ddfdc3fd",
+  "c4f8907afaeb9312e6b8fe5b": {
+    "id": "c4f8907afaeb9312e6b8fe5b",
     "title": "Todos os concertos marcados para 2026 e 2027 em Portugal",
-    "link": "https://expresso.pt/blitz/agenda/2026-12-14-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea/",
+    "link": "https://expresso.pt/blitz/agenda/2026-12-15-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea/",
     "source": "BLITZ Agenda",
     "kind": "Agenda nacional"
   },
