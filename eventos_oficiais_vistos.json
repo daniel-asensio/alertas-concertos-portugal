@@ -209,6 +209,13 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
+  "04ae6a476d0b3c2f45d1d8d2": {
+    "id": "04ae6a476d0b3c2f45d1d8d2",
+    "title": "Concerto Pelo Conservatorio De Musica De Barcelos 20270117",
+    "link": "https://casadamusica.com/event/concerto-pelo-conservatorio-de-musica-de-barcelos-20270117/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
   "bc123ad946efcbda71d7ebd5": {
     "id": "bc123ad946efcbda71d7ebd5",
     "title": "Diego El Cigala 2",
@@ -909,13 +916,6 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
-  "ef7ccaf00e71e2e64dfaac2a": {
-    "id": "ef7ccaf00e71e2e64dfaac2a",
-    "title": "Premio Suggia 2",
-    "link": "https://casadamusica.com/event/premio-suggia-2/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "8903830a5c7856902278c023": {
     "id": "8903830a5c7856902278c023",
     "title": "PORTÁTIL com Bumba na Fofinha",
@@ -1196,17 +1196,17 @@
     "source": "Teatro Nacional São João",
     "kind": "Teatro, dança e ópera — Porto"
   },
-  "a5cb846f0ff648378705fe89": {
-    "id": "a5cb846f0ff648378705fe89",
-    "title": "Auto da Barca do Inferno",
-    "link": "https://www.tnsj.pt/pt/espetaculos/7336/auto-da-barca-do-inferno-entra-entra-no-batel-que-ao-inferno-has-de-ir/",
-    "source": "Teatro Nacional São João",
-    "kind": "Teatro, dança e ópera — Porto"
-  },
   "6e245ddcfb8ebe9f3ef34ffe": {
     "id": "6e245ddcfb8ebe9f3ef34ffe",
     "title": "Montanha e Utopia",
     "link": "https://www.tnsj.pt/pt/espetaculos/7285/montanha-e-utopia/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "d21d5cf744bef889faffbd5a": {
+    "id": "d21d5cf744bef889faffbd5a",
+    "title": "Visitações: O Mundo às Avessas",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7277/visitacoes-o-mundo-as-avessas-titulo-provisorio/",
     "source": "Teatro Nacional São João",
     "kind": "Teatro, dança e ópera — Porto"
   },
@@ -1221,6 +1221,69 @@
     "id": "e1d59239edb138c54b191c27",
     "title": "Chão de Meninos",
     "link": "https://www.tnsj.pt/pt/espetaculos/7286/chao-de-meninos/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "79875c5e2a3975f85b345b5a": {
+    "id": "79875c5e2a3975f85b345b5a",
+    "title": "Estúdio TNSJ",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7343/estudio-tnsj/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "a5cb846f0ff648378705fe89": {
+    "id": "a5cb846f0ff648378705fe89",
+    "title": "Auto da Barca do Inferno",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7336/auto-da-barca-do-inferno-entra-entra-no-batel-que-ao-inferno-has-de-ir/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "3001408fa79df526a1f48512": {
+    "id": "3001408fa79df526a1f48512",
+    "title": "Maiúscula",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7325/maiuscula/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "0a47ea8fc770926123e76fb0": {
+    "id": "0a47ea8fc770926123e76fb0",
+    "title": "O Despertar da Primavera",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7338/o-despertar-da-primavera/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "ccc2ef2f769fc42d9ded08a7": {
+    "id": "ccc2ef2f769fc42d9ded08a7",
+    "title": "O Despertar da Primavera",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7339/o-despertar-da-primavera/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "47261f905a1c25114cc79986": {
+    "id": "47261f905a1c25114cc79986",
+    "title": "O Despertar da Primavera",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7340/o-despertar-da-primavera/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "d15d95707f0573b5022dcfae": {
+    "id": "d15d95707f0573b5022dcfae",
+    "title": "Memórias do Cárcere",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7342/memorias-do-carcere/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "93068908d2e4f7c87d4877dc": {
+    "id": "93068908d2e4f7c87d4877dc",
+    "title": "Auto da Barca do Inferno",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7337/auto-da-barca-do-inferno-entra-entra-no-batel-que-ao-inferno-has-de-ir/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "1eb076478879ebd9370a0b68": {
+    "id": "1eb076478879ebd9370a0b68",
+    "title": "O Despertar da Primavera",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7341/o-despertar-da-primavera/",
     "source": "Teatro Nacional São João",
     "kind": "Teatro, dança e ópera — Porto"
   },
@@ -2169,6 +2232,13 @@
     "source": "Everything Is New",
     "kind": "Promotora"
   },
+  "fb6fa57e4561f296d1c0d0b3": {
+    "id": "fb6fa57e4561f296d1c0d0b3",
+    "title": "Noite de Fado",
+    "link": "https://everythingisnew.pt/raquel-tavares-2027/",
+    "source": "Everything Is New",
+    "kind": "Promotora"
+  },
   "db5f938f7af0c06886ae8128": {
     "id": "db5f938f7af0c06886ae8128",
     "title": "Pink Floyd tribute by the Harry Waters Band",
@@ -2383,13 +2453,6 @@
     "id": "3f06b6b041b47899b476a777",
     "title": "Die Antwoord 30 junho — Sagres Campo Pequeno",
     "link": "https://houseoffun.pt/concertos/die-antwoord-lisboa-2027/",
-    "source": "House of Fun",
-    "kind": "Promotora"
-  },
-  "ce8a25e3fd6ef565a89f143f": {
-    "id": "ce8a25e3fd6ef565a89f143f",
-    "title": "à venda 17 dez, 10:00",
-    "link": "https://houseoffun.pt/concertos/die-antwoord-lisboa-2027/lembrete.ics/",
     "source": "House of Fun",
     "kind": "Promotora"
   },
@@ -4528,10 +4591,10 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "7d784ac5587d4e0fd33ab8c5": {
-    "id": "7d784ac5587d4e0fd33ab8c5",
+  "e9531409e1e58f1d658ec942": {
+    "id": "e9531409e1e58f1d658ec942",
     "title": "Todos os concertos marcados para 2026 e 2027 em Portugal",
-    "link": "https://expresso.pt/blitz/agenda/2026-12-16-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea/",
+    "link": "https://expresso.pt/blitz/agenda/2026-12-17-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea/",
     "source": "BLITZ Agenda",
     "kind": "Agenda nacional"
   },
