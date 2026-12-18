@@ -916,13 +916,6 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
-  "8903830a5c7856902278c023": {
-    "id": "8903830a5c7856902278c023",
-    "title": "PORTÁTIL com Bumba na Fofinha",
-    "link": "https://www.superbockarena.pt/evento/portatil-com-bumba-na-fofinha/",
-    "source": "Super Bock Arena",
-    "kind": "Porto"
-  },
   "095b7f015debd984d9dfc624": {
     "id": "095b7f015debd984d9dfc624",
     "title": "Natal ao Vivo",
@@ -1203,17 +1196,17 @@
     "source": "Teatro Nacional São João",
     "kind": "Teatro, dança e ópera — Porto"
   },
-  "198110e6c53ad4d84fb68e0c": {
-    "id": "198110e6c53ad4d84fb68e0c",
-    "title": "Schubertíada",
-    "link": "https://www.tnsj.pt/pt/espetaculos/7271/shubertiada/",
-    "source": "Teatro Nacional São João",
-    "kind": "Teatro, dança e ópera — Porto"
-  },
   "d21d5cf744bef889faffbd5a": {
     "id": "d21d5cf744bef889faffbd5a",
     "title": "Visitações: O Mundo às Avessas",
     "link": "https://www.tnsj.pt/pt/espetaculos/7277/visitacoes-o-mundo-as-avessas-titulo-provisorio/",
+    "source": "Teatro Nacional São João",
+    "kind": "Teatro, dança e ópera — Porto"
+  },
+  "2fd6f3077c72552788c0984d": {
+    "id": "2fd6f3077c72552788c0984d",
+    "title": "O silêncio pertence-nos",
+    "link": "https://www.tnsj.pt/pt/espetaculos/7316/o-silencio-pertence-nos/",
     "source": "Teatro Nacional São João",
     "kind": "Teatro, dança e ópera — Porto"
   },
