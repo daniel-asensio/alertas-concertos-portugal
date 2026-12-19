@@ -2806,13 +2806,6 @@
     "source": "Coliseu dos Recreios",
     "kind": "Grande sala"
   },
-  "7a918a7bc7671c0af7ccad24": {
-    "id": "7a918a7bc7671c0af7ccad24",
-    "title": "Rodrigo Leao Alma Mater Misty Fest",
-    "link": "https://coliseulisboa.com/eventos/rodrigo-leao-alma-mater-misty-fest/",
-    "source": "Coliseu dos Recreios",
-    "kind": "Grande sala"
-  },
   "cf9fa22aebbe9e3ed648837d": {
     "id": "cf9fa22aebbe9e3ed648837d",
     "title": "Grande Concerto De Ano Novo Johann Strauss",
@@ -2901,6 +2894,13 @@
     "id": "d995a38136f27096b880d750",
     "title": "Gala Tchaikovsky Tchaikovsky National Ballet",
     "link": "https://coliseulisboa.com/eventos/gala-tchaikovsky-tchaikovsky-national-ballet/",
+    "source": "Coliseu dos Recreios",
+    "kind": "Grande sala"
+  },
+  "279e38d8ed3957969d3976c4": {
+    "id": "279e38d8ed3957969d3976c4",
+    "title": "Profjam No Coliseu",
+    "link": "https://coliseulisboa.com/eventos/profjam-no-coliseu/",
     "source": "Coliseu dos Recreios",
     "kind": "Grande sala"
   },
