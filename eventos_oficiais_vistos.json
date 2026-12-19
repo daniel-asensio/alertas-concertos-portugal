@@ -2990,7 +2990,7 @@
   },
   "ab25e07a54bf7be5d456a83b": {
     "id": "ab25e07a54bf7be5d456a83b",
-    "title": "Carmina Burana 2026",
+    "title": "Com orquestra 25 Fev 2027 20:00 Carmina Burana",
     "link": "https://www.cnb.pt/program/carmina-burana-2026/",
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
@@ -3013,6 +3013,13 @@
     "id": "bc6e45d6a31b6695100bd95e",
     "title": "Atelier 21 Fev 2027 15:00 Na roda a rodar, põe os pés no ar!",
     "link": "https://www.cnb.pt/program/atelier-carmina-burana/",
+    "source": "Companhia Nacional de Bailado",
+    "kind": "Ballet e dança — grandes espetáculos"
+  },
+  "993fa46ec8d63b91a8b783e4": {
+    "id": "993fa46ec8d63b91a8b783e4",
+    "title": "Ensaio Geral Solidário 24 Fev 2027 20:00 Carmina Burana",
+    "link": "https://www.cnb.pt/program/egs-carmina-burana/",
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
@@ -3170,41 +3177,6 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "1864d86e7026d5699e290a11": {
-    "id": "1864d86e7026d5699e290a11",
-    "title": "Primeira Infância - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-19/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "e40487869de331b836fe53f5": {
-    "id": "e40487869de331b836fe53f5",
-    "title": "Pré-escolar - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-19/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "7a44eba3cf554863813aeef7": {
-    "id": "7a44eba3cf554863813aeef7",
-    "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-19/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "246d41ed2b53932878648b41": {
-    "id": "246d41ed2b53932878648b41",
-    "title": "Aprender a brincar para a brincar aprender- Projeto Lúdico MAC/CCB",
-    "link": "https://www.ccb.pt/evento/aprender-a-brincar-para-a-brincar-aprender-projeto-ludico-mac-ccb/2026-12-19/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "086dcfbe16475a40cadb759f": {
-    "id": "086dcfbe16475a40cadb759f",
-    "title": "Primeiro Ciclo",
-    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-19/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
   "835c181eaa3b875e753419fa": {
     "id": "835c181eaa3b875e753419fa",
     "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
@@ -3247,10 +3219,45 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "81ea243e06fa05ece6974c71": {
-    "id": "81ea243e06fa05ece6974c71",
+  "addfa8671caaa74c5c1ccf61": {
+    "id": "addfa8671caaa74c5c1ccf61",
+    "title": "Primeira Infância - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-20/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "8619a49b1c20221bc2a1684b": {
+    "id": "8619a49b1c20221bc2a1684b",
+    "title": "Pré-escolar - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-20/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "6442b42e6773b4fbae49a0cb": {
+    "id": "6442b42e6773b4fbae49a0cb",
+    "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-20/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "bd321c5c9a80fbe5233c5344": {
+    "id": "bd321c5c9a80fbe5233c5344",
+    "title": "Aprender a brincar para a brincar aprender- Projeto Lúdico MAC/CCB",
+    "link": "https://www.ccb.pt/evento/aprender-a-brincar-para-a-brincar-aprender-projeto-ludico-mac-ccb/2026-12-20/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "9d7db80c80c4feae56b382e9": {
+    "id": "9d7db80c80c4feae56b382e9",
+    "title": "Primeiro Ciclo",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-20/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "b4ce42b216f1e3a7b71bb129": {
+    "id": "b4ce42b216f1e3a7b71bb129",
     "title": "Segundo Ciclo - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-19/",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-20/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
