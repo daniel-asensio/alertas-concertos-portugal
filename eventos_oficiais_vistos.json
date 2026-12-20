@@ -2925,24 +2925,10 @@
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
-  "4637cac639c7c56db0f342cf": {
-    "id": "4637cac639c7c56db0f342cf",
-    "title": "Gratuito Conversa pré-espetáculo 27 Fev 2027 17:00 Vamos Falar de Dança",
-    "link": "https://www.cnb.pt/program/vamos-falar-de-danca-2627/",
-    "source": "Companhia Nacional de Bailado",
-    "kind": "Ballet e dança — grandes espetáculos"
-  },
-  "ab049ce8f14998d8f1218ddf": {
-    "id": "ab049ce8f14998d8f1218ddf",
-    "title": "Gratuito Conversa pós-espetáculo 20 Dez 2026 18:30 No Final, Falamos",
-    "link": "https://www.cnb.pt/program/no-final-falamos-2627/",
-    "source": "Companhia Nacional de Bailado",
-    "kind": "Ballet e dança — grandes espetáculos"
-  },
-  "ab25e07a54bf7be5d456a83b": {
-    "id": "ab25e07a54bf7be5d456a83b",
-    "title": "Com orquestra 26 Fev 2027 20:00 Carmina Burana",
-    "link": "https://www.cnb.pt/program/carmina-burana-2026/",
+  "8801cbeb349f4213457964ad": {
+    "id": "8801cbeb349f4213457964ad",
+    "title": "30 Jan 2027 21:30 Only Duos",
+    "link": "https://www.cnb.pt/program/only-duos-26-27/",
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
@@ -2953,10 +2939,24 @@
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
-  "8801cbeb349f4213457964ad": {
-    "id": "8801cbeb349f4213457964ad",
-    "title": "30 Jan 2027 21:30 Only Duos",
-    "link": "https://www.cnb.pt/program/only-duos-26-27/",
+  "ab25e07a54bf7be5d456a83b": {
+    "id": "ab25e07a54bf7be5d456a83b",
+    "title": "Com orquestra 26 Fev 2027 20:00 Carmina Burana",
+    "link": "https://www.cnb.pt/program/carmina-burana-2026/",
+    "source": "Companhia Nacional de Bailado",
+    "kind": "Ballet e dança — grandes espetáculos"
+  },
+  "880d88e220421cfc33429ecb": {
+    "id": "880d88e220421cfc33429ecb",
+    "title": "A Extraordinaria Companhia",
+    "link": "https://www.cnb.pt/program/a-extraordinaria-companhia/",
+    "source": "Companhia Nacional de Bailado",
+    "kind": "Ballet e dança — grandes espetáculos"
+  },
+  "ab049ce8f14998d8f1218ddf": {
+    "id": "ab049ce8f14998d8f1218ddf",
+    "title": "Gratuito Conversa pós-espetáculo 20 Dez 2026 18:30 No Final, Falamos",
+    "link": "https://www.cnb.pt/program/no-final-falamos-2627/",
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
@@ -2971,6 +2971,13 @@
     "id": "993fa46ec8d63b91a8b783e4",
     "title": "Ensaio Geral Solidário 24 Fev 2027 20:00 Carmina Burana",
     "link": "https://www.cnb.pt/program/egs-carmina-burana/",
+    "source": "Companhia Nacional de Bailado",
+    "kind": "Ballet e dança — grandes espetáculos"
+  },
+  "4637cac639c7c56db0f342cf": {
+    "id": "4637cac639c7c56db0f342cf",
+    "title": "Gratuito Conversa pré-espetáculo 27 Fev 2027 17:00 Vamos Falar de Dança",
+    "link": "https://www.cnb.pt/program/vamos-falar-de-danca-2627/",
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
@@ -3128,87 +3135,73 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "addfa8671caaa74c5c1ccf61": {
-    "id": "addfa8671caaa74c5c1ccf61",
+  "dd00a44b7c17d48560768db3": {
+    "id": "dd00a44b7c17d48560768db3",
     "title": "Primeira Infância - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-20/",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-22/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "8619a49b1c20221bc2a1684b": {
-    "id": "8619a49b1c20221bc2a1684b",
+  "5243dd6a74308cd004d4b004": {
+    "id": "5243dd6a74308cd004d4b004",
     "title": "Pré-escolar - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-20/",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-22/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "6442b42e6773b4fbae49a0cb": {
-    "id": "6442b42e6773b4fbae49a0cb",
+  "778d7c19d2c173709b209475": {
+    "id": "778d7c19d2c173709b209475",
     "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-20/",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-22/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "bd321c5c9a80fbe5233c5344": {
-    "id": "bd321c5c9a80fbe5233c5344",
-    "title": "Aprender a brincar para a brincar aprender- Projeto Lúdico MAC/CCB",
-    "link": "https://www.ccb.pt/evento/aprender-a-brincar-para-a-brincar-aprender-projeto-ludico-mac-ccb/2026-12-20/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "9d7db80c80c4feae56b382e9": {
-    "id": "9d7db80c80c4feae56b382e9",
-    "title": "Primeiro Ciclo",
-    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-20/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "6099384678309eb48e3b423a": {
-    "id": "6099384678309eb48e3b423a",
-    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
-    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-20/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "45b396f705d9fc190de2a470": {
-    "id": "45b396f705d9fc190de2a470",
+  "64b4f01993489b148947087d": {
+    "id": "64b4f01993489b148947087d",
     "title": "Marisol - Quando tudo está apenas a começar",
-    "link": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-20/",
+    "link": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-22/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "01ce57d4e084d65be56603e2": {
-    "id": "01ce57d4e084d65be56603e2",
+  "8cb93ad483dc4f1afa357382": {
+    "id": "8cb93ad483dc4f1afa357382",
+    "title": "Primeiro Ciclo",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-22/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "3da9641fe74d3a618c7a8072": {
+    "id": "3da9641fe74d3a618c7a8072",
+    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
+    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-22/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "8b4a824bd477de2b55ec81c5": {
+    "id": "8b4a824bd477de2b55ec81c5",
     "title": "Neïl Beloufa - Algospeak",
-    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-20/",
+    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-22/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "cd2f335cf464530d71a3951a": {
-    "id": "cd2f335cf464530d71a3951a",
+  "fdeb5d979b6c4f010f5fd709": {
+    "id": "fdeb5d979b6c4f010f5fd709",
     "title": "Francisca Carvalho - Kouroi al cora",
-    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-20/",
+    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-22/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "560ff5011112830e95bcd1c9": {
-    "id": "560ff5011112830e95bcd1c9",
+  "54438d596ad82e072ab0d047": {
+    "id": "54438d596ad82e072ab0d047",
     "title": "Ângela Ferreira",
-    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-20/",
+    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-22/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "70862ab70923b54a7adb7af7": {
-    "id": "70862ab70923b54a7adb7af7",
+  "13c171d5c34accbfe807d22e": {
+    "id": "13c171d5c34accbfe807d22e",
     "title": "PARAÍSO, HOJE.",
-    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-20/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "b4ce42b216f1e3a7b71bb129": {
-    "id": "b4ce42b216f1e3a7b71bb129",
-    "title": "Segundo Ciclo - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-20/",
+    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-22/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -3216,6 +3209,20 @@
     "id": "dad52fd41cadfe8fb03daa66",
     "title": "Festas de aniversário para crianças no Museu CCB, Lisboa",
     "link": "https://www.ccb.pt/evento/festas-de-aniversario-no-museu-mac-ccb/2026-12-22/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "e82e3adfa2b126497132669d": {
+    "id": "e82e3adfa2b126497132669d",
+    "title": "Segundo Ciclo - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-22/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "f9b98e9add743c75fea7cdf9": {
+    "id": "f9b98e9add743c75fea7cdf9",
+    "title": "Aprender a brincar para a brincar aprender- Projeto Lúdico MAC/CCB",
+    "link": "https://www.ccb.pt/evento/aprender-a-brincar-para-a-brincar-aprender-projeto-ludico-mac-ccb/2026-12-26/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
