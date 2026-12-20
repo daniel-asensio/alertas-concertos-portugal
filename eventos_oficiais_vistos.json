@@ -2927,7 +2927,7 @@
   },
   "4637cac639c7c56db0f342cf": {
     "id": "4637cac639c7c56db0f342cf",
-    "title": "Gratuito Conversa pré-espetáculo 19 Dez 2026 17:00 Vamos Falar de Dança",
+    "title": "Gratuito Conversa pré-espetáculo 27 Fev 2027 17:00 Vamos Falar de Dança",
     "link": "https://www.cnb.pt/program/vamos-falar-de-danca-2627/",
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
@@ -2941,7 +2941,7 @@
   },
   "ab25e07a54bf7be5d456a83b": {
     "id": "ab25e07a54bf7be5d456a83b",
-    "title": "Com orquestra 25 Fev 2027 20:00 Carmina Burana",
+    "title": "Com orquestra 26 Fev 2027 20:00 Carmina Burana",
     "link": "https://www.cnb.pt/program/carmina-burana-2026/",
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
@@ -3877,6 +3877,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "357b50f932fc48ee45b7d40a": {
+    "id": "357b50f932fc48ee45b7d40a",
+    "title": "Omar Souleyman",
+    "link": "https://agendadopedro.pt/concertos/omar-souleyman-porto-18139/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "2fcf6c8b1ea67e3d27bce9cc": {
     "id": "2fcf6c8b1ea67e3d27bce9cc",
     "title": "Frankie Chavez",
@@ -4063,6 +4070,13 @@
     "id": "5a5febc4facf8f6630d52e57",
     "title": "Simple Minds ᛫ Level 42",
     "link": "https://agendadopedro.pt/concertos/simple-minds-porto-16107/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "d163435963b99439150fbe04": {
+    "id": "d163435963b99439150fbe04",
+    "title": "Dawuna",
+    "link": "https://agendadopedro.pt/concertos/dawuna-porto-18140/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
