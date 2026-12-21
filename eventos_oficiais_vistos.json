@@ -55,6 +55,13 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
+  "d8236b81beb7a98ad3f77391": {
+    "id": "d8236b81beb7a98ad3f77391",
+    "title": "Dancas Tradicionais Mocambicanas",
+    "link": "https://casadamusica.com/event/dancas-tradicionais-mocambicanas/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
   "5135092a5c19fe1d6b0e52e8": {
     "id": "5135092a5c19fe1d6b0e52e8",
     "title": "A 5 A De Beethoven E As Paisagens De Glass 20270108",
@@ -1252,10 +1259,10 @@
     "source": "Teatro Nacional São João",
     "kind": "Teatro, dança e ópera — Porto"
   },
-  "469e3d88aea41a54f3f66911": {
-    "id": "469e3d88aea41a54f3f66911",
-    "title": "Quintas de Leitura Nas tuas mãos começa o precipício",
-    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/quintas-de-leitura-nas-tuas-m-os-come-a-o-precip-cio/",
+  "6ec05b586636739f1b78d294": {
+    "id": "6ec05b586636739f1b78d294",
+    "title": "Mathilde Monnier & Lucie Antunes Silence",
+    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/mathilde-monnier-e-lucie-antunes-silence-466/",
     "source": "Teatro Municipal do Porto",
     "kind": "Teatro e dança — Porto"
   },
@@ -1270,6 +1277,13 @@
     "id": "915590197ab4c542428eae00",
     "title": "mala voadora Polo Norte",
     "link": "https://www.teatromunicipaldoporto.pt/pt/programa/mala-voadora-polo-norte-237/",
+    "source": "Teatro Municipal do Porto",
+    "kind": "Teatro e dança — Porto"
+  },
+  "0e5db7c00d971ef0e3d3309b": {
+    "id": "0e5db7c00d971ef0e3d3309b",
+    "title": "Understage Gabriel Ferrandini / Romance",
+    "link": "https://www.teatromunicipaldoporto.pt/pt/programa/gabriel-ferrandini-romance/",
     "source": "Teatro Municipal do Porto",
     "kind": "Teatro e dança — Porto"
   },
@@ -2505,13 +2519,6 @@
     "source": "Música no Coração",
     "kind": "Promotora"
   },
-  "ad8e6a2737587bc1c53d447b": {
-    "id": "ad8e6a2737587bc1c53d447b",
-    "title": "Xmas In The Night The Greatest Hits World Tour",
-    "link": "https://arena.meo.pt/agenda/xmas-in-the-night-the-greatest-hits-world-tour_pt/15535/",
-    "source": "MEO Arena",
-    "kind": "Grande sala"
-  },
   "c826447e1b42186739319c6f": {
     "id": "c826447e1b42186739319c6f",
     "title": "Exponoivos Lisboa",
@@ -2855,13 +2862,6 @@
     "source": "Teatro Nacional de São Carlos",
     "kind": "Ópera — grandes espetáculos"
   },
-  "4188e61bb254a44abd1cb73f": {
-    "id": "4188e61bb254a44abd1cb73f",
-    "title": "Centro Cultural de Belém 20 Dez 2026 17:00 Concerto de Natal - Missa em si menor de Bach",
-    "link": "https://www.saocarlos.pt/program/concerto-de-natal-missa-em-si-menor-de-bach/",
-    "source": "Teatro Nacional de São Carlos",
-    "kind": "Ópera — grandes espetáculos"
-  },
   "0f0c75aa2f7136531b9fd337": {
     "id": "0f0c75aa2f7136531b9fd337",
     "title": "Teatro Aberto 17 Jan 2027 16:00 Por todos nós",
@@ -2885,7 +2885,7 @@
   },
   "5d9d8e41984d5c1f60583086": {
     "id": "5d9d8e41984d5c1f60583086",
-    "title": "Teatro Municipal Joaquim Benite 14 Fev 2027 16:00 Fidelio",
+    "title": "Casa da Música 26 Fev 2027 21:00 Fidelio",
     "link": "https://www.saocarlos.pt/program/fidelio/",
     "source": "Teatro Nacional de São Carlos",
     "kind": "Ópera — grandes espetáculos"
@@ -2894,6 +2894,13 @@
     "id": "5b4b83138f7d0b7a8682b6b2",
     "title": "Centro Cultural de Belém 21 Fev 2027 17:00 Sinfonia n.º 6 «Trágica» de Mahler",
     "link": "https://www.saocarlos.pt/program/sinfonia-no-6-tragica-de-mahler/",
+    "source": "Teatro Nacional de São Carlos",
+    "kind": "Ópera — grandes espetáculos"
+  },
+  "1f3a41fbfa80dadc541a548c": {
+    "id": "1f3a41fbfa80dadc541a548c",
+    "title": "Teatro Camões 27 Fev 2027 18:30 Carmina Burana",
+    "link": "https://www.saocarlos.pt/program/carmina-burana_2027/",
     "source": "Teatro Nacional de São Carlos",
     "kind": "Ópera — grandes espetáculos"
   },
