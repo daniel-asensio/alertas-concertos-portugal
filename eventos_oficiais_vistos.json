@@ -1,25 +1,4 @@
 {
-  "e8dc2f7dbd56beb214e41991": {
-    "id": "e8dc2f7dbd56beb214e41991",
-    "title": "Som De Ca E De La",
-    "link": "https://casadamusica.com/event/som-de-ca-e-de-la/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "0fe303239aee915e8b2f14c5": {
-    "id": "0fe303239aee915e8b2f14c5",
-    "title": "Coro Infantil Casa Da Musica 3",
-    "link": "https://casadamusica.com/event/coro-infantil-casa-da-musica-3/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "898c8f73c82db88466183cf9": {
-    "id": "898c8f73c82db88466183cf9",
-    "title": "Tempo De Natal 20251220",
-    "link": "https://casadamusica.com/event/tempo-de-natal-20251220/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "13590f8dcbbafd63c60d775c": {
     "id": "13590f8dcbbafd63c60d775c",
     "title": "Tempo De Natal 20261222",
@@ -899,6 +878,13 @@
     "id": "97a726b8dffdfcdfae652017",
     "title": "Chaplin Tempos Modernos 20270619",
     "link": "https://casadamusica.com/event/chaplin-tempos-modernos-20270619/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
+  "ef7ccaf00e71e2e64dfaac2a": {
+    "id": "ef7ccaf00e71e2e64dfaac2a",
+    "title": "Premio Suggia 2",
+    "link": "https://casadamusica.com/event/premio-suggia-2/",
     "source": "Casa da Música",
     "kind": "Porto"
   },
@@ -1935,13 +1921,6 @@
     "id": "cb516374e36edd2d213ff54d",
     "title": "Imprensa - Everything Is New",
     "link": "https://everythingisnew.pt/imprensa/",
-    "source": "Everything Is New",
-    "kind": "Promotora"
-  },
-  "73159e680dd3cadff0468a62": {
-    "id": "73159e680dd3cadff0468a62",
-    "title": "NATAL AO VIVO",
-    "link": "https://everythingisnew.pt/natal-ao-vivo-2026-porto/",
     "source": "Everything Is New",
     "kind": "Promotora"
   },
@@ -3422,13 +3401,6 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "b35182a87740a1690be3d411": {
-    "id": "b35182a87740a1690be3d411",
-    "title": "Marquise ᛫ Reforma Agrária",
-    "link": "https://agendadopedro.pt/concertos/marquise-porto-17551/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
   "febb2d585984b5a11625b6d2": {
     "id": "febb2d585984b5a11625b6d2",
     "title": "Manel Cruz",
@@ -4486,20 +4458,6 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "ab8e6f0e83da14193a1ef315": {
-    "id": "ab8e6f0e83da14193a1ef315",
-    "title": "Macy Gray",
-    "link": "https://agendadopedro.pt/concertos/macy-gray-lisboa-15477/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "4f6757d23bb4a9394f5ea820": {
-    "id": "4f6757d23bb4a9394f5ea820",
-    "title": "Pz Lisboa 16997",
-    "link": "https://agendadopedro.pt/concertos/pz-lisboa-16997/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
   "ecb9efd7bdf351171cd3db28": {
     "id": "ecb9efd7bdf351171cd3db28",
     "title": "Bezegol & Rude Bwoy Banda ᛫ Mundo Segundo & Sam the Kid ᛫ Regula ᛫ ...",
@@ -4528,10 +4486,24 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "247bc153bf08489bd290c4ac": {
-    "id": "247bc153bf08489bd290c4ac",
-    "title": "Dropkick Murphys",
-    "link": "https://agendadopedro.pt/concertos/dropkick-murphys-lisboa-18103/",
+  "6e6161459f36ffba733ddcf1": {
+    "id": "6e6161459f36ffba733ddcf1",
+    "title": "Calema",
+    "link": "https://agendadopedro.pt/concertos/calema-albufeira-17546/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "5e93da9139a7bfc31c30bf20": {
+    "id": "5e93da9139a7bfc31c30bf20",
+    "title": "Carolina Deslandes",
+    "link": "https://agendadopedro.pt/concertos/carolina-deslandes-albufeira-17545/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "e8afeae8acfe02a27862c574": {
+    "id": "e8afeae8acfe02a27862c574",
+    "title": "Karetus ᛫ Némanus",
+    "link": "https://agendadopedro.pt/concertos/karetus-figueira-da-foz-17498/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
@@ -4539,6 +4511,34 @@
     "id": "df333a9a5b54b8b5e7e08b47",
     "title": "Mizzy Miles",
     "link": "https://agendadopedro.pt/concertos/mizzy-miles-lisboa-18134/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "da27064589577fb2dadc2886": {
+    "id": "da27064589577fb2dadc2886",
+    "title": "Pedro Abrunhosa",
+    "link": "https://agendadopedro.pt/concertos/pedro-abrunhosa-quarteira-17162/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "b03d7d37410e875666689941": {
+    "id": "b03d7d37410e875666689941",
+    "title": "Plutonio",
+    "link": "https://agendadopedro.pt/concertos/plutonio-aveiro-17717/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "5807d866c1d5286cfc4e9618": {
+    "id": "5807d866c1d5286cfc4e9618",
+    "title": "Strauss Festival Orchestra",
+    "link": "https://agendadopedro.pt/concertos/strauss-festival-orchestra-lisboa-16111/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "247bc153bf08489bd290c4ac": {
+    "id": "247bc153bf08489bd290c4ac",
+    "title": "Dropkick Murphys",
+    "link": "https://agendadopedro.pt/concertos/dropkick-murphys-lisboa-18103/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
