@@ -1049,6 +1049,13 @@
     "source": "Super Bock Arena",
     "kind": "Porto"
   },
+  "de604ce07e7fce73b97b2817": {
+    "id": "de604ce07e7fce73b97b2817",
+    "title": "Na Saúde e na Doença – Guilherme Geirinhas e Margarida Santos",
+    "link": "https://www.superbockarena.pt/evento/na-saude-e-na-doenca-guilherme-geirinhas-e-margarida-santos-2/",
+    "source": "Super Bock Arena",
+    "kind": "Porto"
+  },
   "4d6d1f15503070575973dd5a": {
     "id": "4d6d1f15503070575973dd5a",
     "title": "Na Saúde e na Doença – Guilherme Geirinhas e Margarida Santos",
@@ -2290,7 +2297,7 @@
   },
   "173f30c97a614a52d248bf6e": {
     "id": "173f30c97a614a52d248bf6e",
-    "title": "Arquivo - PEV Entertainment",
+    "title": "Arquivo",
     "link": "https://peventertainment.pt/arquivo/",
     "source": "PEV Entertainment",
     "kind": "Promotora Porto"
@@ -3149,87 +3156,80 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "1ffcb34b2f3058fefd485366": {
-    "id": "1ffcb34b2f3058fefd485366",
-    "title": "Ferias De Natal Museu Mac Ccb",
-    "link": "https://www.ccb.pt/evento/ferias-de-natal-museu-mac-ccb/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "f74310881c719d49d078d71a": {
-    "id": "f74310881c719d49d078d71a",
+  "93e816d827c93b4d6637112b": {
+    "id": "93e816d827c93b4d6637112b",
     "title": "Primeira Infância - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-23/",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-24/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "0e36ec3671ab8f685bf5933b": {
-    "id": "0e36ec3671ab8f685bf5933b",
+  "330014d7de10bbb44aa49963": {
+    "id": "330014d7de10bbb44aa49963",
     "title": "Pré-escolar - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-23/",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-24/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "8ba257569b6b683f8a0380e2": {
-    "id": "8ba257569b6b683f8a0380e2",
+  "77fcf2bf40b71593f5a12353": {
+    "id": "77fcf2bf40b71593f5a12353",
     "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-23/",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-24/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "ef6529e57e2eae3ffdcde4a8": {
-    "id": "ef6529e57e2eae3ffdcde4a8",
-    "title": "Marisol - Quando tudo está apenas a começar",
-    "link": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-23/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "566e102ad65b6418f361d3f9": {
-    "id": "566e102ad65b6418f361d3f9",
-    "title": "Primeiro Ciclo",
-    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-23/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "3eaff9b7d9739523718e56e4": {
-    "id": "3eaff9b7d9739523718e56e4",
+  "efe14fc43c804fbf64c3cff6": {
+    "id": "efe14fc43c804fbf64c3cff6",
     "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
-    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-23/",
+    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-24/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "30c2a744a50dcbdc710ba2ee": {
-    "id": "30c2a744a50dcbdc710ba2ee",
+  "00ef0db9ddfcece47ed6fb9d": {
+    "id": "00ef0db9ddfcece47ed6fb9d",
+    "title": "Primeiro Ciclo",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-24/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "a98b7a1c06ef2a79ac89d911": {
+    "id": "a98b7a1c06ef2a79ac89d911",
+    "title": "Marisol - Quando tudo está apenas a começar",
+    "link": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-24/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "a791c3e9bb5f751fa553f96e": {
+    "id": "a791c3e9bb5f751fa553f96e",
     "title": "Neïl Beloufa - Algospeak",
-    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-23/",
+    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-24/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "331e09056d0981b815915bec": {
-    "id": "331e09056d0981b815915bec",
+  "fcd5f6a01aed5cbbdfe2dc0c": {
+    "id": "fcd5f6a01aed5cbbdfe2dc0c",
     "title": "Francisca Carvalho - Kouroi al cora",
-    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-23/",
+    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-24/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "696854809a6e0b21b7b9c7c6": {
-    "id": "696854809a6e0b21b7b9c7c6",
+  "6a36a2b70252f77d07eca52b": {
+    "id": "6a36a2b70252f77d07eca52b",
     "title": "Ângela Ferreira",
-    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-23/",
+    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-24/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "f488104af8948b92dd0f7cf6": {
-    "id": "f488104af8948b92dd0f7cf6",
+  "94f6b0ef469a8f4261615843": {
+    "id": "94f6b0ef469a8f4261615843",
     "title": "PARAÍSO, HOJE.",
-    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-23/",
+    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-24/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "3da488e5673baef97b3e7a32": {
-    "id": "3da488e5673baef97b3e7a32",
+  "fca14205921f1bb5e8f1cc85": {
+    "id": "fca14205921f1bb5e8f1cc85",
     "title": "Segundo Ciclo - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-23/",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-24/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
