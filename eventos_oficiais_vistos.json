@@ -2946,10 +2946,10 @@
     "source": "Teatro Nacional de São Carlos",
     "kind": "Ópera — grandes espetáculos"
   },
-  "ca6335c159697d4c74ab783f": {
-    "id": "ca6335c159697d4c74ab783f",
-    "title": "Com orquestra 27 Dez 2026 16:00 A Bela Adormecida",
-    "link": "https://www.cnb.pt/program/a-bela-adormecida-2026/",
+  "880d88e220421cfc33429ecb": {
+    "id": "880d88e220421cfc33429ecb",
+    "title": "A Extraordinaria Companhia",
+    "link": "https://www.cnb.pt/program/a-extraordinaria-companhia/",
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
@@ -2969,22 +2969,15 @@
   },
   "ab25e07a54bf7be5d456a83b": {
     "id": "ab25e07a54bf7be5d456a83b",
-    "title": "Com orquestra 26 Fev 2027 20:00 Carmina Burana",
+    "title": "Com orquestra 03 Mar 2027 20:00 Carmina Burana",
     "link": "https://www.cnb.pt/program/carmina-burana-2026/",
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
-  "880d88e220421cfc33429ecb": {
-    "id": "880d88e220421cfc33429ecb",
-    "title": "A Extraordinaria Companhia",
-    "link": "https://www.cnb.pt/program/a-extraordinaria-companhia/",
-    "source": "Companhia Nacional de Bailado",
-    "kind": "Ballet e dança — grandes espetáculos"
-  },
-  "ab049ce8f14998d8f1218ddf": {
-    "id": "ab049ce8f14998d8f1218ddf",
-    "title": "Gratuito Conversa pós-espetáculo 20 Dez 2026 18:30 No Final, Falamos",
-    "link": "https://www.cnb.pt/program/no-final-falamos-2627/",
+  "ca6335c159697d4c74ab783f": {
+    "id": "ca6335c159697d4c74ab783f",
+    "title": "Com orquestra 27 Dez 2026 16:00 A Bela Adormecida",
+    "link": "https://www.cnb.pt/program/a-bela-adormecida-2026/",
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
@@ -3006,6 +2999,13 @@
     "id": "4637cac639c7c56db0f342cf",
     "title": "Gratuito Conversa pré-espetáculo 27 Fev 2027 17:00 Vamos Falar de Dança",
     "link": "https://www.cnb.pt/program/vamos-falar-de-danca-2627/",
+    "source": "Companhia Nacional de Bailado",
+    "kind": "Ballet e dança — grandes espetáculos"
+  },
+  "ab049ce8f14998d8f1218ddf": {
+    "id": "ab049ce8f14998d8f1218ddf",
+    "title": "Gratuito Conversa pós-espetáculo 28 Fev 2027 18:00 No Final, Falamos",
+    "link": "https://www.cnb.pt/program/no-final-falamos-2627/",
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
