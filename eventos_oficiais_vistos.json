@@ -2498,6 +2498,55 @@
     "source": "House of Fun",
     "kind": "Promotora"
   },
+  "88f9e175594c18f925ba9a62": {
+    "id": "88f9e175594c18f925ba9a62",
+    "title": "SOBRE NÓS",
+    "link": "https://musicanocoracao.com/about/",
+    "source": "Música no Coração",
+    "kind": "Promotora"
+  },
+  "15d0823167cd095f692637cd": {
+    "id": "15d0823167cd095f692637cd",
+    "title": "VER DETALHES",
+    "link": "https://musicanocoracao.com/events/nuno-da-camara-pereira-2027/",
+    "source": "Música no Coração",
+    "kind": "Promotora"
+  },
+  "3dae2eae0eb08a7dadb7d17e": {
+    "id": "3dae2eae0eb08a7dadb7d17e",
+    "title": "VER DETALHES",
+    "link": "https://musicanocoracao.com/events/jardins-do-marquês---28-junho/",
+    "source": "Música no Coração",
+    "kind": "Promotora"
+  },
+  "1a2d774ab8b089c45efa0d09": {
+    "id": "1a2d774ab8b089c45efa0d09",
+    "title": "VER DETALHES",
+    "link": "https://musicanocoracao.com/events/fábia-rebordão-jorge-fernando/",
+    "source": "Música no Coração",
+    "kind": "Promotora"
+  },
+  "3f8025e0f73233efa846f31c": {
+    "id": "3f8025e0f73233efa846f31c",
+    "title": "Termos e Condições",
+    "link": "https://musicanocoracao.com/legal/terms-and-conditions/",
+    "source": "Música no Coração",
+    "kind": "Promotora"
+  },
+  "fe2b5874ebb17b6728bd55df": {
+    "id": "fe2b5874ebb17b6728bd55df",
+    "title": "Política de Privacidade",
+    "link": "https://musicanocoracao.com/legal/privacy-policy/",
+    "source": "Música no Coração",
+    "kind": "Promotora"
+  },
+  "2f2026dfc2bf9d133530adc6": {
+    "id": "2f2026dfc2bf9d133530adc6",
+    "title": "Política de Cookies",
+    "link": "https://musicanocoracao.com/legal/cookie-policy/",
+    "source": "Música no Coração",
+    "kind": "Promotora"
+  },
   "c826447e1b42186739319c6f": {
     "id": "c826447e1b42186739319c6f",
     "title": "Exponoivos Lisboa",
@@ -3100,87 +3149,87 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "ca669acc383d15a03670af9a": {
-    "id": "ca669acc383d15a03670af9a",
+  "a8e252cf090b875412686936": {
+    "id": "a8e252cf090b875412686936",
     "title": "Primeira Infância - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-26/",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-27/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "d85a4b54e2fa3ffe026fa60a": {
-    "id": "d85a4b54e2fa3ffe026fa60a",
+  "f637aff201b7b23f1079cd10": {
+    "id": "f637aff201b7b23f1079cd10",
     "title": "Pré-escolar - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-26/",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-27/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "caf0b2a8faba0f3c7e6b9d0d": {
-    "id": "caf0b2a8faba0f3c7e6b9d0d",
+  "de0e8b44f88db2e38cb5aaab": {
+    "id": "de0e8b44f88db2e38cb5aaab",
     "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-26/",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-27/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "f9b98e9add743c75fea7cdf9": {
-    "id": "f9b98e9add743c75fea7cdf9",
+  "6ba29157d238e03ded1d4bd6": {
+    "id": "6ba29157d238e03ded1d4bd6",
     "title": "Aprender a brincar para a brincar aprender- Projeto Lúdico MAC/CCB",
-    "link": "https://www.ccb.pt/evento/aprender-a-brincar-para-a-brincar-aprender-projeto-ludico-mac-ccb/2026-12-26/",
+    "link": "https://www.ccb.pt/evento/aprender-a-brincar-para-a-brincar-aprender-projeto-ludico-mac-ccb/2026-12-27/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "1d8865d1fb5dfe49f0e0d0b6": {
-    "id": "1d8865d1fb5dfe49f0e0d0b6",
+  "bf6ef947c1a059c49816e8c7": {
+    "id": "bf6ef947c1a059c49816e8c7",
     "title": "Marisol - Quando tudo está apenas a começar",
-    "link": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-26/",
+    "link": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-27/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "ba3afd247336e7e76a05f0f9": {
-    "id": "ba3afd247336e7e76a05f0f9",
+  "82d8394846bf15faa261b611": {
+    "id": "82d8394846bf15faa261b611",
     "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
-    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-26/",
+    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-27/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "4b8f01b421dc78209401039a": {
-    "id": "4b8f01b421dc78209401039a",
+  "03b9e93664b8ca307d1d6d67": {
+    "id": "03b9e93664b8ca307d1d6d67",
     "title": "Neïl Beloufa - Algospeak",
-    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-26/",
+    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-27/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "45a223989879daf3d4c85712": {
-    "id": "45a223989879daf3d4c85712",
+  "dd01c8ddedbe0034d6b9431e": {
+    "id": "dd01c8ddedbe0034d6b9431e",
     "title": "Primeiro Ciclo",
-    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-26/",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-27/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "82b389865ad9f8640f25f073": {
-    "id": "82b389865ad9f8640f25f073",
+  "05a118c120f1ca563e177315": {
+    "id": "05a118c120f1ca563e177315",
     "title": "Francisca Carvalho - Kouroi al cora",
-    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-26/",
+    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-27/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "0d60472694e8a0c701c9ccbd": {
-    "id": "0d60472694e8a0c701c9ccbd",
+  "5e3441b32de08ee2e9b7e7ec": {
+    "id": "5e3441b32de08ee2e9b7e7ec",
     "title": "Ângela Ferreira",
-    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-26/",
+    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-27/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "8fbcee238c44fd6e62a1bf8b": {
-    "id": "8fbcee238c44fd6e62a1bf8b",
+  "0daefecf095a30fececb62fe": {
+    "id": "0daefecf095a30fececb62fe",
     "title": "PARAÍSO, HOJE.",
-    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-26/",
+    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-27/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "fed88eadf99dcfe62ec70ddb": {
-    "id": "fed88eadf99dcfe62ec70ddb",
+  "b760dcd65a6ba82b5ac2b0ec": {
+    "id": "b760dcd65a6ba82b5ac2b0ec",
     "title": "Segundo Ciclo - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-26/",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-27/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
