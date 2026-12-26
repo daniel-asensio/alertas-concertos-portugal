@@ -895,13 +895,6 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
-  "62a2859f9c9e6f641e6cec92": {
-    "id": "62a2859f9c9e6f641e6cec92",
-    "title": "Panda e os Caricas – Mundo da Magia",
-    "link": "https://www.superbockarena.pt/evento/panda-e-os-caricas-mundo-da-magia/",
-    "source": "Super Bock Arena",
-    "kind": "Porto"
-  },
   "0e429a05d53f2a76e4423c31": {
     "id": "0e429a05d53f2a76e4423c31",
     "title": "Panda e os Caricas – Mundo da Magia",
@@ -2505,55 +2498,6 @@
     "source": "House of Fun",
     "kind": "Promotora"
   },
-  "88f9e175594c18f925ba9a62": {
-    "id": "88f9e175594c18f925ba9a62",
-    "title": "SOBRE NÓS",
-    "link": "https://musicanocoracao.com/about/",
-    "source": "Música no Coração",
-    "kind": "Promotora"
-  },
-  "15d0823167cd095f692637cd": {
-    "id": "15d0823167cd095f692637cd",
-    "title": "VER DETALHES",
-    "link": "https://musicanocoracao.com/events/nuno-da-camara-pereira-2027/",
-    "source": "Música no Coração",
-    "kind": "Promotora"
-  },
-  "3dae2eae0eb08a7dadb7d17e": {
-    "id": "3dae2eae0eb08a7dadb7d17e",
-    "title": "VER DETALHES",
-    "link": "https://musicanocoracao.com/events/jardins-do-marquês---28-junho/",
-    "source": "Música no Coração",
-    "kind": "Promotora"
-  },
-  "1a2d774ab8b089c45efa0d09": {
-    "id": "1a2d774ab8b089c45efa0d09",
-    "title": "VER DETALHES",
-    "link": "https://musicanocoracao.com/events/fábia-rebordão-jorge-fernando/",
-    "source": "Música no Coração",
-    "kind": "Promotora"
-  },
-  "3f8025e0f73233efa846f31c": {
-    "id": "3f8025e0f73233efa846f31c",
-    "title": "Termos e Condições",
-    "link": "https://musicanocoracao.com/legal/terms-and-conditions/",
-    "source": "Música no Coração",
-    "kind": "Promotora"
-  },
-  "fe2b5874ebb17b6728bd55df": {
-    "id": "fe2b5874ebb17b6728bd55df",
-    "title": "Política de Privacidade",
-    "link": "https://musicanocoracao.com/legal/privacy-policy/",
-    "source": "Música no Coração",
-    "kind": "Promotora"
-  },
-  "2f2026dfc2bf9d133530adc6": {
-    "id": "2f2026dfc2bf9d133530adc6",
-    "title": "Política de Cookies",
-    "link": "https://musicanocoracao.com/legal/cookie-policy/",
-    "source": "Música no Coração",
-    "kind": "Promotora"
-  },
   "c826447e1b42186739319c6f": {
     "id": "c826447e1b42186739319c6f",
     "title": "Exponoivos Lisboa",
@@ -3730,6 +3674,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "836c696ad5e9a878ed8e1021": {
+    "id": "836c696ad5e9a878ed8e1021",
+    "title": "Bigliardi",
+    "link": "https://agendadopedro.pt/concertos/bigliardi-porto-18234/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "d701e405e049971fed64300f": {
     "id": "d701e405e049971fed64300f",
     "title": "Obscura ᛫ Pestilence ᛫ Cryptic Shift ᛫ Thus ᛫ Dvrk",
@@ -4514,6 +4465,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "e855717476724f041287492e": {
+    "id": "e855717476724f041287492e",
+    "title": "Resistência",
+    "link": "https://agendadopedro.pt/concertos/resistencia-porto-18223/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "cf5df6f81a1dd72ac80b3c91": {
     "id": "cf5df6f81a1dd72ac80b3c91",
     "title": "D'zrt",
@@ -4584,6 +4542,13 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
+  "5fdadf924082f7a21918ed1e": {
+    "id": "5fdadf924082f7a21918ed1e",
+    "title": "Beth Hart",
+    "link": "https://agendadopedro.pt/concertos/beth-hart-lisboa-18213/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
   "0e07e0378b21bc4bcf13fee6": {
     "id": "0e07e0378b21bc4bcf13fee6",
     "title": "Editors",
@@ -4598,10 +4563,17 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "67fbe4f8f3e35ba49bf38b83": {
-    "id": "67fbe4f8f3e35ba49bf38b83",
-    "title": "Sérgio Godinho",
-    "link": "https://agendadopedro.pt/concertos/sergio-godinho-lisboa-18142/",
+  "0c97c861881683f0dd6dc937": {
+    "id": "0c97c861881683f0dd6dc937",
+    "title": "Resistência",
+    "link": "https://agendadopedro.pt/concertos/resistencia-lisboa-18212/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "9dc2568f5550e69cb33cee93": {
+    "id": "9dc2568f5550e69cb33cee93",
+    "title": "Tito Paris",
+    "link": "https://agendadopedro.pt/concertos/tito-paris-lisboa-18214/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
