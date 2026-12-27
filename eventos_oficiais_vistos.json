@@ -1,18 +1,4 @@
 {
-  "a74bd62deba66153c10cc972": {
-    "id": "a74bd62deba66153c10cc972",
-    "title": "Budda Power Blues %C2%B7 Alright",
-    "link": "https://casadamusica.com/event/budda-power-blues-%c2%b7-alright/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
-  "f725ace0716fd109c8a8874b": {
-    "id": "f725ace0716fd109c8a8874b",
-    "title": "Uhf Underground Outros Misterios Ao Porto",
-    "link": "https://casadamusica.com/event/uhf-underground-outros-misterios-ao-porto/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "dd7fdede24a0e9620ad91363": {
     "id": "dd7fdede24a0e9620ad91363",
     "title": "Midnight Ball 2026 2027",
@@ -3436,34 +3422,6 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "e69b2cb5ea8f7f66129ada36": {
-    "id": "e69b2cb5ea8f7f66129ada36",
-    "title": "Budda Power Blues",
-    "link": "https://agendadopedro.pt/concertos/budda-power-blues-porto-16704/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "f492d36388851d9f8d3940ea": {
-    "id": "f492d36388851d9f8d3940ea",
-    "title": "UHF",
-    "link": "https://agendadopedro.pt/concertos/uhf-porto-16478/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "551dd710f8d3e2ea516b842d": {
-    "id": "551dd710f8d3e2ea516b842d",
-    "title": "Holocausto Canibal ᛫ Crucivore ᛫ Mangualde",
-    "link": "https://agendadopedro.pt/concertos/holocausto-canibal-porto-16691/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "c074f9817ffdba0ddfa3bc00": {
-    "id": "c074f9817ffdba0ddfa3bc00",
-    "title": "Traz os Monstros ᛫ Luís Contrário",
-    "link": "https://agendadopedro.pt/concertos/traz-os-monstros-porto-17996/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
   "6a8d7dcdea66aaf91e93c3f0": {
     "id": "6a8d7dcdea66aaf91e93c3f0",
     "title": "Orquestra Clássica de Espinho & Miguel Araújo",
@@ -4525,20 +4483,6 @@
     "id": "cf5df6f81a1dd72ac80b3c91",
     "title": "D'zrt",
     "link": "https://agendadopedro.pt/concertos/d-zrt-porto-15566/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "ecb9efd7bdf351171cd3db28": {
-    "id": "ecb9efd7bdf351171cd3db28",
-    "title": "Bezegol & Rude Bwoy Banda ᛫ Mundo Segundo & Sam the Kid ᛫ Regula ᛫ ...",
-    "link": "https://agendadopedro.pt/concertos/bezegol-rude-bwoy-banda-guimaraes-17124/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "eea3381421c6b94db419113c": {
-    "id": "eea3381421c6b94db419113c",
-    "title": "The Legendary Tigerman ᛫ Ray",
-    "link": "https://agendadopedro.pt/concertos/the-legendary-tigerman-lisboa-17678/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
