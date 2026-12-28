@@ -1707,20 +1707,6 @@
     "source": "Companhia Nacional de Bailado",
     "kind": "Ballet e dança — grandes espetáculos"
   },
-  "6a8d7dcdea66aaf91e93c3f0": {
-    "id": "6a8d7dcdea66aaf91e93c3f0",
-    "title": "Orquestra Clássica de Espinho & Miguel Araújo",
-    "link": "https://agendadopedro.pt/concertos/orquestra-classica-de-espinho-porto-13354/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "802e5f690fcf448a8777721e": {
-    "id": "802e5f690fcf448a8777721e",
-    "title": "Treze Raios",
-    "link": "https://agendadopedro.pt/concertos/treze-raios-porto-17572/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
   "04f7a423e490b98f160abfad": {
     "id": "04f7a423e490b98f160abfad",
     "title": "Os Quatro e Meia ᛫ David Fonseca",
@@ -2817,6 +2803,48 @@
     "id": "5807d866c1d5286cfc4e9618",
     "title": "Strauss Festival Orchestra",
     "link": "https://agendadopedro.pt/concertos/strauss-festival-orchestra-lisboa-16111/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "cd8969f0d44b0081096e8878": {
+    "id": "cd8969f0d44b0081096e8878",
+    "title": "Alabama Gospel Choir",
+    "link": "https://agendadopedro.pt/concertos/alabama-gospel-choir-lisboa-16109/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "1044b8e0dd5a9ccf4a0599e7": {
+    "id": "1044b8e0dd5a9ccf4a0599e7",
+    "title": "Hollywood Symphony Orchestra \"Williams & Zimmer\"",
+    "link": "https://agendadopedro.pt/concertos/hollywood-symphony-orchestra-lisboa-16110/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "201c68546491714342731941": {
+    "id": "201c68546491714342731941",
+    "title": "Ignite",
+    "link": "https://agendadopedro.pt/concertos/ignite-lisboa-16920/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "a8ecaf336dbba65b6e12b56e": {
+    "id": "a8ecaf336dbba65b6e12b56e",
+    "title": "Kailasa",
+    "link": "https://agendadopedro.pt/concertos/kailasa-lisboa-17398/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "0a5da9ab4bd2236b13b5b7f8": {
+    "id": "0a5da9ab4bd2236b13b5b7f8",
+    "title": "Muse ᛫ Marmozets",
+    "link": "https://agendadopedro.pt/concertos/muse-lisboa-16762/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "04ffc6aa2a59c812a6e83bda": {
+    "id": "04ffc6aa2a59c812a6e83bda",
+    "title": "Pedro Abrunhosa",
+    "link": "https://agendadopedro.pt/concertos/pedro-abrunhosa-braga-16628/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
