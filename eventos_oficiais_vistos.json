@@ -328,6 +328,13 @@
     "source": "Casa da Música",
     "kind": "Porto"
   },
+  "20614e99c0569a8a54b8d5cc": {
+    "id": "20614e99c0569a8a54b8d5cc",
+    "title": "Sonic Figures Project Diagrama",
+    "link": "https://casadamusica.com/event/sonic-figures-project-diagrama/",
+    "source": "Casa da Música",
+    "kind": "Porto"
+  },
   "c79f38f29d4ed7fdcb605a19": {
     "id": "c79f38f29d4ed7fdcb605a19",
     "title": "Mono 20270211",
@@ -1326,6 +1333,13 @@
     "id": "ccf14706cb605768fbfce661",
     "title": "Amanha Nao Esta Certo Europarque",
     "link": "https://www.bol.pt/Comprar/Bilhetes/182992-amanha_nao_esta_certo-europarque/",
+    "source": "Europarque",
+    "kind": "Aveiro"
+  },
+  "6ebb1c9f2bace3809a324499": {
+    "id": "6ebb1c9f2bace3809a324499",
+    "title": "Balburdia Europarque Europarque",
+    "link": "https://www.bol.pt/Comprar/Bilhetes/190969-balburdia_europarque-europarque/",
     "source": "Europarque",
     "kind": "Aveiro"
   },
@@ -3114,45 +3128,24 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
+  "47427c33d78cff1e20386513": {
+    "id": "47427c33d78cff1e20386513",
+    "title": "Exposicao Neil Beloufa",
+    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "c07045059295695b1480f0d8": {
+    "id": "c07045059295695b1480f0d8",
+    "title": "Exposicao Francisca Carvalho",
+    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
   "d5e0965bec8f22343f563abf": {
     "id": "d5e0965bec8f22343f563abf",
     "title": "Exposicao May I Help You Posso Ajudar",
     "link": "https://www.ccb.pt/evento/exposicao-may-i-help-you-posso-ajudar/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "a6edab791c04fc5e426ff87c": {
-    "id": "a6edab791c04fc5e426ff87c",
-    "title": "Primeira Infância - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-29/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "7ebe70385970e5da12643c97": {
-    "id": "7ebe70385970e5da12643c97",
-    "title": "Pré-escolar - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-29/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "8212cc98bd9e2dd185b7e6a3": {
-    "id": "8212cc98bd9e2dd185b7e6a3",
-    "title": "Primeiro Ciclo",
-    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-29/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "32a292132834df6ac835e454": {
-    "id": "32a292132834df6ac835e454",
-    "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-29/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "397663c5a51055367f6f5dce": {
-    "id": "397663c5a51055367f6f5dce",
-    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
-    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-29/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -3163,17 +3156,10 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "7fa788f5aff284f732fcf5d6": {
-    "id": "7fa788f5aff284f732fcf5d6",
-    "title": "Neïl Beloufa - Algospeak",
-    "link": "https://www.ccb.pt/evento/exposicao-neil-beloufa/2026-12-29/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "1dbd344d7f7994fdb90171a6": {
-    "id": "1dbd344d7f7994fdb90171a6",
-    "title": "Francisca Carvalho - Kouroi al cora",
-    "link": "https://www.ccb.pt/evento/exposicao-francisca-carvalho/2026-12-29/",
+  "397663c5a51055367f6f5dce": {
+    "id": "397663c5a51055367f6f5dce",
+    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
+    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-29/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -3198,13 +3184,6 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "0258441ccb2389effb7fd5c4": {
-    "id": "0258441ccb2389effb7fd5c4",
-    "title": "Segundo Ciclo - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-29/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
   "0cfcf48e9bd739dd7a5465f2": {
     "id": "0cfcf48e9bd739dd7a5465f2",
     "title": "Visitas Guiadas - Centro Cultural de Belém",
@@ -3216,6 +3195,13 @@
     "id": "5fa814d556e5d1f6d2c1b386",
     "title": "Instalacao James Webb",
     "link": "https://www.ccb.pt/evento/instalacao-james-webb/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "357546fd3ad2412123d0a56d": {
+    "id": "357546fd3ad2412123d0a56d",
+    "title": "Primeira Infância - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-30/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -3233,6 +3219,27 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
+  "37e872dd430230418e40853c": {
+    "id": "37e872dd430230418e40853c",
+    "title": "Pré-escolar - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-30/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "d8e4a33eb8aace6bd5714d24": {
+    "id": "d8e4a33eb8aace6bd5714d24",
+    "title": "Primeiro Ciclo",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-30/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "baa05116eae549082fb1b7c3": {
+    "id": "baa05116eae549082fb1b7c3",
+    "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-30/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
   "f16e52904656b9928206a898": {
     "id": "f16e52904656b9928206a898",
     "title": "Visitas Orientadas E Tematicas Oficinas",
@@ -3244,6 +3251,13 @@
     "id": "2be7712232c5e6af1ddacd69",
     "title": "Instalacao Zip Zap Circus School",
     "link": "https://www.ccb.pt/evento/instalacao-zip-zap-circus-school/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "84dc33d65bed28454c1d2bd8": {
+    "id": "84dc33d65bed28454c1d2bd8",
+    "title": "Segundo Ciclo - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-30/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -3650,6 +3664,13 @@
     "id": "836c696ad5e9a878ed8e1021",
     "title": "Bigliardi",
     "link": "https://agendadopedro.pt/concertos/bigliardi-porto-18234/",
+    "source": "Agenda do Pedro",
+    "kind": "Agenda complementar do Porto"
+  },
+  "912b42a45a581bb5beaf3fd8": {
+    "id": "912b42a45a581bb5beaf3fd8",
+    "title": "Sonic Figures Project",
+    "link": "https://agendadopedro.pt/concertos/sonic-figures-project-porto-18278/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
@@ -4516,7 +4537,7 @@
   },
   "201c68546491714342731941": {
     "id": "201c68546491714342731941",
-    "title": "Ignite",
+    "title": "Ignite ᛫ Neighborz ᛫ NoPath",
     "link": "https://agendadopedro.pt/concertos/ignite-lisboa-16920/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
@@ -4583,20 +4604,6 @@
     "link": "https://agendadopedro.pt/concertos/vanessa-da-mata-lisboa-18146/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
-  },
-  "3a09c962e8ab1bbae72ed2cb": {
-    "id": "3a09c962e8ab1bbae72ed2cb",
-    "title": "Melhores concertos de 2026: Nick Cave & The Bad Seeds no NOS Alive, uma luz tremenda na escuridão",
-    "link": "https://expresso.pt/blitz/musica/ao-vivo/2026-12-28-melhores-concertos-de-2026-nick-cave--the-bad-seeds-no-nos-alive-uma-luz-tremenda-na-escuridao-5fdc709f/",
-    "source": "BLITZ Agenda",
-    "kind": "Agenda nacional"
-  },
-  "1cd60eb54e5da00ad75bc1cb": {
-    "id": "1cd60eb54e5da00ad75bc1cb",
-    "title": "Todos os concertos marcados para 2027 em Portugal",
-    "link": "https://expresso.pt/blitz/agenda/2026-12-28-todos-os-concertos-marcados-para-2027-em-portugal-53436cea/",
-    "source": "BLITZ Agenda",
-    "kind": "Agenda nacional"
   },
   "0e47e16a8ee03a46167ab86d": {
     "title": "O Quebra-Nozes — Imperial Heritage Ballet",
