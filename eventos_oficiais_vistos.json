@@ -1329,6 +1329,13 @@
     "source": "Europarque",
     "kind": "Aveiro"
   },
+  "7cfc01163c5d7f6fa9d5e8e5": {
+    "id": "7cfc01163c5d7f6fa9d5e8e5",
+    "title": "Opera Madame Butterfly Europarque",
+    "link": "https://www.bol.pt/Comprar/Bilhetes/192188-opera_madame_butterfly-europarque/",
+    "source": "Europarque",
+    "kind": "Aveiro"
+  },
   "1995e0d3bcfbce4351ab6435": {
     "id": "1995e0d3bcfbce4351ab6435",
     "title": "Raphael Ghanem O Rugido Do Leao Stand Up Comedy Europarque",
@@ -2764,13 +2771,6 @@
     "source": "MEO Arena",
     "kind": "Grande sala"
   },
-  "cf9fa22aebbe9e3ed648837d": {
-    "id": "cf9fa22aebbe9e3ed648837d",
-    "title": "Grande Concerto De Ano Novo Johann Strauss",
-    "link": "https://coliseulisboa.com/eventos/grande-concerto-de-ano-novo-johann-strauss/",
-    "source": "Coliseu dos Recreios",
-    "kind": "Grande sala"
-  },
   "f4728a37a54651f87b575249": {
     "id": "f4728a37a54651f87b575249",
     "title": "O Quebra Nozes Tchaikovsky National Ballet 3",
@@ -2785,17 +2785,17 @@
     "source": "Coliseu dos Recreios",
     "kind": "Grande sala"
   },
-  "bb48bba19d01f630fba9feb9": {
-    "id": "bb48bba19d01f630fba9feb9",
-    "title": "Hollywood Symphony Orchestra Apresenta John Williams Hans Zimmer 3",
-    "link": "https://coliseulisboa.com/eventos/hollywood-symphony-orchestra-apresenta-john-williams-hans-zimmer-3/",
-    "source": "Coliseu dos Recreios",
-    "kind": "Grande sala"
-  },
   "aed1393006a6be6a507437f4": {
     "id": "aed1393006a6be6a507437f4",
     "title": "Alabama Gospel Choir",
     "link": "https://coliseulisboa.com/eventos/alabama-gospel-choir/",
+    "source": "Coliseu dos Recreios",
+    "kind": "Grande sala"
+  },
+  "cf9fa22aebbe9e3ed648837d": {
+    "id": "cf9fa22aebbe9e3ed648837d",
+    "title": "Grande Concerto De Ano Novo Johann Strauss",
+    "link": "https://coliseulisboa.com/eventos/grande-concerto-de-ano-novo-johann-strauss/",
     "source": "Coliseu dos Recreios",
     "kind": "Grande sala"
   },
@@ -2866,6 +2866,13 @@
     "id": "db3c85ba23dbddb26231c6ef",
     "title": "Resistencia 3",
     "link": "https://coliseulisboa.com/eventos/resistencia-3/",
+    "source": "Coliseu dos Recreios",
+    "kind": "Grande sala"
+  },
+  "94fb8b0e9515631929a06b07": {
+    "id": "94fb8b0e9515631929a06b07",
+    "title": "A Bela Adormecida Tchaikovsky National Ballet",
+    "link": "https://coliseulisboa.com/eventos/a-bela-adormecida-tchaikovsky-national-ballet/",
     "source": "Coliseu dos Recreios",
     "kind": "Grande sala"
   },
@@ -3177,73 +3184,10 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "357546fd3ad2412123d0a56d": {
-    "id": "357546fd3ad2412123d0a56d",
-    "title": "Primeira Infância - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-30/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "0cfcf48e9bd739dd7a5465f2": {
-    "id": "0cfcf48e9bd739dd7a5465f2",
-    "title": "Visitas Guiadas - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/visitas-guiadas-2/2026-12-30/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "37e872dd430230418e40853c": {
-    "id": "37e872dd430230418e40853c",
-    "title": "Pré-escolar - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-30/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "d8e4a33eb8aace6bd5714d24": {
-    "id": "d8e4a33eb8aace6bd5714d24",
-    "title": "Primeiro Ciclo",
-    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-30/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "baa05116eae549082fb1b7c3": {
-    "id": "baa05116eae549082fb1b7c3",
-    "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-30/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
   "f16e52904656b9928206a898": {
     "id": "f16e52904656b9928206a898",
     "title": "Visitas Orientadas E Tematicas Oficinas",
     "link": "https://www.ccb.pt/evento/visitas-orientadas-e-tematicas-oficinas/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "70558ef3b99e7404e6ac18af": {
-    "id": "70558ef3b99e7404e6ac18af",
-    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
-    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-30/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "a2cafd74d4f0801206501c22": {
-    "id": "a2cafd74d4f0801206501c22",
-    "title": "Marisol - Quando tudo está apenas a começar",
-    "link": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-30/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "230c2505d6e44ee38b8877f4": {
-    "id": "230c2505d6e44ee38b8877f4",
-    "title": "Ângela Ferreira",
-    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-30/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "7014f673bf01537c21e28c6d": {
-    "id": "7014f673bf01537c21e28c6d",
-    "title": "PARAÍSO, HOJE.",
-    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-30/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -3254,10 +3198,73 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "84dc33d65bed28454c1d2bd8": {
-    "id": "84dc33d65bed28454c1d2bd8",
+  "c813a16287942b369d1b8aca": {
+    "id": "c813a16287942b369d1b8aca",
+    "title": "Visitas Guiadas - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/visitas-guiadas-2/2026-12-31/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "09caf0cd794ff1ca26be45ca": {
+    "id": "09caf0cd794ff1ca26be45ca",
+    "title": "Primeira Infância - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2026-12-31/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "b6e2897cb4d8426e9040547d": {
+    "id": "b6e2897cb4d8426e9040547d",
+    "title": "Pré-escolar - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2026-12-31/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "c198bf8a0dacb9bc832e20c5": {
+    "id": "c198bf8a0dacb9bc832e20c5",
+    "title": "Primeiro Ciclo",
+    "link": "https://www.ccb.pt/evento/primeiro-ciclo-escolas/2026-12-31/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "9b23bb8fbf34b807fa57689f": {
+    "id": "9b23bb8fbf34b807fa57689f",
+    "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2026-12-31/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "dd49e8dc34ebb6ac1635dc4a": {
+    "id": "dd49e8dc34ebb6ac1635dc4a",
+    "title": "Marisol - Quando tudo está apenas a começar",
+    "link": "https://www.ccb.pt/evento/exposicao-marisol/2026-12-31/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "04ea3b1519e1aeb224241087": {
+    "id": "04ea3b1519e1aeb224241087",
+    "title": "Uma deriva atlântica. As artes do séc. XX a partir da Coleção Berardo - MAC/CCB",
+    "link": "https://www.ccb.pt/evento/uma-deriva-atlantica-as-artes-do-seculo-xx-a-partir-da-colecao-berardo/2026-12-31/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "d557976aa1c4445beadcaa11": {
+    "id": "d557976aa1c4445beadcaa11",
+    "title": "Ângela Ferreira",
+    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2026-12-31/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "7ce4ecd04d96b0c29f9c40d5": {
+    "id": "7ce4ecd04d96b0c29f9c40d5",
+    "title": "PARAÍSO, HOJE.",
+    "link": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-31/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "74d3a046e71924d88d58f5a5": {
+    "id": "74d3a046e71924d88d58f5a5",
     "title": "Segundo Ciclo - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-30/",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2026-12-31/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
