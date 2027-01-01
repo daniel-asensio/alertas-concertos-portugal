@@ -1,11 +1,4 @@
 {
-  "dd7fdede24a0e9620ad91363": {
-    "id": "dd7fdede24a0e9620ad91363",
-    "title": "Midnight Ball 2026 2027",
-    "link": "https://casadamusica.com/event/midnight-ball-2026-2027/",
-    "source": "Casa da Música",
-    "kind": "Porto"
-  },
   "0bf69f82c9562c8fc473f4f8": {
     "id": "0bf69f82c9562c8fc473f4f8",
     "title": "Concerto De Ano Novo 20270102",
@@ -3401,20 +3394,6 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "04f7a423e490b98f160abfad": {
-    "id": "04f7a423e490b98f160abfad",
-    "title": "Os Quatro e Meia ᛫ David Fonseca",
-    "link": "https://agendadopedro.pt/concertos/os-quatro-e-meia-porto-17715/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "45877d117dfae7df1b7f204c": {
-    "id": "45877d117dfae7df1b7f204c",
-    "title": "Baleia Baleia Baleia ᛫ Parque Império ᛫ Beatriz Bronze",
-    "link": "https://agendadopedro.pt/concertos/baleia-baleia-baleia-porto-17550/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
   "524bc2e2f41d2ed8aef4dc27": {
     "id": "524bc2e2f41d2ed8aef4dc27",
     "title": "Calema",
@@ -4458,13 +4437,6 @@
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
-  "6e6161459f36ffba733ddcf1": {
-    "id": "6e6161459f36ffba733ddcf1",
-    "title": "Calema",
-    "link": "https://agendadopedro.pt/concertos/calema-albufeira-17546/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
   "5e93da9139a7bfc31c30bf20": {
     "id": "5e93da9139a7bfc31c30bf20",
     "title": "Carolina Deslandes",
@@ -4476,27 +4448,6 @@
     "id": "e8afeae8acfe02a27862c574",
     "title": "Karetus ᛫ Némanus",
     "link": "https://agendadopedro.pt/concertos/karetus-figueira-da-foz-17498/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "df333a9a5b54b8b5e7e08b47": {
-    "id": "df333a9a5b54b8b5e7e08b47",
-    "title": "Mizzy Miles",
-    "link": "https://agendadopedro.pt/concertos/mizzy-miles-lisboa-18134/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "da27064589577fb2dadc2886": {
-    "id": "da27064589577fb2dadc2886",
-    "title": "Pedro Abrunhosa",
-    "link": "https://agendadopedro.pt/concertos/pedro-abrunhosa-quarteira-17162/",
-    "source": "Agenda do Pedro",
-    "kind": "Agenda complementar do Porto"
-  },
-  "b03d7d37410e875666689941": {
-    "id": "b03d7d37410e875666689941",
-    "title": "Plutonio",
-    "link": "https://agendadopedro.pt/concertos/plutonio-aveiro-17717/",
     "source": "Agenda do Pedro",
     "kind": "Agenda complementar do Porto"
   },
