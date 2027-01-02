@@ -3191,59 +3191,24 @@
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "f793fa7263cdc4df312d822e": {
-    "id": "f793fa7263cdc4df312d822e",
+  "c57d92467a90baa30ef4bef1": {
+    "id": "c57d92467a90baa30ef4bef1",
     "title": "Primeira Infância - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/primeira-infancia/2027-01-01/",
+    "link": "https://www.ccb.pt/evento/primeira-infancia/2027-01-02/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "231c0a30e9a8717211c3d395": {
-    "id": "231c0a30e9a8717211c3d395",
+  "6f3ea42a04377f9f1acec372": {
+    "id": "6f3ea42a04377f9f1acec372",
     "title": "Pré-escolar - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2027-01-01/",
+    "link": "https://www.ccb.pt/evento/pre-escolar-escolas-museu-mac-ccb/2027-01-02/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
-  "6eb227611e9dc5275f64dbb1": {
-    "id": "6eb227611e9dc5275f64dbb1",
+  "a63dbce7e2129a1ac385f74f": {
+    "id": "a63dbce7e2129a1ac385f74f",
     "title": "Terceiro Ciclo e Secundário - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2027-01-01/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "8cfa7eac66e7f6c5ca2d647d": {
-    "id": "8cfa7eac66e7f6c5ca2d647d",
-    "title": "Marisol - Quando tudo está apenas a começar",
-    "link": "https://www.ccb.pt/evento/exposicao-marisol/2027-01-01/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "bad8649fef92ddff0908ebd9": {
-    "id": "bad8649fef92ddff0908ebd9",
-    "title": "Programa Vincular - Serviço de Educação e Mediação",
-    "link": "https://www.ccb.pt/evento/programa-de-educacao-e-mediacao-do-mac-ccb/2027-01-01/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "114f52a995b6ac8db4173e80": {
-    "id": "114f52a995b6ac8db4173e80",
-    "title": "Ângela Ferreira",
-    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2027-01-01/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "077b25a66a551273fe1242c8": {
-    "id": "077b25a66a551273fe1242c8",
-    "title": "PARAÍSO, HOJE.",
-    "link": "https://www.ccb.pt/evento/paraiso-hoje/2027-01-01/",
-    "source": "Centro Cultural de Belém",
-    "kind": "Grandes espetáculos nacionais"
-  },
-  "97aeec47d8ce1921837de0ec": {
-    "id": "97aeec47d8ce1921837de0ec",
-    "title": "Segundo Ciclo - Centro Cultural de Belém",
-    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2027-01-01/",
+    "link": "https://www.ccb.pt/evento/terceiro-ciclo-e-secundario-escolas-museu-mac-ccb/2027-01-02/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -3251,6 +3216,34 @@
     "id": "f52ce2fc95ce48fb808cc164",
     "title": "Aprender a brincar para a brincar aprender- Projeto Lúdico MAC/CCB",
     "link": "https://www.ccb.pt/evento/aprender-a-brincar-para-a-brincar-aprender-projeto-ludico-mac-ccb/2027-01-02/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "9a15f7ab6e72ac2af6440d90": {
+    "id": "9a15f7ab6e72ac2af6440d90",
+    "title": "Marisol - Quando tudo está apenas a começar",
+    "link": "https://www.ccb.pt/evento/exposicao-marisol/2027-01-02/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "4d88473d25c7047f25891ce0": {
+    "id": "4d88473d25c7047f25891ce0",
+    "title": "Ângela Ferreira",
+    "link": "https://www.ccb.pt/evento/exposicao-angela-ferreira/2027-01-02/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "0b26fc80f036b31e4e98b431": {
+    "id": "0b26fc80f036b31e4e98b431",
+    "title": "PARAÍSO, HOJE.",
+    "link": "https://www.ccb.pt/evento/paraiso-hoje/2027-01-02/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "31e94ee8e2e784355f653cab": {
+    "id": "31e94ee8e2e784355f653cab",
+    "title": "Segundo Ciclo - Centro Cultural de Belém",
+    "link": "https://www.ccb.pt/evento/segundo-ciclo-escolas-museu-mac-ccb/2027-01-02/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
@@ -3279,6 +3272,13 @@
     "id": "3e2537e5c65b1099a059de76",
     "title": "Debate E Apresentacao Do Livro A Linguagem Da Arquitetura Metamoderna De Paulo Martins Barata",
     "link": "https://www.ccb.pt/evento/debate-e-apresentacao-do-livro-a-linguagem-da-arquitetura-metamoderna-de-paulo-martins-barata/",
+    "source": "Centro Cultural de Belém",
+    "kind": "Grandes espetáculos nacionais"
+  },
+  "583722e49f624c6635a59436": {
+    "id": "583722e49f624c6635a59436",
+    "title": "Programa Vincular - Serviço de Educação e Mediação",
+    "link": "https://www.ccb.pt/evento/programa-de-educacao-e-mediacao-do-mac-ccb/2027-02-01/",
     "source": "Centro Cultural de Belém",
     "kind": "Grandes espetáculos nacionais"
   },
